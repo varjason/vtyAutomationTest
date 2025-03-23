@@ -15,6 +15,7 @@
 
 ##* 4，jmeter命令行执行方法：
 ####4.1 jmeter -n -t script/Jmeter_Balance_inoutApis_TEST.jmx -JthreadNum=10  -JloopNum=1   -l  result/$script-$threadNum-$count-$DATE.jtl  -e  -o $script-$threadNum-$count-${DATE}/
+sh test.sh Jmeter_Balance_inoutApis_TEST  1   10   1
 
 ##* 5，future feature version：
 ####5.1 后期再酌情实现admin后台登录uuid & code的一一对应自动化登录，以便完整实现自动化资金调整功能

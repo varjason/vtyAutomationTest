@@ -11,7 +11,7 @@ jmeter_test_home=D:\workspace\B Sport\V Sprot\project\vtytest\Loadtest_Redis2in1
 
 DATE=`date +%F | sed 's/-//g'``date +%T | sed 's/://g'` 
 script_name=.jmx
-JVM_ARGS="-Xms1G -Xmx4G" jmeter -JthreadNum=$threadNum -JloopNum=$count  -n -t $jmeter_test_home/script/${script}.jmx -l $jmeter_test_home/result/$script-$threadNum-$count-$DATE.jtl -e -o $jmeter_test_home/result/$script-$threadNum-$count-$DATE
+JVM_ARGS="-Xms1G -Xmx2G" jmeter -JthreadNum=$threadNum -JloopNum=$count  -n -t $jmeter_test_home/script/${script}.jmx -l $jmeter_test_home/result/$script-$threadNum-$count-$DATE.jtl -e -o $jmeter_test_home/result/$script-$threadNum-$count-$DATE
 
 cd /$jmeter_test_home/result
 ls -l
