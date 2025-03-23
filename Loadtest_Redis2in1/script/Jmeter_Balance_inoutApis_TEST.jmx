@@ -1,0 +1,2347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jmeterTestPlan version="1.2" properties="5.0" jmeter="5.6.3">
+  <hashTree>
+    <TestPlan guiclass="TestPlanGui" testclass="TestPlan" testname="V体育平台-出入款上下分接口并发测试Redis2合1调整项">
+      <boolProp name="TestPlan.tearDown_on_shutdown">true</boolProp>
+      <elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments" testname="用户定义的变量">
+        <collectionProp name="Arguments.arguments"/>
+      </elementProp>
+      <boolProp name="TestPlan.functional_mode">false</boolProp>
+      <boolProp name="TestPlan.serialize_threadgroups">false</boolProp>
+    </TestPlan>
+    <hashTree>
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="fordebug-kingsveyg jmeter执行机用户定义的全局变量">
+        <collectionProp name="Arguments.arguments">
+          <elementProp name="filepath" elementType="Argument">
+            <stringProp name="Argument.name">filepath</stringProp>
+            <stringProp name="Argument.value">D:/workspace/B Sport/V Sprot/project/vtytest/Loadtest_Redis2in1/data</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="jspath" elementType="Argument">
+            <stringProp name="Argument.name">jspath</stringProp>
+            <stringProp name="Argument.value">D:/tools/apache-jmeter-5.6.3</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="EncodeRandom" elementType="Argument">
+            <stringProp name="Argument.name">EncodeRandom</stringProp>
+            <stringProp name="Argument.value">${__Random(0000000000000000,9999999999999999,)}</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="access_token" elementType="Argument">
+            <stringProp name="Argument.name">access_token</stringProp>
+            <stringProp name="Argument.value">${filepath}/access_token.txt</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="moneyrandom" elementType="Argument">
+            <stringProp name="Argument.name">moneyrandom</stringProp>
+            <stringProp name="Argument.value">${__Random(101,888,)}</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="randomno" elementType="Argument">
+            <stringProp name="Argument.name">randomno</stringProp>
+            <stringProp name="Argument.value">${__Random(1,9,)}</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="access_token_admin1" elementType="Argument">
+            <stringProp name="Argument.name">access_token_admin1</stringProp>
+            <stringProp name="Argument.value">eyJhbGciOiJIUzUxMiJ9.eyJ1c2VyX2lkIjoyODQsInVzZXJfbmFtZSI6ImtpbmdzdmV5MTExIiwidXNlcl9rZXkiOiIxZjk2NGQ4YS05NTNmLTRkOGEtOTA0MC1iMzA4OGQ3OTMyZDcifQ.78pOVRTe-8AzxFk1go8tKWrlC5oaLcfbSxujkeQXgC0rWxtBSKsnvZTmYBUjb6_5BIAyDWnUMZlfFm9uVulkAg</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="access_token_admin2" elementType="Argument">
+            <stringProp name="Argument.name">access_token_admin2</stringProp>
+            <stringProp name="Argument.value">eyJhbGciOiJIUzUxMiJ9.eyJ1c2VyX2lkIjoxOTYsInVzZXJfbmFtZSI6ImtpbmdzdmV5IiwidXNlcl9rZXkiOiIyZDE0Yzg1ZC1lZmFkLTQ0MzMtOTQ1YS00OThlNjczOTI2NjMifQ.v-of78C1v5XVUMFkL8n5WrJthuYjB9vxjyMslyU6KF0d33LJ567hiLV_OiXUBCH7KeNlMlk8img9IjTqqKT8tw</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="access_token_admin3" elementType="Argument">
+            <stringProp name="Argument.name">access_token_admin3</stringProp>
+            <stringProp name="Argument.value">eyJhbGciOiJIUzUxMiJ9.eyJ1c2VyX2lkIjo5LCJ1c2VyX25hbWUiOiJkZXZ0ZXN0IiwidXNlcl9rZXkiOiI0OWI5NGJjNi1mZjRkLTQ2YWUtODQ2Ni0yNzZlYjY5MTQ1MDYifQ.SwXIVMS4DGJDDp_jj_L2d60kFtPNbQgqZmNe5AtwT8W_aJit8rFEwRiePQ5wjp6YSBMCuvQSsovBSPiFjznTmg</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="access_token_proxy" elementType="Argument">
+            <stringProp name="Argument.name">access_token_proxy</stringProp>
+            <stringProp name="Argument.value">eyJhbGciOiJIUzUxMiJ9.8wt7ljtrvceyJzdWIiOiJraW5ncHJveHkzMTUiLCJkYXRhIjp7InRlbmFudElkIjoxLCJpZCI6NjI0NDQ3NTUyOTU1MjM2MzUyLCJ1c2VyTmFtZSI6Imtpbmdwcm94eTMxNSJ9LCJpYXQiOjE3NDI3MTM0MTUsImV4cCI6MTc0Mjc5OTgxNX0.4HDx0xr8cUgVo506YtbVjiQ-6TFB25dr61FTBbhcmOlU3W6VYut7ocr-w1SmzFc2rrDvA-PF_GyyZSbgQx_ulQ</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+        </collectionProp>
+      </Arguments>
+      <hashTree/>
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="forjenkins-xxx jmeter执行机用户定义的全局变量" enabled="false">
+        <collectionProp name="Arguments.arguments">
+          <elementProp name="jspath" elementType="Argument">
+            <stringProp name="Argument.name">jspath</stringProp>
+            <stringProp name="Argument.value">/home/LoadTest/apache-jmeter-5.0//bin</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="EncodeRandom" elementType="Argument">
+            <stringProp name="Argument.name">EncodeRandom</stringProp>
+            <stringProp name="Argument.value">${__Random(0000000000000000,9999999999999999,)}</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+          <elementProp name="filepath" elementType="Argument">
+            <stringProp name="Argument.name">filepath</stringProp>
+            <stringProp name="Argument.value">/home/LoadTest/test-workspace/workspace/Jmeter_accontBalanceModify/data</stringProp>
+            <stringProp name="Argument.metadata">=</stringProp>
+          </elementProp>
+        </collectionProp>
+      </Arguments>
+      <hashTree/>
+      <CookieManager guiclass="CookiePanel" testclass="CookieManager" testname="HTTP Cookie管理器" enabled="true">
+        <collectionProp name="CookieManager.cookies"/>
+        <boolProp name="CookieManager.clearEachIteration">true</boolProp>
+        <boolProp name="CookieManager.controlledByThreadGroup">false</boolProp>
+      </CookieManager>
+      <hashTree/>
+      <ConfigTestElement guiclass="HttpDefaultsGui" testclass="ConfigTestElement" testname="HTTP请求默认值" enabled="true">
+        <intProp name="HTTPSampler.connect_timeout">600000</intProp>
+        <intProp name="HTTPSampler.response_timeout">600000</intProp>
+        <stringProp name="HTTPSampler.domain">${IP}</stringProp>
+        <stringProp name="HTTPSampler.port">${PORT}</stringProp>
+        <stringProp name="HTTPSampler.protocol">${Protocol}</stringProp>
+        <stringProp name="HTTPSampler.contentEncoding">UTF-8</stringProp>
+        <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+          <collectionProp name="Arguments.arguments"/>
+        </elementProp>
+        <stringProp name="HTTPSampler.implementation"></stringProp>
+      </ConfigTestElement>
+      <hashTree/>
+      <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="request_account_token数据文件">
+        <stringProp name="delimiter">,</stringProp>
+        <stringProp name="fileEncoding">UTF-8</stringProp>
+        <stringProp name="filename">${filepath}/access_token.txt</stringProp>
+        <boolProp name="ignoreFirstLine">false</boolProp>
+        <boolProp name="quotedData">false</boolProp>
+        <boolProp name="recycle">true</boolProp>
+        <stringProp name="shareMode">shareMode.all</stringProp>
+        <boolProp name="stopThread">false</boolProp>
+        <stringProp name="variableNames">access_token</stringProp>
+      </CSVDataSet>
+      <hashTree/>
+      <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="request_common数据文件" enabled="true">
+        <stringProp name="delimiter">,</stringProp>
+        <stringProp name="fileEncoding">UTF-8</stringProp>
+        <stringProp name="filename">${filepath}/request_common_test-k8s.txt</stringProp>
+        <boolProp name="ignoreFirstLine">false</boolProp>
+        <boolProp name="quotedData">false</boolProp>
+        <boolProp name="recycle">true</boolProp>
+        <stringProp name="shareMode">shareMode.all</stringProp>
+        <boolProp name="stopThread">false</boolProp>
+        <stringProp name="variableNames">Protocol,IP,PORT</stringProp>
+      </CSVDataSet>
+      <hashTree/>
+      <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="request_account数据文件">
+        <stringProp name="delimiter">,</stringProp>
+        <stringProp name="fileEncoding">UTF-8</stringProp>
+        <stringProp name="filename">${filepath}/account_id.txt</stringProp>
+        <boolProp name="ignoreFirstLine">false</boolProp>
+        <boolProp name="quotedData">false</boolProp>
+        <boolProp name="recycle">true</boolProp>
+        <stringProp name="shareMode">shareMode.all</stringProp>
+        <boolProp name="stopThread">false</boolProp>
+        <stringProp name="variableNames">account_id</stringProp>
+      </CSVDataSet>
+      <hashTree/>
+      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="察看结果树">
+        <boolProp name="ResultCollector.error_logging">false</boolProp>
+        <objProp>
+          <name>saveConfig</name>
+          <value class="SampleSaveConfiguration">
+            <time>true</time>
+            <latency>true</latency>
+            <timestamp>true</timestamp>
+            <success>true</success>
+            <label>true</label>
+            <code>true</code>
+            <message>true</message>
+            <threadName>true</threadName>
+            <dataType>true</dataType>
+            <encoding>false</encoding>
+            <assertions>true</assertions>
+            <subresults>true</subresults>
+            <responseData>false</responseData>
+            <samplerData>false</samplerData>
+            <xml>false</xml>
+            <fieldNames>true</fieldNames>
+            <responseHeaders>false</responseHeaders>
+            <requestHeaders>false</requestHeaders>
+            <responseDataOnError>false</responseDataOnError>
+            <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+            <assertionsResultsToSave>0</assertionsResultsToSave>
+            <bytes>true</bytes>
+            <sentBytes>true</sentBytes>
+            <url>true</url>
+            <threadCounts>true</threadCounts>
+            <idleTime>true</idleTime>
+            <connectTime>true</connectTime>
+          </value>
+        </objProp>
+        <stringProp name="filename"></stringProp>
+      </ResultCollector>
+      <hashTree/>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="V体育平台-出入款上下分接口并发测试Redis2合1调整项">
+        <stringProp name="TestPlan.comments">${__P(loopNum,10)}   ${__P(threadNum,1)}</stringProp>
+        <boolProp name="ThreadGroup.delayedStart">true</boolProp>
+        <stringProp name="ThreadGroup.num_threads">${__P(threadNum,1)}</stringProp>
+        <intProp name="ThreadGroup.ramp_time">1</intProp>
+        <longProp name="ThreadGroup.duration">6000000</longProp>
+        <longProp name="ThreadGroup.delay">1</longProp>
+        <boolProp name="ThreadGroup.same_user_on_next_iteration">true</boolProp>
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="循环控制器">
+          <stringProp name="LoopController.loops">${__P(loopNum,1)}</stringProp>
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+        </elementProp>
+      </ThreadGroup>
+      <hashTree>
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员登录-充值订单-kingsvey">
+          <boolProp name="TransactionController.parent">true</boolProp>
+          <boolProp name="TransactionController.includeTimers">false</boolProp>
+        </TransactionController>
+        <hashTree>
+          <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="会员登录100%" enabled="false">
+            <intProp name="ThroughputController.style">1</intProp>
+            <boolProp name="ThroughputController.perThread">false</boolProp>
+            <intProp name="ThroughputController.maxThroughput">1</intProp>
+            <FloatProperty>
+              <name>ThroughputController.percentThroughput</name>
+              <value>100.0</value>
+              <savedValue>0.0</savedValue>
+            </FloatProperty>
+          </ThroughputController>
+          <hashTree>
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="用户密码登录-login" enabled="true">
+              <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+              <intProp name="HTTPSampler.response_timeout">120000</intProp>
+              <stringProp name="HTTPSampler.path">/admin/auth/login</stringProp>
+              <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+              <stringProp name="HTTPSampler.method">POST</stringProp>
+              <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+              <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+              <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                <collectionProp name="Arguments.arguments">
+                  <elementProp name="" elementType="HTTPArgument">
+                    <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                    <stringProp name="Argument.value">{&#xd;
+    &quot;username&quot;: &quot;${username}&quot;,&#xd;
+    &quot;password&quot;: &quot;${password}&quot;,&#xd;
+    &quot;code&quot;: &quot;15&quot;,&#xd;
+    &quot;uuid&quot;: &quot;${uuid}&quot;,&#xd;
+    &quot;loginUrl&quot;: &quot;${IP}&quot;,&#xd;
+    &quot;userAgent&quot;: &quot;Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36&quot;&#xd;
+}</stringProp>
+                    <stringProp name="Argument.metadata">=</stringProp>
+                  </elementProp>
+                </collectionProp>
+              </elementProp>
+            </HTTPSamplerProxy>
+            <hashTree>
+              <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                <collectionProp name="Asserion.test_strings">
+                  <stringProp name="692454692">&quot;userName&quot;: &quot;${username}&quot;</stringProp>
+                </collectionProp>
+                <stringProp name="Assertion.custom_message"></stringProp>
+                <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                <boolProp name="Assertion.assume_success">false</boolProp>
+                <intProp name="Assertion.test_type">16</intProp>
+              </ResponseAssertion>
+              <hashTree/>
+              <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="userId-JSON提取器" enabled="true">
+                <stringProp name="JSONPostProcessor.referenceNames">userId</stringProp>
+                <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.userId</stringProp>
+                <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+              </JSONPostProcessor>
+              <hashTree/>
+              <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-1用户密码登录-保存未成功的响应信息" enabled="true">
+                <boolProp name="resetInterpreter">false</boolProp>
+                <stringProp name="parameters"></stringProp>
+                <stringProp name="filename"></stringProp>
+                <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;&quot;userName&quot;: &quot;${username}&quot;&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/vpsport_admin_login1_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+              </BeanShellPostProcessor>
+              <hashTree/>
+            </hashTree>
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="用户密码登录-googleverify" enabled="true">
+              <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+              <intProp name="HTTPSampler.response_timeout">120000</intProp>
+              <stringProp name="HTTPSampler.path">/admin/auth/google/googleVerifyCodeCheck</stringProp>
+              <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+              <stringProp name="HTTPSampler.method">POST</stringProp>
+              <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+              <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+              <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                <collectionProp name="Arguments.arguments">
+                  <elementProp name="" elementType="HTTPArgument">
+                    <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                    <stringProp name="Argument.value">{&#xd;
+    &quot;username&quot;: &quot;${username}&quot;,&#xd;
+    &quot;googleVerifyCode&quot;: &quot;${googleVerifyCode}&quot;&#xd;
+}</stringProp>
+                    <stringProp name="Argument.metadata">=</stringProp>
+                  </elementProp>
+                </collectionProp>
+              </elementProp>
+            </HTTPSamplerProxy>
+            <hashTree>
+              <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                <collectionProp name="Asserion.test_strings">
+                  <stringProp name="-1663743526">&quot;msg&quot;: &quot;成功&quot;</stringProp>
+                </collectionProp>
+                <stringProp name="Assertion.custom_message"></stringProp>
+                <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                <boolProp name="Assertion.assume_success">false</boolProp>
+                <intProp name="Assertion.test_type">16</intProp>
+              </ResponseAssertion>
+              <hashTree/>
+              <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="access_token-JSON提取器" enabled="true">
+                <stringProp name="JSONPostProcessor.referenceNames">access_token</stringProp>
+                <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.access_token</stringProp>
+                <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+              </JSONPostProcessor>
+              <hashTree/>
+              <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-1google验证登录-保存未成功的响应信息" enabled="true">
+                <boolProp name="resetInterpreter">false</boolProp>
+                <stringProp name="parameters"></stringProp>
+                <stringProp name="filename"></stringProp>
+                <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;成功&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/vpsport_admin_login2_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+              </BeanShellPostProcessor>
+              <hashTree/>
+            </hashTree>
+          </hashTree>
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员充值">
+            <boolProp name="TransactionController.parent">true</boolProp>
+            <boolProp name="TransactionController.includeTimers">false</boolProp>
+          </TransactionController>
+          <hashTree>
+            <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员充值-usdt">
+              <intProp name="ThroughputController.style">1</intProp>
+              <boolProp name="ThroughputController.perThread">false</boolProp>
+              <intProp name="ThroughputController.maxThroughput">1</intProp>
+              <FloatProperty>
+                <name>ThroughputController.percentThroughput</name>
+                <value>100.0</value>
+                <savedValue>0.0</savedValue>
+              </FloatProperty>
+            </ThroughputController>
+            <hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey-会员-usdt充值">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.path">/api/fund/deposit/usdtOrder</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">POST</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">{&quot;amount&quot;:${moneyrandom},&quot;channelTypeId&quot;:2,&quot;cryptoProtocol&quot;:&quot;TRC20&quot;,&quot;deviceId&quot;:&quot;e604167${randomno}e3f25${randomno}ac6b${randomno}${randomno}e6325cd980aa&quot;,&quot;optClient&quot;:${randomno}}</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器" enabled="true">
+                  <collectionProp name="HeaderManager.headers">
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">Authorization</stringProp>
+                      <stringProp name="Header.value">${access_token}</stringProp>
+                    </elementProp>
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">client</stringProp>
+                      <stringProp name="Header.value">${randomno}</stringProp>
+                    </elementProp>
+                    <elementProp name="content-type" elementType="Header">
+                      <stringProp name="Header.name">content-type</stringProp>
+                      <stringProp name="Header.value">application/json;charset=UTF-8</stringProp>
+                    </elementProp>
+                    <elementProp name="user-agent" elementType="Header">
+                      <stringProp name="Header.name">user-agent</stringProp>
+                      <stringProp name="Header.value">Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </HeaderManager>
+                <hashTree/>
+                <ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="固定定时器">
+                  <stringProp name="ConstantTimer.delay">300</stringProp>
+                </ConstantTimer>
+                <hashTree/>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="-1149187101">SUCCESS</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="orderNo-JSON提取器" enabled="true">
+                  <stringProp name="JSONPostProcessor.referenceNames">orderNo</stringProp>
+                  <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.orderNo</stringProp>
+                  <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                </JSONPostProcessor>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2usdt充值-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;&quot;msg&quot;: &quot;SUCCESS&quot;&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/usdt_charge_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey-会员-usdt充值订单获取" enabled="false">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.path">/api/fund/deposit/getOrder</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">POST</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">{&quot;orderNo&quot;:&quot;${orderNo}&quot;}</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器" enabled="true">
+                  <collectionProp name="HeaderManager.headers">
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">Authorization</stringProp>
+                      <stringProp name="Header.value">${access_token}</stringProp>
+                    </elementProp>
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">client</stringProp>
+                      <stringProp name="Header.value">4</stringProp>
+                    </elementProp>
+                    <elementProp name="content-type" elementType="Header">
+                      <stringProp name="Header.name">content-type</stringProp>
+                      <stringProp name="Header.value">application/json;charset=UTF-8</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </HeaderManager>
+                <hashTree/>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="-1149187101">SUCCESS</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2usdt充值订单查询-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;&quot;msg&quot;: &quot;SUCCESS&quot;&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/usdt_charge_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey-会员-usdt充值订单查看" enabled="false">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.path">/api/fund/deposit/get-order-status/${orderNo}</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">GET</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+                  <collectionProp name="Arguments.arguments"/>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器" enabled="true">
+                  <collectionProp name="HeaderManager.headers">
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">Authorization</stringProp>
+                      <stringProp name="Header.value">${access_token}</stringProp>
+                    </elementProp>
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">client</stringProp>
+                      <stringProp name="Header.value">4</stringProp>
+                    </elementProp>
+                    <elementProp name="content-type" elementType="Header">
+                      <stringProp name="Header.name">content-type</stringProp>
+                      <stringProp name="Header.value">application/json;charset=UTF-8</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </HeaderManager>
+                <hashTree/>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="-1149187101">SUCCESS</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="orderNo-JSON提取器" enabled="true">
+                  <stringProp name="JSONPostProcessor.referenceNames">orderNo</stringProp>
+                  <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.orderNo</stringProp>
+                  <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                </JSONPostProcessor>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2usdt充值订单查看-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;&quot;msg&quot;: &quot;SUCCESS&quot;&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/usdt_charge_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey-会员-usdt充值订单取消" enabled="false">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.path">/api/fund/deposit/cancel-order</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">PUT</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">{&quot;orderNo&quot;:&quot;${orderNo}&quot;}</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器" enabled="true">
+                  <collectionProp name="HeaderManager.headers">
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">Authorization</stringProp>
+                      <stringProp name="Header.value">${access_token}</stringProp>
+                    </elementProp>
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">client</stringProp>
+                      <stringProp name="Header.value">4</stringProp>
+                    </elementProp>
+                    <elementProp name="content-type" elementType="Header">
+                      <stringProp name="Header.name">content-type</stringProp>
+                      <stringProp name="Header.value">application/json;charset=UTF-8</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </HeaderManager>
+                <hashTree/>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="592564082">request success</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2usdt充值-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;&quot;msg&quot;: &quot;request success&quot;&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/usdt_charge_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+            </hashTree>
+            <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员充值-银联">
+              <intProp name="ThroughputController.style">1</intProp>
+              <boolProp name="ThroughputController.perThread">false</boolProp>
+              <intProp name="ThroughputController.maxThroughput">1</intProp>
+              <FloatProperty>
+                <name>ThroughputController.percentThroughput</name>
+                <value>100.0</value>
+                <savedValue>0.0</savedValue>
+              </FloatProperty>
+            </ThroughputController>
+            <hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey-会员-银联充值">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.path">/api/fund/deposit/order</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">POST</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">{&quot;amount&quot;:${moneyrandom},&quot;channelTypeId&quot;:35,&quot;realName&quot;:&quot;好急人&quot;,&quot;cryptoProtocol&quot;:&quot;TRC20&quot;,&quot;deviceId&quot;:&quot;e604167${randomno}e3f25${randomno}ac6b${randomno}${randomno}e6325cd980aa&quot;,&quot;optClient&quot;:${randomno}}</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                  <collectionProp name="HeaderManager.headers">
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">Authorization</stringProp>
+                      <stringProp name="Header.value">${access_token}</stringProp>
+                    </elementProp>
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">client</stringProp>
+                      <stringProp name="Header.value">${randomno}</stringProp>
+                    </elementProp>
+                    <elementProp name="content-type" elementType="Header">
+                      <stringProp name="Header.name">content-type</stringProp>
+                      <stringProp name="Header.value">application/json;charset=UTF-8</stringProp>
+                    </elementProp>
+                    <elementProp name="user-agent" elementType="Header">
+                      <stringProp name="Header.name">user-agent</stringProp>
+                      <stringProp name="Header.value">Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </HeaderManager>
+                <hashTree/>
+                <ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="固定定时器">
+                  <stringProp name="ConstantTimer.delay">300</stringProp>
+                </ConstantTimer>
+                <hashTree/>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言---仅跳转接口-无法成功断言" enabled="false">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="-1149187101">SUCCESS</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                  <stringProp name="TestPlan.comments">因为仅跳转 无法成功断言</stringProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="orderNo-JSON提取器" enabled="false">
+                  <stringProp name="JSONPostProcessor.referenceNames">orderNo</stringProp>
+                  <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.orderNo</stringProp>
+                  <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                </JSONPostProcessor>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2usdt充值-保存未成功的响应信息" enabled="false">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;&quot;msg&quot;: &quot;SUCCESS&quot;&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/usdt_charge_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+            </hashTree>
+          </hashTree>
+        </hashTree>
+        <TestFragmentController guiclass="TestFragmentControllerGui" testclass="TestFragmentController" testname="v体育会员资金调整及审核"/>
+        <hashTree>
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-后台用户登录-资金调整add-kingsvey">
+            <boolProp name="TransactionController.parent">true</boolProp>
+            <boolProp name="TransactionController.includeTimers">false</boolProp>
+          </TransactionController>
+          <hashTree>
+            <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="平台登录100%" enabled="false">
+              <intProp name="ThroughputController.style">1</intProp>
+              <boolProp name="ThroughputController.perThread">false</boolProp>
+              <intProp name="ThroughputController.maxThroughput">1</intProp>
+              <FloatProperty>
+                <name>ThroughputController.percentThroughput</name>
+                <value>100.0</value>
+                <savedValue>0.0</savedValue>
+              </FloatProperty>
+            </ThroughputController>
+            <hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="用户密码登录-login" enabled="true">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.path">/admin/auth/login</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">POST</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">{&#xd;
+    &quot;username&quot;: &quot;${username}&quot;,&#xd;
+    &quot;password&quot;: &quot;${password}&quot;,&#xd;
+    &quot;code&quot;: &quot;15&quot;,&#xd;
+    &quot;uuid&quot;: &quot;${uuid}&quot;,&#xd;
+    &quot;loginUrl&quot;: &quot;${IP}&quot;,&#xd;
+    &quot;userAgent&quot;: &quot;Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36&quot;&#xd;
+}</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="692454692">&quot;userName&quot;: &quot;${username}&quot;</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="userId-JSON提取器" enabled="true">
+                  <stringProp name="JSONPostProcessor.referenceNames">userId</stringProp>
+                  <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.userId</stringProp>
+                  <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                </JSONPostProcessor>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-1用户密码登录-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;&quot;userName&quot;: &quot;${username}&quot;&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/vpsport_admin_login1_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="用户密码登录-googleverify" enabled="true">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.path">/admin/auth/google/googleVerifyCodeCheck</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">POST</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">{&#xd;
+    &quot;username&quot;: &quot;${username}&quot;,&#xd;
+    &quot;googleVerifyCode&quot;: &quot;${googleVerifyCode}&quot;&#xd;
+}</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="-1663743526">&quot;msg&quot;: &quot;成功&quot;</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="access_token-JSON提取器" enabled="true">
+                  <stringProp name="JSONPostProcessor.referenceNames">access_token</stringProp>
+                  <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.access_token</stringProp>
+                  <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                </JSONPostProcessor>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-1google验证登录-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;成功&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/vpsport_admin_login2_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+            </hashTree>
+            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员资金调整">
+              <boolProp name="TransactionController.parent">true</boolProp>
+              <boolProp name="TransactionController.includeTimers">false</boolProp>
+            </TransactionController>
+            <hashTree>
+              <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员资金调整">
+                <intProp name="ThroughputController.style">1</intProp>
+                <boolProp name="ThroughputController.perThread">false</boolProp>
+                <intProp name="ThroughputController.maxThroughput">1</intProp>
+                <FloatProperty>
+                  <name>ThroughputController.percentThroughput</name>
+                  <value>100.0</value>
+                  <savedValue>0.0</savedValue>
+                </FloatProperty>
+              </ThroughputController>
+              <hashTree>
+                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey-资金调整-会员额度调整-会员余额查询">
+                  <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                  <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                  <stringProp name="HTTPSampler.domain">admin.cty6668.com</stringProp>
+                  <stringProp name="HTTPSampler.path">/admin/system/fund/wallet/getMemberWallet/${account_id}</stringProp>
+                  <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                  <stringProp name="HTTPSampler.method">POST</stringProp>
+                  <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                  <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
+                  <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="用户定义的变量">
+                    <collectionProp name="Arguments.arguments"/>
+                  </elementProp>
+                </HTTPSamplerProxy>
+                <hashTree>
+                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                    <collectionProp name="HeaderManager.headers">
+                      <elementProp name="" elementType="Header">
+                        <stringProp name="Header.name">authorization</stringProp>
+                        <stringProp name="Header.value">Bearer  ${access_token_admin1}</stringProp>
+                      </elementProp>
+                      <elementProp name="" elementType="Header">
+                        <stringProp name="Header.name">cookie</stringProp>
+                        <stringProp name="Header.value">Admin-Token ${access_token_admin1}</stringProp>
+                      </elementProp>
+                      <elementProp name="content-type" elementType="Header">
+                        <stringProp name="Header.name">content-type</stringProp>
+                        <stringProp name="Header.value">application/json;charset=UTF-8</stringProp>
+                      </elementProp>
+                    </collectionProp>
+                  </HeaderManager>
+                  <hashTree/>
+                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                    <collectionProp name="Asserion.test_strings">
+                      <stringProp name="1886179449">${account_id}</stringProp>
+                    </collectionProp>
+                    <stringProp name="Assertion.custom_message"></stringProp>
+                    <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                    <boolProp name="Assertion.assume_success">false</boolProp>
+                    <intProp name="Assertion.test_type">16</intProp>
+                  </ResponseAssertion>
+                  <hashTree/>
+                  <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="balancetNum-JSON提取器">
+                    <stringProp name="JSONPostProcessor.referenceNames">balancetNum</stringProp>
+                    <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.balancetNum</stringProp>
+                    <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                  </JSONPostProcessor>
+                  <hashTree/>
+                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2会员查询-保存未成功的响应信息" enabled="true">
+                    <boolProp name="resetInterpreter">false</boolProp>
+                    <stringProp name="parameters"></stringProp>
+                    <stringProp name="filename"></stringProp>
+                    <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;&quot;memberName&quot;: &quot;${account_id}&quot;&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/account_search_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                  </BeanShellPostProcessor>
+                  <hashTree/>
+                </hashTree>
+                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey-资金调整-会员额度调整-新增发起完成">
+                  <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                  <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                  <stringProp name="HTTPSampler.domain">admin.cty6668.com</stringProp>
+                  <stringProp name="HTTPSampler.path">/admin/system/fund/adjustment/add</stringProp>
+                  <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                  <stringProp name="HTTPSampler.method">POST</stringProp>
+                  <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                  <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                  <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                    <collectionProp name="Arguments.arguments">
+                      <elementProp name="" elementType="HTTPArgument">
+                        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                        <stringProp name="Argument.value">{&#xd;
+    &quot;userName&quot;: &quot;${account_id}&quot;,&#xd;
+    &quot;balancetNum&quot;: &quot;${balancetNum}&quot;,&#xd;
+    &quot;amount&quot;: &quot;${moneyrandom}&quot;,&#xd;
+    &quot;adjustType&quot;: &quot;0&quot;,&#xd;
+    &quot;multiple&quot;: &quot;1&quot;,&#xd;
+    &quot;adjustReason&quot;: &quot;3&quot;,&#xd;
+    &quot;remark&quot;: &quot;auto_jmeter_会员金额调整&quot;&#xd;
+}</stringProp>
+                        <stringProp name="Argument.metadata">=</stringProp>
+                      </elementProp>
+                    </collectionProp>
+                  </elementProp>
+                </HTTPSamplerProxy>
+                <hashTree>
+                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                    <collectionProp name="HeaderManager.headers">
+                      <elementProp name="" elementType="Header">
+                        <stringProp name="Header.name">authorization</stringProp>
+                        <stringProp name="Header.value">Bearer  ${access_token_admin1}</stringProp>
+                      </elementProp>
+                      <elementProp name="" elementType="Header">
+                        <stringProp name="Header.name">cookie</stringProp>
+                        <stringProp name="Header.value">Admin-Token ${access_token_admin1}</stringProp>
+                      </elementProp>
+                      <elementProp name="content-type" elementType="Header">
+                        <stringProp name="Header.name">content-type</stringProp>
+                        <stringProp name="Header.value">application/json;charset=UTF-8</stringProp>
+                      </elementProp>
+                    </collectionProp>
+                  </HeaderManager>
+                  <hashTree/>
+                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言">
+                    <collectionProp name="Asserion.test_strings">
+                      <stringProp name="-999492280">&quot;msg&quot;:&quot;成功&quot;</stringProp>
+                    </collectionProp>
+                    <stringProp name="Assertion.custom_message"></stringProp>
+                    <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                    <boolProp name="Assertion.assume_success">false</boolProp>
+                    <intProp name="Assertion.test_type">16</intProp>
+                  </ResponseAssertion>
+                  <hashTree/>
+                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2资金调整add-保存未成功的响应信息">
+                    <boolProp name="resetInterpreter">false</boolProp>
+                    <stringProp name="parameters"></stringProp>
+                    <stringProp name="filename"></stringProp>
+                    <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;成功&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/balance_add_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                  </BeanShellPostProcessor>
+                  <hashTree/>
+                </hashTree>
+              </hashTree>
+            </hashTree>
+          </hashTree>
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员资金调整审核-1审">
+            <boolProp name="TransactionController.parent">true</boolProp>
+            <boolProp name="TransactionController.includeTimers">false</boolProp>
+          </TransactionController>
+          <hashTree>
+            <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员资金调整-1审-通过">
+              <intProp name="ThroughputController.style">1</intProp>
+              <boolProp name="ThroughputController.perThread">false</boolProp>
+              <intProp name="ThroughputController.maxThroughput">1</intProp>
+              <FloatProperty>
+                <name>ThroughputController.percentThroughput</name>
+                <value>100.0</value>
+                <savedValue>0.0</savedValue>
+              </FloatProperty>
+            </ThroughputController>
+            <hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey11-资金调整审核-待审核订单查询">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.domain">admin.cty6668.com</stringProp>
+                <stringProp name="HTTPSampler.path">/admin/system/fund/adjustment/first-review/list?</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">GET</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">userName=${account_id}pageNum=1&amp;pageSize=10</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                  <collectionProp name="HeaderManager.headers">
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">authorization</stringProp>
+                      <stringProp name="Header.value">Bearer  ${access_token_admin2}</stringProp>
+                    </elementProp>
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">cookie</stringProp>
+                      <stringProp name="Header.value">Admin-Token ${access_token_admin2}</stringProp>
+                    </elementProp>
+                    <elementProp name="content-type" elementType="Header">
+                      <stringProp name="Header.name">content-type</stringProp>
+                      <stringProp name="Header.value">application/json;charset=UTF-8</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </HeaderManager>
+                <hashTree/>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="799375">成功</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="orderNo-JSON提取器" enabled="true">
+                  <stringProp name="JSONPostProcessor.referenceNames">orderNo</stringProp>
+                  <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.rows.[0].orderNo</stringProp>
+                  <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                </JSONPostProcessor>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-审核订单查询-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;成功&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/odernosearch1_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey11-资金调整审核-1审通过">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.domain">admin.cty6668.com</stringProp>
+                <stringProp name="HTTPSampler.path">/admin/system/fund/adjustment/first-review/single-review</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">POST</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">{&quot;optionType&quot;:&quot;0&quot;,&quot;orderNo&quot;:&quot;${orderNo}&quot;,&quot;remark&quot;:&quot;jmeter_auto_1review一审通过&quot;}</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                  <collectionProp name="HeaderManager.headers">
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">authorization</stringProp>
+                      <stringProp name="Header.value">Bearer  ${access_token_admin2}</stringProp>
+                    </elementProp>
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">cookie</stringProp>
+                      <stringProp name="Header.value">Admin-Token ${access_token_admin2}</stringProp>
+                    </elementProp>
+                    <elementProp name="content-type" elementType="Header">
+                      <stringProp name="Header.name">content-type</stringProp>
+                      <stringProp name="Header.value">application/json;charset=UTF-8</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </HeaderManager>
+                <hashTree/>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="799375">成功</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-审核通过1-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;成功&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/review1_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+            </hashTree>
+          </hashTree>
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员资金调整审核-2审">
+            <boolProp name="TransactionController.parent">true</boolProp>
+            <boolProp name="TransactionController.includeTimers">false</boolProp>
+          </TransactionController>
+          <hashTree>
+            <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员资金调整-2审-通过" enabled="true">
+              <intProp name="ThroughputController.style">1</intProp>
+              <boolProp name="ThroughputController.perThread">false</boolProp>
+              <intProp name="ThroughputController.maxThroughput">1</intProp>
+              <FloatProperty>
+                <name>ThroughputController.percentThroughput</name>
+                <value>100.0</value>
+                <savedValue>0.0</savedValue>
+              </FloatProperty>
+            </ThroughputController>
+            <hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey22-资金调整审核-待审核订单查询">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.domain">admin.cty6668.com</stringProp>
+                <stringProp name="HTTPSampler.path">/admin/system/fund/adjustment/final-review/list?</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">GET</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">userName=${account_id}pageNum=1&amp;pageSize=10</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                  <collectionProp name="HeaderManager.headers">
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">authorization</stringProp>
+                      <stringProp name="Header.value">Bearer  ${access_token_admin3}</stringProp>
+                    </elementProp>
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">cookie</stringProp>
+                      <stringProp name="Header.value">Admin-Token ${access_token_admin3}</stringProp>
+                    </elementProp>
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">content-type</stringProp>
+                      <stringProp name="Header.value">application/json;charset=UTF-8 </stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </HeaderManager>
+                <hashTree/>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="799375">成功</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="orderNo-JSON提取器" enabled="true">
+                  <stringProp name="JSONPostProcessor.referenceNames">orderNo1</stringProp>
+                  <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.rows.[0].orderNo</stringProp>
+                  <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                </JSONPostProcessor>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-审核订单查询-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;成功&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/odernosearch2_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey22-资金调整审核-2审通过">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.domain">admin.cty6668.com</stringProp>
+                <stringProp name="HTTPSampler.path">/admin/system/fund/adjustment/final-review/single-review</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">POST</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">{&quot;optionType&quot;:&quot;0&quot;,&quot;orderNo&quot;:&quot;${orderNo}&quot;,&quot;remark&quot;:&quot;jmeter_auto_1review222222222审通过&quot;}</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                  <collectionProp name="HeaderManager.headers">
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">authorization</stringProp>
+                      <stringProp name="Header.value">Bearer  ${access_token_admin3}</stringProp>
+                    </elementProp>
+                    <elementProp name="" elementType="Header">
+                      <stringProp name="Header.name">cookie</stringProp>
+                      <stringProp name="Header.value">Admin-Token ${access_token_admin3}</stringProp>
+                    </elementProp>
+                    <elementProp name="content-type" elementType="Header">
+                      <stringProp name="Header.name">content-type</stringProp>
+                      <stringProp name="Header.value">application/json;charset=UTF-8</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </HeaderManager>
+                <hashTree/>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="799375">成功</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-审核通过2-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;成功&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/review22_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+            </hashTree>
+          </hashTree>
+        </hashTree>
+        <TestFragmentController guiclass="TestFragmentControllerGui" testclass="TestFragmentController" testname="vty游戏上下分-会员客户端转入"/>
+        <hashTree>
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-游戏上下分-会员客户端转入">
+            <boolProp name="TransactionController.parent">true</boolProp>
+            <boolProp name="TransactionController.includeTimers">false</boolProp>
+          </TransactionController>
+          <hashTree>
+            <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="平台登录100%" enabled="false">
+              <intProp name="ThroughputController.style">1</intProp>
+              <boolProp name="ThroughputController.perThread">false</boolProp>
+              <intProp name="ThroughputController.maxThroughput">1</intProp>
+              <FloatProperty>
+                <name>ThroughputController.percentThroughput</name>
+                <value>100.0</value>
+                <savedValue>0.0</savedValue>
+              </FloatProperty>
+            </ThroughputController>
+            <hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="用户密码登录-login" enabled="true">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.path">/admin/auth/login</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">POST</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">{&#xd;
+    &quot;username&quot;: &quot;${username}&quot;,&#xd;
+    &quot;password&quot;: &quot;${password}&quot;,&#xd;
+    &quot;code&quot;: &quot;15&quot;,&#xd;
+    &quot;uuid&quot;: &quot;${uuid}&quot;,&#xd;
+    &quot;loginUrl&quot;: &quot;${IP}&quot;,&#xd;
+    &quot;userAgent&quot;: &quot;Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36&quot;&#xd;
+}</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="692454692">&quot;userName&quot;: &quot;${username}&quot;</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="userId-JSON提取器" enabled="true">
+                  <stringProp name="JSONPostProcessor.referenceNames">userId</stringProp>
+                  <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.userId</stringProp>
+                  <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                </JSONPostProcessor>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-1用户密码登录-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;&quot;userName&quot;: &quot;${username}&quot;&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/vpsport_admin_login1_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="用户密码登录-googleverify" enabled="true">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.path">/admin/auth/google/googleVerifyCodeCheck</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">POST</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">{&#xd;
+    &quot;username&quot;: &quot;${username}&quot;,&#xd;
+    &quot;googleVerifyCode&quot;: &quot;${googleVerifyCode}&quot;&#xd;
+}</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="-1663743526">&quot;msg&quot;: &quot;成功&quot;</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="access_token-JSON提取器" enabled="true">
+                  <stringProp name="JSONPostProcessor.referenceNames">access_token</stringProp>
+                  <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.access_token</stringProp>
+                  <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                </JSONPostProcessor>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-1google验证登录-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;成功&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/vpsport_admin_login2_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+            </hashTree>
+            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-游戏上下分-会员客户端转入">
+              <boolProp name="TransactionController.parent">true</boolProp>
+              <boolProp name="TransactionController.includeTimers">false</boolProp>
+            </TransactionController>
+            <hashTree>
+              <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台--游戏上下分-会员客户端转入">
+                <intProp name="ThroughputController.style">1</intProp>
+                <boolProp name="ThroughputController.perThread">false</boolProp>
+                <intProp name="ThroughputController.maxThroughput">1</intProp>
+                <FloatProperty>
+                  <name>ThroughputController.percentThroughput</name>
+                  <value>100.0</value>
+                  <savedValue>0.0</savedValue>
+                </FloatProperty>
+              </ThroughputController>
+              <hashTree>
+                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="accountToken-游戏上分-会员客户端转入">
+                  <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                  <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                  <stringProp name="HTTPSampler.path">/api/game/test/score/lobby/client/transfer/up</stringProp>
+                  <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                  <stringProp name="HTTPSampler.method">POST</stringProp>
+                  <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                  <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                  <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                    <collectionProp name="Arguments.arguments">
+                      <elementProp name="" elementType="HTTPArgument">
+                        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                        <stringProp name="Argument.value">{&#xd;
+    &quot;lobbyCode&quot;: &quot;PM_GAMING&quot; &#xd;
+}</stringProp>
+                        <stringProp name="Argument.metadata">=</stringProp>
+                      </elementProp>
+                    </collectionProp>
+                  </elementProp>
+                </HTTPSamplerProxy>
+                <hashTree>
+                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                    <collectionProp name="HeaderManager.headers">
+                      <elementProp name="" elementType="Header">
+                        <stringProp name="Header.name">authorization</stringProp>
+                        <stringProp name="Header.value">${access_token}</stringProp>
+                      </elementProp>
+                      <elementProp name="content-type" elementType="Header">
+                        <stringProp name="Header.name">content-type</stringProp>
+                        <stringProp name="Header.value">application/json;charset=UTF-8</stringProp>
+                      </elementProp>
+                      <elementProp name="" elementType="Header">
+                        <stringProp name="Header.name">Username</stringProp>
+                        <stringProp name="Header.value">account_id</stringProp>
+                      </elementProp>
+                    </collectionProp>
+                  </HeaderManager>
+                  <hashTree/>
+                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言">
+                    <collectionProp name="Asserion.test_strings">
+                      <stringProp name="1453384143">&quot;处理成功&quot;</stringProp>
+                    </collectionProp>
+                    <stringProp name="Assertion.custom_message"></stringProp>
+                    <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                    <boolProp name="Assertion.assume_success">false</boolProp>
+                    <intProp name="Assertion.test_type">16</intProp>
+                  </ResponseAssertion>
+                  <hashTree/>
+                  <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="balancetNum-JSON提取器" enabled="false">
+                    <stringProp name="JSONPostProcessor.referenceNames">balancetNum</stringProp>
+                    <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.balancetNum</stringProp>
+                    <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                  </JSONPostProcessor>
+                  <hashTree/>
+                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2上分接口查询-保存未成功的响应信息">
+                    <boolProp name="resetInterpreter">false</boolProp>
+                    <stringProp name="parameters"></stringProp>
+                    <stringProp name="filename"></stringProp>
+                    <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;处理成功&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/scoreUp_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                  </BeanShellPostProcessor>
+                  <hashTree/>
+                  <ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="固定定时器">
+                    <stringProp name="ConstantTimer.delay">300</stringProp>
+                  </ConstantTimer>
+                  <hashTree/>
+                </hashTree>
+                <ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="固定定时器">
+                  <stringProp name="ConstantTimer.delay">300</stringProp>
+                </ConstantTimer>
+                <hashTree/>
+                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="accountToken-游戏下分-会员客户端转入">
+                  <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                  <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                  <stringProp name="HTTPSampler.path">/api/game/test/score/lobby/client/transfer/down</stringProp>
+                  <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                  <stringProp name="HTTPSampler.method">POST</stringProp>
+                  <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                  <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                  <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                    <collectionProp name="Arguments.arguments">
+                      <elementProp name="" elementType="HTTPArgument">
+                        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                        <stringProp name="Argument.value">{&#xd;
+    &quot;lobbyCode&quot;: &quot;PM_GAMING&quot; &#xd;
+}</stringProp>
+                        <stringProp name="Argument.metadata">=</stringProp>
+                      </elementProp>
+                    </collectionProp>
+                  </elementProp>
+                </HTTPSamplerProxy>
+                <hashTree>
+                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                    <collectionProp name="HeaderManager.headers">
+                      <elementProp name="" elementType="Header">
+                        <stringProp name="Header.name">authorization</stringProp>
+                        <stringProp name="Header.value">${access_token}</stringProp>
+                      </elementProp>
+                      <elementProp name="content-type" elementType="Header">
+                        <stringProp name="Header.name">content-type</stringProp>
+                        <stringProp name="Header.value">application/json;charset=UTF-8</stringProp>
+                      </elementProp>
+                      <elementProp name="" elementType="Header">
+                        <stringProp name="Header.name">Username</stringProp>
+                        <stringProp name="Header.value">account_id</stringProp>
+                      </elementProp>
+                    </collectionProp>
+                  </HeaderManager>
+                  <hashTree/>
+                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言">
+                    <collectionProp name="Asserion.test_strings">
+                      <stringProp name="1453384143">&quot;处理成功&quot;</stringProp>
+                      <stringProp name="1138879867">失败: 有处理中的订单</stringProp>
+                    </collectionProp>
+                    <stringProp name="Assertion.custom_message"></stringProp>
+                    <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                    <boolProp name="Assertion.assume_success">false</boolProp>
+                    <intProp name="Assertion.test_type">48</intProp>
+                  </ResponseAssertion>
+                  <hashTree/>
+                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2下分接口查询-保存未成功的响应信息">
+                    <boolProp name="resetInterpreter">false</boolProp>
+                    <stringProp name="parameters"></stringProp>
+                    <stringProp name="filename"></stringProp>
+                    <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;处理成功&quot;) &lt;0){
+	  String filename = &quot;${filepath}/errorResponse/scoreDown_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                  </BeanShellPostProcessor>
+                  <hashTree/>
+                </hashTree>
+              </hashTree>
+            </hashTree>
+          </hashTree>
+        </hashTree>
+        <TestFragmentController guiclass="TestFragmentControllerGui" testclass="TestFragmentController" testname="vty-游戏金额转入"/>
+        <hashTree>
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-后台用户登录-游戏上分-kingsvey11-DB棋牌">
+            <boolProp name="TransactionController.parent">true</boolProp>
+            <boolProp name="TransactionController.includeTimers">false</boolProp>
+          </TransactionController>
+          <hashTree>
+            <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="平台登录100%" enabled="false">
+              <intProp name="ThroughputController.style">1</intProp>
+              <boolProp name="ThroughputController.perThread">false</boolProp>
+              <intProp name="ThroughputController.maxThroughput">1</intProp>
+              <FloatProperty>
+                <name>ThroughputController.percentThroughput</name>
+                <value>100.0</value>
+                <savedValue>0.0</savedValue>
+              </FloatProperty>
+            </ThroughputController>
+            <hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="用户密码登录-login" enabled="true">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.path">/admin/auth/login</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">POST</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">{&#xd;
+    &quot;username&quot;: &quot;${username}&quot;,&#xd;
+    &quot;password&quot;: &quot;${password}&quot;,&#xd;
+    &quot;code&quot;: &quot;15&quot;,&#xd;
+    &quot;uuid&quot;: &quot;${uuid}&quot;,&#xd;
+    &quot;loginUrl&quot;: &quot;${IP}&quot;,&#xd;
+    &quot;userAgent&quot;: &quot;Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36&quot;&#xd;
+}</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="692454692">&quot;userName&quot;: &quot;${username}&quot;</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="userId-JSON提取器" enabled="true">
+                  <stringProp name="JSONPostProcessor.referenceNames">userId</stringProp>
+                  <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.userId</stringProp>
+                  <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                </JSONPostProcessor>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-1用户密码登录-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;&quot;userName&quot;: &quot;${username}&quot;&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/vpsport_admin_login1_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="用户密码登录-googleverify" enabled="true">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.path">/admin/auth/google/googleVerifyCodeCheck</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">POST</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">{&#xd;
+    &quot;username&quot;: &quot;${username}&quot;,&#xd;
+    &quot;googleVerifyCode&quot;: &quot;${googleVerifyCode}&quot;&#xd;
+}</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="-1663743526">&quot;msg&quot;: &quot;成功&quot;</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="access_token-JSON提取器" enabled="true">
+                  <stringProp name="JSONPostProcessor.referenceNames">access_token</stringProp>
+                  <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.access_token</stringProp>
+                  <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                </JSONPostProcessor>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-1google验证登录-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;成功&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/vpsport_admin_login2_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+            </hashTree>
+            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员kingsvey11-DB棋牌-转入">
+              <boolProp name="TransactionController.parent">true</boolProp>
+              <boolProp name="TransactionController.includeTimers">false</boolProp>
+            </TransactionController>
+            <hashTree>
+              <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员kingsvey11-DB棋牌-转入">
+                <intProp name="ThroughputController.style">1</intProp>
+                <boolProp name="ThroughputController.perThread">false</boolProp>
+                <intProp name="ThroughputController.maxThroughput">1</intProp>
+                <FloatProperty>
+                  <name>ThroughputController.percentThroughput</name>
+                  <value>100.0</value>
+                  <savedValue>0.0</savedValue>
+                </FloatProperty>
+              </ThroughputController>
+              <hashTree>
+                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="V体育平台-会员kingsvey11-DB棋牌-转入">
+                  <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                  <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                  <stringProp name="HTTPSampler.domain">admin.cty6668.com</stringProp>
+                  <stringProp name="HTTPSampler.path">/admin/system/fund/wallet/transferIn</stringProp>
+                  <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                  <stringProp name="HTTPSampler.method">POST</stringProp>
+                  <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                  <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                  <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                    <collectionProp name="Arguments.arguments">
+                      <elementProp name="" elementType="HTTPArgument">
+                        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                        <stringProp name="Argument.value">{&quot;transferInAmount&quot;:1.12,&quot;lobbyCode&quot;:&quot;PM_POKER&quot;,&quot;userName&quot;:&quot;kingsvey11&quot;}</stringProp>
+                        <stringProp name="Argument.metadata">=</stringProp>
+                      </elementProp>
+                    </collectionProp>
+                  </elementProp>
+                </HTTPSamplerProxy>
+                <hashTree>
+                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                    <collectionProp name="HeaderManager.headers">
+                      <elementProp name="" elementType="Header">
+                        <stringProp name="Header.name">authorization</stringProp>
+                        <stringProp name="Header.value">Bearer  ${access_token_admin1}</stringProp>
+                      </elementProp>
+                      <elementProp name="" elementType="Header">
+                        <stringProp name="Header.name">cookie</stringProp>
+                        <stringProp name="Header.value">Admin-Token ${access_token_admin1}</stringProp>
+                      </elementProp>
+                      <elementProp name="content-type" elementType="Header">
+                        <stringProp name="Header.name">content-type</stringProp>
+                        <stringProp name="Header.value">application/json;charset=UTF-8</stringProp>
+                      </elementProp>
+                    </collectionProp>
+                  </HeaderManager>
+                  <hashTree/>
+                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言">
+                    <collectionProp name="Asserion.test_strings">
+                      <stringProp name="-999492280">&quot;msg&quot;:&quot;成功&quot;</stringProp>
+                    </collectionProp>
+                    <stringProp name="Assertion.custom_message"></stringProp>
+                    <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                    <boolProp name="Assertion.assume_success">false</boolProp>
+                    <intProp name="Assertion.test_type">16</intProp>
+                  </ResponseAssertion>
+                  <hashTree/>
+                  <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="balancetNum-JSON提取器" enabled="false">
+                    <stringProp name="JSONPostProcessor.referenceNames">balancetNum</stringProp>
+                    <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.balancetNum</stringProp>
+                    <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                  </JSONPostProcessor>
+                  <hashTree/>
+                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2游戏转入-保存未成功的响应信息">
+                    <boolProp name="resetInterpreter">false</boolProp>
+                    <stringProp name="parameters"></stringProp>
+                    <stringProp name="filename"></stringProp>
+                    <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;成功&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/transferIn_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                  </BeanShellPostProcessor>
+                  <hashTree/>
+                </hashTree>
+              </hashTree>
+            </hashTree>
+          </hashTree>
+        </hashTree>
+        <TestFragmentController guiclass="TestFragmentControllerGui" testclass="TestFragmentController" testname="vty-代理后台-代理代存加额"/>
+        <hashTree>
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-代理后台-代理代存加额">
+            <boolProp name="TransactionController.parent">true</boolProp>
+            <boolProp name="TransactionController.includeTimers">false</boolProp>
+          </TransactionController>
+          <hashTree>
+            <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="平台登录100%" enabled="false">
+              <intProp name="ThroughputController.style">1</intProp>
+              <boolProp name="ThroughputController.perThread">false</boolProp>
+              <intProp name="ThroughputController.maxThroughput">1</intProp>
+              <FloatProperty>
+                <name>ThroughputController.percentThroughput</name>
+                <value>100.0</value>
+                <savedValue>0.0</savedValue>
+              </FloatProperty>
+            </ThroughputController>
+            <hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="用户密码登录-login" enabled="true">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.path">/admin/auth/login</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">POST</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">{&#xd;
+    &quot;username&quot;: &quot;${username}&quot;,&#xd;
+    &quot;password&quot;: &quot;${password}&quot;,&#xd;
+    &quot;code&quot;: &quot;15&quot;,&#xd;
+    &quot;uuid&quot;: &quot;${uuid}&quot;,&#xd;
+    &quot;loginUrl&quot;: &quot;${IP}&quot;,&#xd;
+    &quot;userAgent&quot;: &quot;Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36&quot;&#xd;
+}</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="692454692">&quot;userName&quot;: &quot;${username}&quot;</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="userId-JSON提取器" enabled="true">
+                  <stringProp name="JSONPostProcessor.referenceNames">userId</stringProp>
+                  <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.userId</stringProp>
+                  <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                </JSONPostProcessor>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-1用户密码登录-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;&quot;userName&quot;: &quot;${username}&quot;&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/vpsport_admin_login1_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="用户密码登录-googleverify" enabled="true">
+                <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                <stringProp name="HTTPSampler.path">/admin/auth/google/googleVerifyCodeCheck</stringProp>
+                <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                <stringProp name="HTTPSampler.method">POST</stringProp>
+                <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                  <collectionProp name="Arguments.arguments">
+                    <elementProp name="" elementType="HTTPArgument">
+                      <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                      <stringProp name="Argument.value">{&#xd;
+    &quot;username&quot;: &quot;${username}&quot;,&#xd;
+    &quot;googleVerifyCode&quot;: &quot;${googleVerifyCode}&quot;&#xd;
+}</stringProp>
+                      <stringProp name="Argument.metadata">=</stringProp>
+                    </elementProp>
+                  </collectionProp>
+                </elementProp>
+              </HTTPSamplerProxy>
+              <hashTree>
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
+                  <collectionProp name="Asserion.test_strings">
+                    <stringProp name="-1663743526">&quot;msg&quot;: &quot;成功&quot;</stringProp>
+                  </collectionProp>
+                  <stringProp name="Assertion.custom_message"></stringProp>
+                  <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                  <boolProp name="Assertion.assume_success">false</boolProp>
+                  <intProp name="Assertion.test_type">16</intProp>
+                </ResponseAssertion>
+                <hashTree/>
+                <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="access_token-JSON提取器" enabled="true">
+                  <stringProp name="JSONPostProcessor.referenceNames">access_token</stringProp>
+                  <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.access_token</stringProp>
+                  <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                </JSONPostProcessor>
+                <hashTree/>
+                <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-1google验证登录-保存未成功的响应信息" enabled="true">
+                  <boolProp name="resetInterpreter">false</boolProp>
+                  <stringProp name="parameters"></stringProp>
+                  <stringProp name="filename"></stringProp>
+                  <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;成功&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/vpsport_admin_login2_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                </BeanShellPostProcessor>
+                <hashTree/>
+              </hashTree>
+            </hashTree>
+            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-代理后台-代理代存加额">
+              <boolProp name="TransactionController.parent">true</boolProp>
+              <boolProp name="TransactionController.includeTimers">false</boolProp>
+            </TransactionController>
+            <hashTree>
+              <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-代理后台-代理代存加额">
+                <intProp name="ThroughputController.style">1</intProp>
+                <boolProp name="ThroughputController.perThread">false</boolProp>
+                <intProp name="ThroughputController.maxThroughput">1</intProp>
+                <FloatProperty>
+                  <name>ThroughputController.percentThroughput</name>
+                  <value>100.0</value>
+                  <savedValue>0.0</savedValue>
+                </FloatProperty>
+              </ThroughputController>
+              <hashTree>
+                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="V体育平台-代理后台-代理代存加额">
+                  <intProp name="HTTPSampler.connect_timeout">120000</intProp>
+                  <intProp name="HTTPSampler.response_timeout">120000</intProp>
+                  <stringProp name="HTTPSampler.domain">pc.jqiuba55.com</stringProp>
+                  <stringProp name="HTTPSampler.path">/api/agent/finance/deposit/add</stringProp>
+                  <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+                  <stringProp name="HTTPSampler.method">POST</stringProp>
+                  <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+                  <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+                  <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+                    <collectionProp name="Arguments.arguments">
+                      <elementProp name="" elementType="HTTPArgument">
+                        <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                        <stringProp name="Argument.value">{&#xd;
+    &quot;accountType&quot;: 0,&#xd;
+    &quot;creditWalletType&quot;: 1,&#xd;
+    &quot;depositMoney&quot;: &quot;2.1${randomno}&quot;,&#xd;
+    &quot;depositType&quot;: 0,&#xd;
+    &quot;multiple&quot;: 1,&#xd;
+    &quot;mark&quot;: &quot;测试并发代理代存&quot;,&#xd;
+    &quot;payPassword&quot;: &quot;123456&quot;,&#xd;
+    &quot;subAgentName&quot;: &quot;king1234y&quot;,&#xd;
+    &quot;googleVerifyCode&quot;: &quot;&quot;&#xd;
+}</stringProp>
+                        <stringProp name="Argument.metadata">=</stringProp>
+                      </elementProp>
+                    </collectionProp>
+                  </elementProp>
+                </HTTPSamplerProxy>
+                <hashTree>
+                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                    <collectionProp name="HeaderManager.headers">
+                      <elementProp name="" elementType="Header">
+                        <stringProp name="Header.name">authorization</stringProp>
+                        <stringProp name="Header.value">${access_token_proxy}</stringProp>
+                      </elementProp>
+                      <elementProp name="content-type" elementType="Header">
+                        <stringProp name="Header.name">content-type</stringProp>
+                        <stringProp name="Header.value">application/json;charset=UTF-8</stringProp>
+                      </elementProp>
+                    </collectionProp>
+                  </HeaderManager>
+                  <hashTree/>
+                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言">
+                    <collectionProp name="Asserion.test_strings">
+                      <stringProp name="-1215066851">&quot;msg&quot;:&quot;代理代存申请-提交成功.&quot;</stringProp>
+                    </collectionProp>
+                    <stringProp name="Assertion.custom_message"></stringProp>
+                    <stringProp name="Assertion.test_field">Assertion.response_data</stringProp>
+                    <boolProp name="Assertion.assume_success">false</boolProp>
+                    <intProp name="Assertion.test_type">16</intProp>
+                  </ResponseAssertion>
+                  <hashTree/>
+                  <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="balancetNum-JSON提取器" enabled="false">
+                    <stringProp name="JSONPostProcessor.referenceNames">balancetNum</stringProp>
+                    <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.balancetNum</stringProp>
+                    <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
+                  </JSONPostProcessor>
+                  <hashTree/>
+                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2游戏转入-保存未成功的响应信息">
+                    <boolProp name="resetInterpreter">false</boolProp>
+                    <stringProp name="parameters"></stringProp>
+                    <stringProp name="filename"></stringProp>
+                    <stringProp name="script">import java.io.IOException;
+
+public void saveErrorResponse() throws IOException{
+ String response_data = prev.getResponseDataAsString();
+ if (response_data.indexOf(&quot;代理代存申请-提交成功&quot;) &lt;0){
+  String filename = &quot;${filepath}/errorResponse/proxyBalance_error.txt&quot;;
+  String data = ${__threadNum} + &quot;,&quot; + response_data;
+  try {
+       writer = new FileWriter(filename,true);
+       BufferedWriter bw = new BufferedWriter(writer);
+       bw.write(data);
+       bw.write(&quot;\r\n&quot;);
+       bw.flush();
+       writer.flush();
+       bw.close();
+       writer.close();
+      } catch (IOException e) {
+        e.printStackTrace();
+      }
+ }
+}
+saveErrorResponse();</stringProp>
+                  </BeanShellPostProcessor>
+                  <hashTree/>
+                </hashTree>
+              </hashTree>
+            </hashTree>
+          </hashTree>
+        </hashTree>
+      </hashTree>
+    </hashTree>
+  </hashTree>
+</jmeterTestPlan>
