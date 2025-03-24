@@ -1,0 +1,241 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1742730496064,1235,V体育平台-会员登录-充值订单-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,,false,,832,1020,10,10,null,0,662,1005
+1742730495910,1396,V体育平台-会员登录-充值订单-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,,false,,832,1020,10,10,null,0,654,1159
+1742730495910,1396,V体育平台-会员充值,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,,false,,832,1020,10,10,null,0,654,1159
+1742730495275,2032,V体育平台-会员登录-充值订单-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,,false,,832,1020,10,10,null,0,653,1794
+1742730496346,941,V体育平台-会员登录-充值订单-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,,false,,832,1020,10,10,null,0,673,709
+1742730496211,1293,kingsvey-会员-usdt充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,text,false,Test failed: text expected to contain /SUCCESS/,416,500,10,10,https://h5.cty6668.com/api/fund/deposit/usdtOrder,1293,0,1159
+1742730496064,1235,V体育平台-会员充值,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,,false,,832,1020,10,10,null,0,662,1005
+1742730496346,941,V体育平台-会员充值,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,,false,,832,1020,10,10,null,0,673,709
+1742730497857,103,kingsvey-会员-银联充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,text,true,,416,520,10,10,https://h5.cty6668.com/api/fund/deposit/order,103,0,0
+1742730496365,1132,kingsvey-会员-usdt充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,text,false,Test failed: text expected to contain /SUCCESS/,416,500,10,10,https://h5.cty6668.com/api/fund/deposit/usdtOrder,1131,0,1005
+1742730496661,838,kingsvey-会员-usdt充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,text,false,Test failed: text expected to contain /SUCCESS/,416,500,10,10,https://h5.cty6668.com/api/fund/deposit/usdtOrder,838,0,709
+1742730495275,2032,V体育平台-会员充值,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,,false,,832,1020,10,10,null,0,653,1794
+1742730497857,103,kingsvey-会员-银联充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,text,true,,416,520,10,10,https://h5.cty6668.com/api/fund/deposit/order,103,0,0
+1742730497857,103,kingsvey-会员-银联充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,text,true,,416,520,10,10,https://h5.cty6668.com/api/fund/deposit/order,103,0,0
+1742730495576,1929,kingsvey-会员-usdt充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,text,false,Test failed: text expected to contain /SUCCESS/,416,500,10,10,https://h5.cty6668.com/api/fund/deposit/usdtOrder,1929,0,1794
+1742730497857,103,kingsvey-会员-银联充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,text,true,,416,520,10,10,https://h5.cty6668.com/api/fund/deposit/order,103,0,0
+1742730495590,1736,V体育平台-会员登录-充值订单-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,,false,,820,1020,10,10,null,0,655,1479
+1742730495590,1736,V体育平台-会员充值,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,,false,,820,1020,10,10,null,0,655,1479
+1742730495891,1612,kingsvey-会员-usdt充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,text,false,Test failed: text expected to contain /SUCCESS/,416,500,10,10,https://h5.cty6668.com/api/fund/deposit/usdtOrder,1612,0,1479
+1742730497857,124,kingsvey-会员-银联充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,text,true,,404,520,10,10,https://h5.cty6668.com/api/fund/deposit/order,124,0,0
+1742730495747,1584,V体育平台-会员登录-充值订单-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,,false,,820,1020,10,10,null,0,651,1322
+1742730495747,1584,V体育平台-会员充值,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,,false,,820,1020,10,10,null,0,651,1322
+1742730496048,1460,kingsvey-会员-usdt充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,text,false,Test failed: text expected to contain /SUCCESS/,416,500,10,10,https://h5.cty6668.com/api/fund/deposit/usdtOrder,1460,0,1322
+1742730497857,124,kingsvey-会员-银联充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,text,true,,404,520,10,10,https://h5.cty6668.com/api/fund/deposit/order,124,0,0
+1742730496261,1054,V体育平台-会员登录-充值订单-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,,false,,820,1020,10,10,null,0,668,800
+1742730496261,1054,V体育平台-会员充值,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,,false,,820,1020,10,10,null,0,668,800
+1742730496570,929,kingsvey-会员-usdt充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,text,false,Test failed: text expected to contain /SUCCESS/,416,500,10,10,https://h5.cty6668.com/api/fund/deposit/usdtOrder,929,0,800
+1742730497857,125,kingsvey-会员-银联充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,text,true,,404,520,10,10,https://h5.cty6668.com/api/fund/deposit/order,125,0,0
+1742730495180,2345,V体育平台-会员登录-充值订单-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,,false,,847,1020,10,10,null,0,675,1821
+1742730495180,2345,V体育平台-会员充值,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,,false,,847,1020,10,10,null,0,675,1821
+1742730495549,2218,kingsvey-会员-usdt充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,text,false,Test failed: text expected to contain /SUCCESS/,443,500,10,10,https://h5.cty6668.com/api/fund/deposit/usdtOrder,2218,0,1821
+1742730498072,127,kingsvey-会员-银联充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,text,true,,404,520,10,10,https://h5.cty6668.com/api/fund/deposit/order,127,0,0
+1742730496160,1413,V体育平台-会员登录-充值订单-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,,false,,847,1020,10,10,null,0,636,894
+1742730496160,1413,V体育平台-会员充值,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,,false,,847,1020,10,10,null,0,636,894
+1742730496476,1291,kingsvey-会员-usdt充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,text,false,Test failed: text expected to contain /SUCCESS/,443,500,10,10,https://h5.cty6668.com/api/fund/deposit/usdtOrder,1291,0,894
+1742730498087,122,kingsvey-会员-银联充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,text,true,,404,520,10,10,https://h5.cty6668.com/api/fund/deposit/order,122,0,0
+1742730495418,2175,V体育平台-会员登录-充值订单-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,,false,,847,1020,10,10,null,0,620,1651
+1742730495418,2175,V体育平台-会员充值,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,,false,,847,1020,10,10,null,0,620,1651
+1742730495719,2049,kingsvey-会员-usdt充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,text,false,Test failed: text expected to contain /SUCCESS/,443,500,10,10,https://h5.cty6668.com/api/fund/deposit/usdtOrder,2049,0,1651
+1742730498087,126,kingsvey-会员-银联充值,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,text,true,,404,520,10,10,https://h5.cty6668.com/api/fund/deposit/order,126,0,0
+1742730498209,602,V体育平台-后台用户登录-资金调整add-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,,false,,7933,1676,10,10,null,0,21,255
+1742730497961,847,V体育平台-后台用户登录-资金调整add-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,,false,,7927,1676,10,10,null,0,24,248
+1742730498209,602,V体育平台-会员资金调整,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,,false,,7933,1676,10,10,null,0,21,255
+1742730497961,847,V体育平台-会员资金调整,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,,false,,7927,1676,10,10,null,0,24,248
+1742730498210,388,kingsvey-资金调整-会员额度调整-会员余额查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,text,true,,7653,746,10,10,https://admin.cty6668.com/admin/system/fund/wallet/getMemberWallet/kingsvey66,388,0,255
+1742730497962,418,kingsvey-资金调整-会员额度调整-会员余额查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,text,true,,7647,746,10,10,https://admin.cty6668.com/admin/system/fund/wallet/getMemberWallet/kingsvey66,418,0,248
+1742730498607,214,kingsvey-资金调整-会员额度调整-新增发起完成,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,text,false,"Test failed: text expected to contain /""msg"":""成功""/",280,930,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/add,214,0,0
+1742730498384,429,kingsvey-资金调整-会员额度调整-新增发起完成,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,text,false,"Test failed: text expected to contain /""msg"":""成功""/",280,930,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/add,429,0,0
+1742730497961,916,V体育平台-后台用户登录-资金调整add-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,,false,,7948,1676,10,10,null,0,11,248
+1742730497961,916,V体育平台-会员资金调整,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,,false,,7948,1676,10,10,null,0,11,248
+1742730497962,439,kingsvey-资金调整-会员额度调整-会员余额查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,text,true,,7668,746,10,10,https://admin.cty6668.com/admin/system/fund/wallet/getMemberWallet/kingsvey99,439,0,248
+1742730498404,477,kingsvey-资金调整-会员额度调整-新增发起完成,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,text,false,"Test failed: text expected to contain /""msg"":""成功""/",280,930,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/add,477,0,0
+1742730497983,933,V体育平台-后台用户登录-资金调整add-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,,false,,7948,1676,10,10,null,0,7,260
+1742730497983,933,V体育平台-会员资金调整,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,,false,,7948,1676,10,10,null,0,7,260
+1742730497983,404,kingsvey-资金调整-会员额度调整-会员余额查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,text,true,,7668,746,10,10,https://admin.cty6668.com/admin/system/fund/wallet/getMemberWallet/kingsvey88,404,0,260
+1742730498390,529,kingsvey-资金调整-会员额度调整-新增发起完成,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,text,false,"Test failed: text expected to contain /""msg"":""成功""/",280,930,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/add,529,0,0
+1742730497982,936,V体育平台-后台用户登录-资金调整add-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,,false,,7933,1676,10,10,null,0,7,252
+1742730497982,936,V体育平台-会员资金调整,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,,false,,7933,1676,10,10,null,0,7,252
+1742730497983,411,kingsvey-资金调整-会员额度调整-会员余额查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,text,true,,7653,746,10,10,https://admin.cty6668.com/admin/system/fund/wallet/getMemberWallet/kingsvey66,411,0,252
+1742730498397,525,kingsvey-资金调整-会员额度调整-新增发起完成,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,text,false,"Test failed: text expected to contain /""msg"":""成功""/",280,930,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/add,525,0,0
+1742730498213,783,V体育平台-后台用户登录-资金调整add-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,,false,,7948,1676,10,10,null,0,13,254
+1742730498213,783,V体育平台-会员资金调整,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,,false,,7948,1676,10,10,null,0,13,254
+1742730498214,384,kingsvey-资金调整-会员额度调整-会员余额查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,text,true,,7668,746,10,10,https://admin.cty6668.com/admin/system/fund/wallet/getMemberWallet/kingsvey88,384,0,254
+1742730498607,399,kingsvey-资金调整-会员额度调整-新增发起完成,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,text,false,"Test failed: text expected to contain /""msg"":""成功""/",280,930,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/add,398,0,0
+1742730497961,1040,V体育平台-后台用户登录-资金调整add-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,,false,,7948,1676,10,10,null,0,9,251
+1742730497961,1040,V体育平台-会员资金调整,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,,false,,7948,1676,10,10,null,0,9,251
+1742730497962,424,kingsvey-资金调整-会员额度调整-会员余额查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,text,true,,7668,746,10,10,https://admin.cty6668.com/admin/system/fund/wallet/getMemberWallet/kingsvey99,424,0,251
+1742730498390,616,kingsvey-资金调整-会员额度调整-新增发起完成,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,text,false,"Test failed: text expected to contain /""msg"":""成功""/",280,930,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/add,615,0,0
+1742730497961,1055,V体育平台-后台用户登录-资金调整add-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,,true,,7901,1676,10,10,null,0,6,256
+1742730497961,1055,V体育平台-会员资金调整,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,,true,,7901,1676,10,10,null,0,6,256
+1742730497962,441,kingsvey-资金调整-会员额度调整-会员余额查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,text,true,,7668,746,10,10,https://admin.cty6668.com/admin/system/fund/wallet/getMemberWallet/kingsvey88,441,0,256
+1742730498406,614,kingsvey-资金调整-会员额度调整-新增发起完成,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,text,true,,233,930,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/add,614,0,0
+1742730497981,1038,V体育平台-后台用户登录-资金调整add-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,,true,,7901,1676,10,10,null,0,8,247
+1742730497981,1038,V体育平台-会员资金调整,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,,true,,7901,1676,10,10,null,0,8,247
+1742730497982,398,kingsvey-资金调整-会员额度调整-会员余额查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,text,true,,7668,746,10,10,https://admin.cty6668.com/admin/system/fund/wallet/getMemberWallet/kingsvey99,398,0,247
+1742730498385,640,kingsvey-资金调整-会员额度调整-新增发起完成,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,text,true,,233,930,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/add,640,0,0
+1742730498200,833,V体育平台-后台用户登录-资金调整add-kingsvey,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,,false,,7948,1676,10,10,null,0,7,252
+1742730498200,833,V体育平台-会员资金调整,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,,false,,7948,1676,10,10,null,0,7,252
+1742730498201,377,kingsvey-资金调整-会员额度调整-会员余额查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,text,true,,7668,746,10,10,https://admin.cty6668.com/admin/system/fund/wallet/getMemberWallet/kingsvey99,377,0,252
+1742730498580,456,kingsvey-资金调整-会员额度调整-新增发起完成,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,text,false,"Test failed: text expected to contain /""msg"":""成功""/",280,930,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/add,456,0,0
+1742730498832,387,V体育平台-会员资金调整审核-1审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,,true,,2140,1612,10,10,null,0,4,0
+1742730498832,244,kingsvey11-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,text,true,,1907,774,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/list?,244,0,0
+1742730499079,143,kingsvey11-资金调整审核-1审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,text,true,,233,838,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/single-review,142,0,0
+1742730498924,318,V体育平台-会员资金调整审核-1审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,,true,,2140,1612,10,10,null,0,5,0
+1742730498924,155,kingsvey11-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,text,true,,1907,774,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/list?,155,0,0
+1742730499083,163,kingsvey11-资金调整审核-1审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,text,true,,233,838,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/single-review,163,0,0
+1742730498888,360,V体育平台-会员资金调整审核-1审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,,true,,2140,1612,10,10,null,0,7,0
+1742730498888,193,kingsvey11-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,text,true,,1907,774,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/list?,193,0,0
+1742730499086,167,kingsvey11-资金调整审核-1审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,text,true,,233,838,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/single-review,167,0,0
+1742730498925,325,V体育平台-会员资金调整审核-1审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,,true,,2140,1612,10,10,null,0,8,0
+1742730498925,152,kingsvey11-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,text,true,,1907,774,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/list?,152,0,0
+1742730499084,173,kingsvey11-资金调整审核-1审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,text,true,,233,838,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/single-review,173,0,0
+1742730498832,461,V体育平台-会员资金调整审核-1审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,,true,,2140,1612,10,10,null,0,5,0
+1742730498832,246,kingsvey11-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,text,true,,1907,774,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/list?,246,0,0
+1742730499081,215,kingsvey11-资金调整审核-1审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,text,true,,233,838,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/single-review,215,0,0
+1742730499027,317,V体育平台-会员资金调整审核-1审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,,true,,2140,1612,10,10,null,0,8,0
+1742730499028,172,kingsvey11-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,text,true,,1907,774,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/list?,172,0,0
+1742730499206,145,kingsvey11-资金调整审核-1审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,text,true,,233,838,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/single-review,145,0,0
+1742730499022,328,V体育平台-会员资金调整审核-1审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,,true,,2140,1612,10,10,null,0,7,0
+1742730499022,178,kingsvey11-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,text,true,,1907,774,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/list?,178,0,0
+1742730499206,150,kingsvey11-资金调整审核-1审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,text,true,,233,838,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/single-review,150,0,0
+1742730499009,340,V体育平台-会员资金调整审核-1审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,,true,,2140,1612,10,10,null,0,14,0
+1742730499010,184,kingsvey11-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,text,true,,1907,774,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/list?,184,0,0
+1742730499206,156,kingsvey11-资金调整审核-1审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,text,true,,233,838,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/single-review,156,0,0
+1742730499040,313,V体育平台-会员资金调整审核-1审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,,true,,2140,1612,10,10,null,0,12,0
+1742730499040,155,kingsvey11-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,text,true,,1907,774,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/list?,155,0,0
+1742730499206,158,kingsvey11-资金调整审核-1审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,text,true,,233,838,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/single-review,158,0,0
+1742730499010,345,V体育平台-会员资金调整审核-1审,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,,false,,2167,1612,10,10,null,0,13,0
+1742730499010,184,kingsvey11-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,text,true,,1907,774,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/list?,184,0,0
+1742730499205,161,kingsvey11-资金调整审核-1审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,text,false,Test failed: text expected to contain /成功/,260,838,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/first-review/single-review,161,0,0
+1742730499223,298,V体育平台-会员资金调整审核-2审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,,true,,2696,1604,10,10,null,0,2,0
+1742730499223,161,kingsvey22-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,text,true,,2463,767,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/list?,161,0,0
+1742730499385,137,kingsvey22-资金调整审核-2审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,text,true,,233,837,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/single-review,137,0,0
+1742730499258,263,V体育平台-会员资金调整审核-2审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,,true,,2696,1604,10,10,null,0,2,0
+1742730499258,126,kingsvey22-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,text,true,,2463,767,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/list?,126,0,0
+1742730499385,137,kingsvey22-资金调整审核-2审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,text,true,,233,837,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/single-review,137,0,0
+1742730499255,268,V体育平台-会员资金调整审核-2审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,,true,,2696,1604,10,10,null,0,2,0
+1742730499255,129,kingsvey22-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,text,true,,2463,767,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/list?,129,0,0
+1742730499385,139,kingsvey22-资金调整审核-2审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,text,true,,233,837,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/single-review,139,0,0
+1742730499298,258,V体育平台-会员资金调整审核-2审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,,true,,2696,1604,10,10,null,0,3,0
+1742730499299,130,kingsvey22-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,text,true,,2463,767,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/list?,129,0,0
+1742730499430,128,kingsvey22-资金调整审核-2审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,text,true,,233,837,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/single-review,128,0,0
+1742730499357,279,V体育平台-会员资金调整审核-2审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,,true,,2696,1604,10,10,null,0,4,0
+1742730499357,140,kingsvey22-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,text,true,,2463,767,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/list?,140,0,0
+1742730499499,139,kingsvey22-资金调整审核-2审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,text,true,,233,837,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/single-review,139,0,0
+1742730499365,272,V体育平台-会员资金调整审核-2审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,,true,,2696,1604,10,10,null,0,3,0
+1742730499365,132,kingsvey22-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,text,true,,2463,767,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/list?,132,0,0
+1742730499498,140,kingsvey22-资金调整审核-2审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,text,true,,233,837,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/single-review,140,0,0
+1742730499353,284,V体育平台-会员资金调整审核-2审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,,true,,2696,1604,10,10,null,0,4,0
+1742730499353,131,kingsvey22-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,text,true,,2463,767,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/list?,131,0,0
+1742730499485,153,kingsvey22-资金调整审核-2审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,text,true,,233,837,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/single-review,153,0,0
+1742730499248,388,V体育平台-会员资金调整审核-2审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,,true,,2696,1604,10,10,null,0,6,0
+1742730499248,134,kingsvey22-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,text,true,,2463,767,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/list?,134,0,0
+1742730499384,254,kingsvey22-资金调整审核-2审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,text,true,,233,837,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/single-review,254,0,0
+1742730499369,268,V体育平台-会员资金调整审核-2审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,,true,,2696,1604,10,10,null,0,5,0
+1742730499369,128,kingsvey22-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,text,true,,2463,767,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/list?,128,0,0
+1742730499498,140,kingsvey22-资金调整审核-2审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,text,true,,233,837,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/single-review,140,0,0
+1742730499363,273,V体育平台-会员资金调整审核-2审,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,,true,,2696,1604,10,10,null,0,6,0
+1742730499364,133,kingsvey22-资金调整审核-待审核订单查询,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,text,true,,2463,767,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/list?,133,0,0
+1742730499498,140,kingsvey22-资金调整审核-2审通过,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,text,true,,233,837,10,10,https://admin.cty6668.com/admin/system/fund/adjustment/final-review/single-review,140,0,0
+1742730499523,236,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,,false,,830,706,10,10,null,0,927,0
+1742730499523,236,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 2, number of failing samples : 2",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,,false,,830,706,10,10,null,0,927,0
+1742730500134,139,accountToken-游戏上分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,text,false,"Test failed: text expected to contain /""处理成功""/",415,352,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/up,139,0,0
+1742730500583,97,accountToken-游戏下分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,text,false,"Test failed: text expected something using /""处理成功""/	Test failed: text expected something using /失败: 有处理中的订单/	",415,354,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/down,97,0,0
+1742730499559,219,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,,false,,830,706,10,10,null,0,934,0
+1742730499559,219,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 2, number of failing samples : 2",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,,false,,830,706,10,10,null,0,934,0
+1742730500163,110,accountToken-游戏上分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,text,false,"Test failed: text expected to contain /""处理成功""/",415,352,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/up,110,0,0
+1742730500598,109,accountToken-游戏下分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,text,false,"Test failed: text expected something using /""处理成功""/	Test failed: text expected something using /失败: 有处理中的订单/	",415,354,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/down,109,0,0
+1742730499641,196,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,,false,,788,706,10,10,null,0,923,0
+1742730499641,196,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 2, number of failing samples : 2",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,,false,,788,706,10,10,null,0,923,0
+1742730500240,102,accountToken-游戏上分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,text,false,"Test failed: text expected to contain /""处理成功""/",373,352,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/up,102,0,0
+1742730500660,94,accountToken-游戏下分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,text,false,"Test failed: text expected something using /""处理成功""/	Test failed: text expected something using /失败: 有处理中的订单/	",415,354,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/down,94,0,0
+1742730499642,206,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,,false,,830,706,10,10,null,0,926,0
+1742730499642,206,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 2, number of failing samples : 2",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,,false,,830,706,10,10,null,0,926,0
+1742730500256,111,accountToken-游戏上分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,text,false,"Test failed: text expected to contain /""处理成功""/",415,352,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/up,110,0,0
+1742730500676,95,accountToken-游戏下分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,text,false,"Test failed: text expected something using /""处理成功""/	Test failed: text expected something using /失败: 有处理中的订单/	",415,354,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/down,95,0,0
+1742730499643,206,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,,false,,830,706,10,10,null,0,926,0
+1742730499643,206,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 2, number of failing samples : 2",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,,false,,830,706,10,10,null,0,926,0
+1742730500256,111,accountToken-游戏上分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,text,false,"Test failed: text expected to contain /""处理成功""/",415,352,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/up,110,0,0
+1742730500676,95,accountToken-游戏下分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,text,false,"Test failed: text expected something using /""处理成功""/	Test failed: text expected something using /失败: 有处理中的订单/	",415,354,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/down,95,0,0
+1742730499642,206,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,,false,,788,706,10,10,null,0,928,0
+1742730499642,206,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 2, number of failing samples : 2",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,,false,,788,706,10,10,null,0,928,0
+1742730500256,111,accountToken-游戏上分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,text,false,"Test failed: text expected to contain /""处理成功""/",373,352,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/up,111,0,0
+1742730500676,95,accountToken-游戏下分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,text,false,"Test failed: text expected something using /""处理成功""/	Test failed: text expected something using /失败: 有处理中的订单/	",415,354,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/down,95,0,0
+1742730499642,206,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,,false,,830,706,10,10,null,0,928,0
+1742730499642,206,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 2, number of failing samples : 2",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,,false,,830,706,10,10,null,0,928,0
+1742730500256,111,accountToken-游戏上分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,text,false,"Test failed: text expected to contain /""处理成功""/",415,352,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/up,110,0,0
+1742730500676,95,accountToken-游戏下分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,text,false,"Test failed: text expected something using /""处理成功""/	Test failed: text expected something using /失败: 有处理中的订单/	",415,354,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/down,95,0,0
+1742730499523,353,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,,false,,750,706,10,10,null,0,923,0
+1742730499523,353,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,,false,,750,706,10,10,null,0,923,0
+1742730500134,139,accountToken-游戏上分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,text,false,"Test failed: text expected to contain /""处理成功""/",373,352,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/up,139,0,0
+1742730500583,214,accountToken-游戏下分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,text,true,,377,354,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/down,214,0,0
+1742730500711,165,V体育平台-后台用户登录-游戏上分-kingsvey11-DB棋牌,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,,false,,269,803,10,10,null,0,2,0
+1742730500711,165,V体育平台-会员kingsvey11-DB棋牌-转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,,false,,269,803,10,10,null,0,2,0
+1742730500711,165,V体育平台-会员kingsvey11-DB棋牌-转入,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,text,false,"Test failed: text expected to contain /""msg"":""成功""/",269,803,10,10,https://admin.cty6668.com/admin/system/fund/wallet/transferIn,165,0,0
+1742730500774,140,V体育平台-后台用户登录-游戏上分-kingsvey11-DB棋牌,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,,false,,257,803,10,10,null,0,4,0
+1742730500774,140,V体育平台-会员kingsvey11-DB棋牌-转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,,false,,257,803,10,10,null,0,4,0
+1742730500774,140,V体育平台-会员kingsvey11-DB棋牌-转入,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,text,false,"Test failed: text expected to contain /""msg"":""成功""/",257,803,10,10,https://admin.cty6668.com/admin/system/fund/wallet/transferIn,140,0,0
+1742730500759,156,V体育平台-后台用户登录-游戏上分-kingsvey11-DB棋牌,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,,false,,257,803,10,10,null,0,5,0
+1742730500759,156,V体育平台-会员kingsvey11-DB棋牌-转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,,false,,257,803,10,10,null,0,5,0
+1742730500759,156,V体育平台-会员kingsvey11-DB棋牌-转入,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,text,false,"Test failed: text expected to contain /""msg"":""成功""/",257,803,10,10,https://admin.cty6668.com/admin/system/fund/wallet/transferIn,156,0,0
+1742730500775,151,V体育平台-后台用户登录-游戏上分-kingsvey11-DB棋牌,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,,false,,257,803,10,10,null,0,5,0
+1742730500775,151,V体育平台-会员kingsvey11-DB棋牌-转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,,false,,257,803,10,10,null,0,5,0
+1742730500775,151,V体育平台-会员kingsvey11-DB棋牌-转入,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,text,false,"Test failed: text expected to contain /""msg"":""成功""/",257,803,10,10,https://admin.cty6668.com/admin/system/fund/wallet/transferIn,151,0,0
+1742730500775,155,V体育平台-后台用户登录-游戏上分-kingsvey11-DB棋牌,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,,false,,257,803,10,10,null,0,2,0
+1742730500775,155,V体育平台-会员kingsvey11-DB棋牌-转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,,false,,257,803,10,10,null,0,2,0
+1742730500775,155,V体育平台-会员kingsvey11-DB棋牌-转入,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,text,false,"Test failed: text expected to contain /""msg"":""成功""/",257,803,10,10,https://admin.cty6668.com/admin/system/fund/wallet/transferIn,155,0,0
+1742730500773,161,V体育平台-后台用户登录-游戏上分-kingsvey11-DB棋牌,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,,false,,257,803,10,10,null,0,3,0
+1742730500773,161,V体育平台-会员kingsvey11-DB棋牌-转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,,false,,257,803,10,10,null,0,3,0
+1742730500774,161,V体育平台-会员kingsvey11-DB棋牌-转入,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,text,false,"Test failed: text expected to contain /""msg"":""成功""/",257,803,10,10,https://admin.cty6668.com/admin/system/fund/wallet/transferIn,161,0,0
+1742730500798,144,V体育平台-后台用户登录-游戏上分-kingsvey11-DB棋牌,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,,false,,257,803,10,10,null,0,2,0
+1742730500798,144,V体育平台-会员kingsvey11-DB棋牌-转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,,false,,257,803,10,10,null,0,2,0
+1742730500798,144,V体育平台-会员kingsvey11-DB棋牌-转入,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,text,false,"Test failed: text expected to contain /""msg"":""成功""/",257,803,10,10,https://admin.cty6668.com/admin/system/fund/wallet/transferIn,144,0,0
+1742730499525,523,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,,false,,750,706,10,10,null,0,921,0
+1742730499525,523,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 2, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,,false,,750,706,10,10,null,0,921,0
+1742730500134,139,accountToken-游戏上分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,text,false,"Test failed: text expected to contain /""处理成功""/",373,352,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/up,139,0,0
+1742730500583,384,accountToken-游戏下分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,text,true,,377,354,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/down,384,0,0
+1742730500686,424,V体育平台-后台用户登录-游戏上分-kingsvey11-DB棋牌,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,,true,,233,803,10,10,null,0,1,0
+1742730500686,424,V体育平台-会员kingsvey11-DB棋牌-转入,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,,true,,233,803,10,10,null,0,1,0
+1742730500686,424,V体育平台-会员kingsvey11-DB棋牌-转入,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,text,true,,233,803,10,10,https://admin.cty6668.com/admin/system/fund/wallet/transferIn,424,0,0
+1742730500968,142,V体育平台-后台用户登录-游戏上分-kingsvey11-DB棋牌,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,,false,,257,803,10,10,null,0,3,0
+1742730500969,142,V体育平台-会员kingsvey11-DB棋牌-转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,,false,,257,803,10,10,null,0,2,0
+1742730500969,142,V体育平台-会员kingsvey11-DB棋牌-转入,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,text,false,"Test failed: text expected to contain /""msg"":""成功""/",257,803,10,10,https://admin.cty6668.com/admin/system/fund/wallet/transferIn,142,0,0
+1742730500878,458,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,,true,,304,783,10,10,null,0,2,278
+1742730500878,458,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,,true,,304,783,10,10,null,0,2,278
+1742730500879,458,V体育平台-代理后台-代理代存加额,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-2,text,true,,304,783,10,10,https://pc.jqiuba55.com/api/agent/finance/deposit/add,458,0,278
+1742730499640,789,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,,true,,767,706,9,9,null,0,912,0
+1742730499640,789,V体育平台-游戏上下分-会员客户端转入,200,"Number of samples in transaction : 2, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,,true,,767,706,9,9,null,0,912,0
+1742730500240,666,accountToken-游戏上分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,text,true,,377,352,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/up,666,0,0
+1742730501214,123,accountToken-游戏下分-会员客户端转入,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,text,true,,390,354,10,10,https://h5.cty6668.com/api/game/test/score/lobby/client/transfer/down,123,0,0
+1742730500920,430,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,,true,,304,783,9,9,null,0,2,273
+1742730500920,430,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,,true,,304,783,9,9,null,0,2,273
+1742730500921,430,V体育平台-代理后台-代理代存加额,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-1,text,true,,304,783,9,9,https://pc.jqiuba55.com/api/agent/finance/deposit/add,430,0,273
+1742730500918,449,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,,true,,304,783,8,8,null,0,1,270
+1742730500918,449,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,,true,,304,783,8,8,null,0,1,270
+1742730500919,449,V体育平台-代理后台-代理代存加额,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-3,text,true,,304,783,8,8,https://pc.jqiuba55.com/api/agent/finance/deposit/add,449,0,270
+1742730500932,455,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,,true,,304,783,7,7,null,0,3,274
+1742730500932,455,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,,true,,304,783,7,7,null,0,3,274
+1742730500934,455,V体育平台-代理后台-代理代存加额,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-7,text,true,,304,783,7,7,https://pc.jqiuba55.com/api/agent/finance/deposit/add,455,0,274
+1742730500944,447,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,,true,,304,783,6,6,null,0,2,299
+1742730500944,447,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,,true,,304,783,6,6,null,0,2,299
+1742730500944,447,V体育平台-代理后台-代理代存加额,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-5,text,true,,304,783,6,6,https://pc.jqiuba55.com/api/agent/finance/deposit/add,447,0,299
+1742730500931,461,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,,true,,304,783,5,5,null,0,5,285
+1742730500931,461,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,,true,,304,783,5,5,null,0,5,285
+1742730500934,461,V体育平台-代理后台-代理代存加额,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-9,text,true,,304,783,5,5,https://pc.jqiuba55.com/api/agent/finance/deposit/add,461,0,285
+1742730500937,458,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,,true,,304,783,5,5,null,0,2,291
+1742730500937,458,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,,true,,304,783,5,5,null,0,2,291
+1742730500937,458,V体育平台-代理后台-代理代存加额,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-4,text,true,,304,783,5,5,https://pc.jqiuba55.com/api/agent/finance/deposit/add,458,0,291
+1742730501340,120,V体育平台-后台用户登录-游戏上分-kingsvey11-DB棋牌,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,,false,,257,803,3,3,null,0,3,0
+1742730501340,120,V体育平台-会员kingsvey11-DB棋牌-转入,200,"Number of samples in transaction : 1, number of failing samples : 1",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,,false,,257,803,3,3,null,0,3,0
+1742730501340,120,V体育平台-会员kingsvey11-DB棋牌-转入,200,OK,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,text,false,"Test failed: text expected to contain /""msg"":""成功""/",257,803,3,3,https://admin.cty6668.com/admin/system/fund/wallet/transferIn,120,0,0
+1742730501112,418,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,,true,,304,783,3,3,null,0,1,259
+1742730501112,418,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,,true,,304,783,3,3,null,0,1,259
+1742730501112,418,V体育平台-代理后台-代理代存加额,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-8,text,true,,304,783,3,3,https://pc.jqiuba55.com/api/agent/finance/deposit/add,418,0,259
+1742730501114,432,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,,true,,304,783,2,2,null,0,2,271
+1742730501114,432,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,,true,,304,783,2,2,null,0,2,271
+1742730501114,432,V体育平台-代理后台-代理代存加额,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-10,text,true,,304,783,2,2,https://pc.jqiuba55.com/api/agent/finance/deposit/add,432,0,271
+1742730501464,418,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,,true,,304,783,1,1,null,0,2,262
+1742730501464,418,V体育平台-代理后台-代理代存加额,200,"Number of samples in transaction : 1, number of failing samples : 0",V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,,true,,304,783,1,1,null,0,2,262
+1742730501464,418,V体育平台-代理后台-代理代存加额,200,,V体育平台-出入款上下分接口并发测试Redis2合1调整项 1-6,text,true,,304,783,1,1,https://pc.jqiuba55.com/api/agent/finance/deposit/add,418,0,262

@@ -1,0 +1,25 @@
+5,{"code":500,"msg":"余额不足","data":null}
+7,{"code":500,"msg":"前一个转入操作未结束，本次不允许转入","data":null}
+8,{"code":500,"msg":"余额不足","data":null}
+4,{"code":500,"msg":"前一个转入操作未结束，本次不允许转入","data":null}
+1,{"code":500,"msg":"前一个转入操作未结束，本次不允许转入","data":null}
+6,{"code":500,"msg":"前一个转入操作未结束，本次不允许转入","data":null}
+2,{"code":500,"msg":"前一个转入操作未结束，本次不允许转入","data":null}
+3,{"code":500,"msg":"余额不足","data":null}
+8,{"code":500,"msg":"前一个转入操作未结束，本次不允许转入","data":null}
+10,{"code":500,"msg":"余额不足","data":null}
+5,{"code":500,"msg":"余额不足","data":null}
+2,{"code":500,"msg":"前一个转入操作未结束，本次不允许转入","data":null}
+1,{"code":500,"msg":"余额不足","data":null}
+9,{"code":500,"msg":"前一个转入操作未结束，本次不允许转入","data":null}
+3,{"code":500,"msg":"前一个转入操作未结束，本次不允许转入","data":null}
+7,{"code":500,"msg":"余额不足","data":null}
+4,{"code":500,"msg":"前一个转入操作未结束，本次不允许转入","data":null}
+5,{"code":500,"msg":"余额不足","data":null}
+10,{"code":500,"msg":"前一个转入操作未结束，本次不允许转入","data":null}
+6,{"code":500,"msg":"前一个转入操作未结束，本次不允许转入","data":null}
+1,{"code":500,"msg":"前一个转入操作未结束，本次不允许转入","data":null}
+8,{"code":500,"msg":"余额不足","data":null}
+7,{"code":500,"msg":"余额不足","data":null}
+9,{"code":500,"msg":"转入失败: 有处理中的订单","data":null}
+2,{"code":500,"msg":"余额不足","data":null}
