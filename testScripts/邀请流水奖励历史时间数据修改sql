@@ -1,0 +1,19 @@
+use `sports_member`	;
+update sports_member.member_info set reg_time = '2024-04-13 16:42:28'  where user_name = 'tingyu101';
+update sports_member.member_info set reg_time = '2024-04-13 17:42:28'  where user_name = 'tingyu106';
+update sports_member.member_info set reg_time = '2024-04-13 17:41:05'  where user_name = 'tingyu105';
+update sports_member.member_info set reg_time = '2024-04-13 17:43:55'  where user_name = 'tingyu107';
+
+test中文测试环境要求流水奖励相关测试数据时间修改为2024年
+
+update sports_member.invite_info set create_time = '2024-04-13 17:42:28'  , sub_reg_time = '2024-04-13 17:42:28'  where sub_name = 'tingyu106';
+update sports_member.invite_info set create_time = '2024-04-13 17:41:05'  , sub_reg_time = '2024-04-13 17:41:05'  where sub_name = 'tingyu105';
+update sports_member.invite_info set create_time = '2024-04-13 17:43:55'  , sub_reg_time = '2024-04-13 17:43:55'  where sub_name = 'tingyu107';
+
+
+
+update sports_report.report_game_order_day  set  report_day = '20240413'  where user_name like '%tingyu10%';
+update sports_report.report_game_order_day  set  update_time = '2024-04-13 18:30:00'  where user_name like '%tingyu10%';
+
+
+update sports_member.invite_bet_award  set create_time = '2024-04-13 18:31:17', update_time = '2024-04-13 18:31:17'  where  sub_name  like '%tingyu10%';
