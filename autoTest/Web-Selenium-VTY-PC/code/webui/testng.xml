@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite"  parallel="tests" thread-count="2" >
+    <parameter name="propertiesUrl" value="src/test/resources/config/config.properties"/>
+    <test verbose="10" preserve-order="true" name="HrmsTest">
+        <parameter name="browseNumber" value="1"/>
+        <parameter name="testName" value="HrmsQueryTest"/>
+        <groups>
+            <dependencies>
+                <group name="hrmsQuery" depends-on="hrmsLogin"/>
+            </dependencies>
+        </groups>
+        <classes>
+            <class name="com.test.testCases.vtyPCLoginTest"/>
+            <class name="com.test.testCases.betPCTest"/>
+        </classes>
+    </test>
+    <test verbose="10" preserve-order="true" name=" baiduTest">
+        <parameter name="browseNumber" value="2"/>
+        <groups>
+            <run>
+                <include name="baiduTest"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.test.testCases.BaiduTest"/>
+        </classes>
+    </test>
+    <listeners>
+        <listener class-name="com.test.testListener.TestLogListener"/>
+        <listener class-name="com.test.testListener.TestReportListener"/>
+    </listeners>
+</suite>
