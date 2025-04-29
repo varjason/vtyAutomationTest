@@ -1,0 +1,523 @@
+2025-04-28 10:05:08.796 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 10:05:08.796 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 10:05:08.904 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 10:05:09.095 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 10:05:09.122 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 10:05:09.124 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 10:05:09.127 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 10:05:09.211 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 10:05:09.231 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 10:05:10.994 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 10:05:11.152 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 10:05:11.233 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 10:05:11.233 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 10:05:14.950 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 10:05:18.455 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 10:05:19.040 [TestNG-tests-1-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 10:05:29.103 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.cssSelector: .account-name > span (tried for 8 second(s) with 500 milliseconds interval)========
+2025-04-28 10:05:30.307 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 10:05:30.388 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 10:05:30.423 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 10:18:40.769 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 10:18:40.769 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 10:18:40.841 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 10:18:41.042 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 10:18:41.050 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 10:18:41.051 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 10:18:41.052 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 10:18:41.135 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 10:18:41.150 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 10:18:42.924 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 10:18:43.079 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 10:18:43.155 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 10:18:43.155 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 10:18:46.811 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 10:18:49.624 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 10:18:50.130 [TestNG-tests-1-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 10:19:00.225 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: //div[@id='app']/div/section/section/header/div/div/div/div[2]/div/div/div/span (tried for 8 second(s) with 500 milliseconds interval)========
+2025-04-28 10:19:01.533 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 10:19:01.611 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 10:19:01.652 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 10:46:30.300 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 10:46:30.300 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 10:46:30.370 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 10:46:30.550 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 10:46:30.557 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 10:46:30.558 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 10:46:30.559 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 10:46:30.638 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 10:46:30.654 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 10:46:32.765 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 10:46:32.920 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 10:46:33.003 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 10:46:33.003 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 10:46:37.753 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 10:46:42.602 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 10:46:43.154 [TestNG-tests-1-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 10:46:53.181 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: //div[@id='app']/div/section/section/header/div/div/div/div[2]/div/div/div/span (tried for 8 second(s) with 500 milliseconds interval)========
+2025-04-28 10:46:54.464 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 10:46:54.545 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 10:46:54.582 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 11:01:59.423 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 11:01:59.423 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 11:01:59.495 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 11:01:59.681 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 11:01:59.688 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 11:01:59.690 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 11:01:59.691 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 11:01:59.771 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 11:01:59.790 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 11:02:01.758 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 11:02:01.917 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 11:02:02.001 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 11:02:02.003 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 11:02:05.590 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 11:02:08.699 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 11:02:09.211 [TestNG-tests-1-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 11:02:19.311 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: //div[@id='app']/div/section/section/header/div/div/div/div[2]/div/div/div/span (tried for 8 second(s) with 500 milliseconds interval)========
+2025-04-28 11:02:20.481 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 11:02:20.575 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 11:02:20.624 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 13:04:24.644 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 13:04:24.644 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 13:04:24.732 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 13:04:24.920 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 13:04:24.928 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 13:04:24.929 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 13:04:24.932 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 13:04:25.014 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 13:04:25.031 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 13:04:27.087 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 13:04:27.245 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 13:04:27.326 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 13:04:27.326 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 13:04:31.007 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 13:04:34.226 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 13:04:34.851 [TestNG-tests-1-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 13:04:44.884 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: //div[@id='app']/div/section/section/header/div/div/div/div[2]/div/div/div/span (tried for 8 second(s) with 500 milliseconds interval)========
+2025-04-28 13:04:46.179 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 13:04:46.259 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 13:04:46.277 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 13:10:09.923 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 13:10:09.923 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 13:10:10.001 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 13:10:10.186 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 13:10:10.193 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 13:10:10.195 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 13:10:10.197 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 13:10:10.280 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 13:10:10.302 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 13:10:12.452 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 13:10:12.611 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 13:10:12.705 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 13:10:12.705 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 13:10:16.430 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 13:10:19.743 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 13:10:20.257 [TestNG-tests-1-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 13:10:30.300 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: //div[@id='app']/div/section/section/header/div/div/div/div[2]/div/div/div/span (tried for 8 second(s) with 500 milliseconds interval)========
+2025-04-28 13:10:31.596 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 13:10:31.676 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 13:10:31.707 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 13:46:49.439 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 13:46:49.439 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 13:46:49.509 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 13:46:49.702 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 13:46:49.709 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 13:46:49.711 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 13:46:49.713 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 13:46:49.794 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 13:46:49.808 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 13:46:52.428 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 13:46:52.592 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 13:46:52.695 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 13:46:52.695 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 13:46:57.448 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 13:47:00.958 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 13:47:01.666 [TestNG-tests-1-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 13:47:11.767 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: //div[@id='app']/div/section/section/header/div/div/div/div[2]/div/div/div/span (tried for 8 second(s) with 500 milliseconds interval)========
+2025-04-28 13:47:13.151 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 13:47:13.230 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 13:47:13.249 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 13:49:19.923 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 13:49:19.923 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 13:49:19.990 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 13:49:20.192 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 13:49:20.198 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 13:49:20.199 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 13:49:20.201 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 13:49:20.281 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 13:49:20.302 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 13:49:22.745 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 13:49:22.903 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 13:49:23.003 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 13:49:23.003 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 13:49:28.010 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 13:49:30.836 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 13:49:31.435 [TestNG-tests-1-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 13:49:41.531 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: //div[@id='app']/div/section/section/header/div/div/div/div[2]/div/div/div/span (tried for 8 second(s) with 500 milliseconds interval)========
+2025-04-28 13:49:42.761 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 13:49:42.841 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 13:49:42.861 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 14:13:05.654 [main-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 14:13:05.848 [main-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 14:13:06.199 [main-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 14:13:11.493 [main-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 14:13:15.233 [main-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 14:13:15.924 [main-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 14:13:26.824 [main-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 14:13:26.904 [main-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 14:14:49.710 [main-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 14:14:49.895 [main-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 14:14:50.030 [main-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 14:14:54.433 [main-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 14:14:57.670 [main-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 14:14:58.113 [main-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 14:24:22.782 [main-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 14:24:22.970 [main-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 14:24:23.077 [main-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 14:24:27.811 [main-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 14:24:31.063 [main-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 14:28:52.746 [main-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 14:29:42.661 [main-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 14:29:42.868 [main-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 14:29:42.993 [main-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 14:29:48.205 [main-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 14:29:50.866 [main-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 14:31:39.537 [main-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 14:31:39.941 [main-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 14:31:40.031 [main-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 14:31:45.646 [main-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 14:31:48.748 [main-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 14:32:44.752 [main-34] INFO  com.test.BaseTest.SliderCaptcha - 进入执行slidercaptcha
+2025-04-28 14:32:44.752 [main-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 14:32:44.752 [main-34] INFO  com.test.BaseTest.SliderCaptcha - 进入执行slidercaptcha
+2025-04-28 14:32:50.492 [main-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 14:32:50.678 [main-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 14:32:51.492 [main-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 14:32:56.390 [main-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 14:33:01.724 [main-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 14:33:46.245 [main-34] INFO  com.test.BaseTest.SliderCaptcha - 进入执行slidercaptcha
+2025-04-28 14:33:55.914 [main-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 14:43:26.751 [main-34] INFO  com.test.BaseTest.SliderCaptcha - 进入执行slidercaptcha
+2025-04-28 14:43:44.794 [main-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 14:43:45.013 [main-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 14:43:45.418 [main-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 14:43:50.166 [main-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 14:43:54.435 [main-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 14:44:29.414 [main-34] INFO  com.test.BaseTest.SliderCaptcha - 进入执行slidercaptcha
+2025-04-28 14:44:51.468 [main-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 14:45:00.671 [main-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 14:45:00.869 [main-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 14:45:01.160 [main-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 14:45:06.514 [main-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 14:45:12.351 [main-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 14:45:43.548 [main-34] INFO  com.test.BaseTest.SliderCaptcha - 进入执行slidercaptcha
+2025-04-28 14:45:46.507 [main-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 14:47:40.184 [main-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 14:47:40.188 [main-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 14:50:23.774 [main-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 14:50:23.977 [main-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 14:50:24.119 [main-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 14:50:29.205 [main-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 14:50:31.878 [main-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 14:50:32.501 [main-34] INFO  com.test.BaseTest.SliderCaptcha - 进入执行slidercaptcha
+2025-04-28 14:50:32.502 [main-48] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-04-28 14:50:48.240 [main-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 14:50:48.345 [main-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 19:20:29.753 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 19:20:29.753 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 19:20:29.827 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 19:20:30.018 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 19:20:30.025 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 19:20:30.026 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 19:20:30.033 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 19:20:30.117 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 19:20:30.131 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 19:20:32.024 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 19:20:32.183 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 19:20:32.304 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 19:20:32.304 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 19:20:36.735 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 19:20:39.281 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 19:20:47.666 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=135.0.7049.115)
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.11', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 135.0.7049.115, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53220}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a84465c1d3c4e2002503eb4e9f145c3a
+*** Element info: {Using=class name, value=geetest_slice_bg}========
+2025-04-28 19:20:49.146 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 19:20:49.225 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 19:20:49.245 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 20:55:51.882 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 20:55:51.882 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 20:55:51.954 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 20:55:52.136 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 20:55:52.143 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 20:55:52.144 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 20:55:52.146 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 20:55:52.225 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 20:55:52.242 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 20:55:54.151 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 20:55:54.309 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 20:55:54.438 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 20:55:54.438 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 20:55:59.045 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 20:56:01.795 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 20:56:15.761 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":".geetest_slice_bg"}
+  (Session info: chrome=135.0.7049.115)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.11', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 135.0.7049.115, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58579}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 77ebbebc77115deb13d2891a67110158
+*** Element info: {Using=class name, value=geetest_slice_bg}========
+2025-04-28 20:56:17.062 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 20:56:17.141 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 20:56:17.171 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 21:00:33.467 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 21:00:33.467 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 21:00:33.545 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 21:00:33.728 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:00:33.734 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 21:00:33.738 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:00:33.740 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:00:33.819 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 21:00:33.839 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 21:00:35.630 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 21:00:35.790 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:00:36.077 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 21:00:36.077 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 21:00:40.576 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 21:00:43.970 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 21:01:09.256 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.WebDriverException: java.net.ConnectException: Failed to connect to localhost/0:0:0:0:0:0:0:1:56884
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.11', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: driver.version: RemoteWebDriver========
+2025-04-28 21:01:13.355 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.WebDriverException: java.net.ConnectException: Failed to connect to localhost/0:0:0:0:0:0:0:1:56884
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.11', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: driver.version: RemoteWebDriver========
+2025-04-28 21:01:22.067 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 21:22:58.584 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 21:22:58.584 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 21:22:58.657 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 21:22:58.838 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:22:58.848 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 21:22:58.850 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:22:58.853 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:22:58.932 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 21:22:58.952 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 21:23:01.062 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 21:23:01.216 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:23:01.329 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 21:23:01.329 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 21:23:06.214 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 21:23:09.039 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 21:23:22.961 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[5]/div/div/div[2]/div/div/div/div[2]"}
+  (Session info: chrome=135.0.7049.115)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.11', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 135.0.7049.115, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61682}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 15de9a266cbf558de624d1cd14d2e9b1
+*** Element info: {Using=xpath, value=//div[5]/div/div/div[2]/div/div/div/div[2]}========
+2025-04-28 21:23:24.381 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 21:23:24.458 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 21:23:24.473 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 21:24:02.540 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 21:24:02.540 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 21:24:02.614 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 21:24:02.805 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:24:02.810 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 21:24:02.813 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:24:02.814 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:24:02.893 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 21:24:02.907 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 21:24:04.358 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 21:24:04.512 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:24:04.666 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 21:24:04.666 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 21:24:09.320 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 21:24:12.095 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 21:24:26.101 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[5]/div/div/div[2]/div/div/div/div[2]"}
+  (Session info: chrome=135.0.7049.115)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.11', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 135.0.7049.115, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62000}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 399cf372e89b8548365fce0cd5c4693e
+*** Element info: {Using=xpath, value=//div[5]/div/div/div[2]/div/div/div/div[2]}========
+2025-04-28 21:24:27.511 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 21:24:27.589 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 21:24:27.600 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 21:24:58.988 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 21:24:58.988 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 21:24:59.064 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 21:24:59.243 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:24:59.251 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 21:24:59.252 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:24:59.253 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:24:59.335 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 21:24:59.349 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 21:25:01.233 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 21:25:01.387 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:25:01.516 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 21:25:01.516 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 21:25:06.121 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 21:25:08.614 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 21:25:12.375 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.net.MalformedURLException========
+2025-04-28 21:25:13.523 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 21:25:13.602 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 21:25:13.617 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 21:27:32.956 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 21:27:32.956 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 21:27:33.036 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 21:27:33.213 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:27:33.218 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 21:27:33.220 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:27:33.222 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:27:33.300 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 21:27:33.319 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 21:27:35.366 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 21:27:35.524 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:27:36.106 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 21:27:36.106 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 21:27:40.694 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 21:27:45.761 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 21:27:49.635 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.net.MalformedURLException========
+2025-04-28 21:27:50.775 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 21:27:50.855 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 21:27:50.867 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 21:29:57.603 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 21:29:57.603 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 21:29:57.674 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 21:29:57.856 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:29:57.862 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 21:29:57.863 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:29:57.864 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:29:57.946 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 21:29:57.961 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 21:29:59.719 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 21:29:59.874 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:30:00.023 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 21:30:00.023 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 21:30:04.206 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 21:30:06.796 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 21:30:08.733 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.net.MalformedURLException========
+2025-04-28 21:30:09.866 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 21:30:09.947 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 21:30:09.962 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 21:30:55.882 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 21:30:55.882 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 21:30:55.953 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 21:30:56.131 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:30:56.137 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 21:30:56.139 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:30:56.141 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:30:56.218 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 21:30:56.233 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 21:30:58.273 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 21:30:58.429 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:30:58.594 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 21:30:58.594 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 21:31:03.624 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 21:31:06.581 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 21:32:07.269 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.net.MalformedURLException========
+2025-04-28 21:32:08.473 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 21:32:08.554 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 21:32:08.572 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-28 21:43:02.315 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-28 21:43:02.315 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-28 21:43:02.388 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-28 21:43:02.568 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:43:02.576 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-28 21:43:02.577 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:43:02.579 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-28 21:43:02.660 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 21:43:02.674 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-28 21:43:04.571 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-28 21:43:04.724 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-28 21:43:04.829 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-28 21:43:04.830 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-28 21:43:09.805 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-28 21:43:12.887 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-28 21:44:13.837 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=135.0.7049.115)
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.11', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 135.0.7049.115, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64612}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ceed66fbf5dc9b33687861e9c2aa47ee
+*** Element info: {Using=xpath, value=//div[5]/div/div/div[2]/div/div/div/div[2]}========
+2025-04-28 21:44:13.937 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.NoSuchSessionException: invalid session id
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.11', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 135.0.7049.115, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64612}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ceed66fbf5dc9b33687861e9c2aa47ee========
+2025-04-28 21:44:14.483 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-04-28 21:44:14.560 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-28 21:44:14.573 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================

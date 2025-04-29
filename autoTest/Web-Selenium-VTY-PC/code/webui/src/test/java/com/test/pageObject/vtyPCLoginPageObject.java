@@ -1,8 +1,9 @@
 package com.test.pageObject;
 
-import com.hand.utils.PropertyReader;
+import com.test.commonObject.SliderCaptcha;
+import com.vty.utils.PropertyReader;
 import com.test.commonObject.LoginObject;
-import com.test.pageLocator.HrmsLoginLocator;
+import com.test.pageLocator.vtyPCLoginLocator;
 import lombok.extern.slf4j.Slf4j;
 
 import java.io.IOException;
@@ -15,42 +16,85 @@ import java.io.IOException;
  **/
 
 @Slf4j
-public class HrmsLoginPageObject extends LoginObject {
-    protected String hrmsUrl;
-    protected String hrmsPagename;
-    protected String hrmsTitle;
+public class vtyPCLoginPageObject extends LoginObject {
+    protected String vtyUrl;
+    protected String vtyPagename;
+    protected String vtyTitle;
+    protected String vtyADClosed;
+    protected String vtyPCLoginPageInput;
     protected String username;
     protected String password;
-    protected String employeeName;
-    protected String hrmsUrlKey = "hrms.hrmsUrl";
-    protected String hrmsPagenameKey = "hrms.pageName";
-    protected String hrmsTitleKey = "hrms.title";
-    protected String usernameKey = "hrms.username";
-    protected String passwordKey = "hrms.password";
-    protected String employeeNameKey = "hrms.employeeName";
+
+    protected String vtySliceBg;
+    protected String vtySBg;
+    protected String vtySBt;
+    protected String vtyStext;
+
+    protected String customerName;
+    protected String vtyPCLogout;
+    protected String vtyPCRememberTick;
+    protected String vtyUrlKey = "vty.vtyUrl";
+    protected String vtyPagenameKey = "vty.pageName";
+    protected String vtyTitleKey = "vty.title";
+    protected String usernameKey = "vty.username";
+    protected String passwordKey = "vty.password";
+    protected String customerNameKey = "vty.customerName";
+    private String logoutQuitLocator;
+    private String loginButtonLocator;
+    private String adClosedLocator;
+    private String rememberTickLocator;
+    private String sliceBgLocator;
+    private String sBgLocator;
+    private String sBTLocator;
+    private String sTextLocator;
 
     // 变量赋值
     public void setValue() throws IOException {
-        this.hrmsUrl = PropertyReader.getValue( hrmsUrlKey );
-        this.hrmsPagename = PropertyReader.getValue( hrmsPagenameKey );
-        this.hrmsTitle = PropertyReader.getValue( hrmsTitleKey );
+        this.vtyUrl = PropertyReader.getValue( vtyUrlKey );
+        this.vtyPagename = PropertyReader.getValue( vtyPagenameKey );
+        this.vtyTitle = PropertyReader.getValue( vtyTitleKey );
+        this.vtyADClosed = adClosedLocator;
+        this.vtyPCLoginPageInput = loginButtonLocator;
+        this.vtyPCRememberTick = rememberTickLocator;
+        this.vtySliceBg = sliceBgLocator;
+        this.vtySBg = sBgLocator;
+        this.vtySBt = sBTLocator;
+        this.vtyStext = sTextLocator;
+        this.vtyPCLogout = logoutQuitLocator;
+
         this.username = PropertyReader.getValue( usernameKey );
         this.password = PropertyReader.getValue( passwordKey );
-        this.employeeName = PropertyReader.getValue( employeeNameKey );
+        this.customerName = PropertyReader.getValue( customerNameKey );
     }
 
-    // 打开登录页面
+    // 打开PC首页
     public Boolean openLoginPage(){
-        return super.openLoginPage( hrmsUrl, hrmsPagename, hrmsTitle );
+        return super.openLoginPage( vtyUrl, vtyPagename, vtyTitle );
+    }
+
+    // 关闭广告进入登录窗口页面
+    public void openLoginIput(){
+        super.openLoginIput( vtyPCLoginLocator.AD_CLOSE_LOCATOR, vtyPCLoginLocator.LOGIN_BUTTON_LOCATOR );
     }
 
     // 登录
-    public void login(){
-        super.login( username, password, HrmsLoginLocator.USERNAME_LOCATOR, HrmsLoginLocator.PASSWORD_LOCATOR, HrmsLoginLocator.SUBMIT_BTN_LOCATOR );
+    public void login() throws Exception {
+        super.login( username, password, vtyPCLoginLocator.USERNAME_LOCATOR, vtyPCLoginLocator.PASSWORD_LOCATOR, vtyPCLoginLocator.REMEMBER_TICK_LOCATOR,vtyPCLoginLocator.SUBMIT_BTN_LOCATOR );
+    }
+
+    //滑块图片验证码模拟验证通过
+    public void SliderCaptcha () throws Exception {
+//        super.SliderCaptcha();
+        SliderCaptcha.SliderPass();
     }
 
     // 验证登录
     public void validLogin(){
-        super.validLogin( HrmsLoginLocator.EMPLOYEE_NAME_LOCATOR, employeeName );
+        super.validLogin( vtyPCLoginLocator.CUSTORMER_NAME_LOCATOR, customerName );
+    }
+
+    // 用户退出
+    public void userLogOut(){
+        super.userLogOut( vtyPCLoginLocator.LOGOUT_QUIT_LOCATOR, username  );
     }
 }

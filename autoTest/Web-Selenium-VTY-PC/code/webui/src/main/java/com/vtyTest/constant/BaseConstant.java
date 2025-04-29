@@ -1,4 +1,4 @@
-package com.hand.constant;
+package com.vty.constant;
 
 /**
  * @Author ： kingsvey

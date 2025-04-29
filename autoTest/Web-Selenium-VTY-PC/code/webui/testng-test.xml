@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite"  parallel="tests" thread-count="2" >
+    <parameter name="propertiesUrl" value="src/test/resources/config/config-test.properties"/>
+    <test verbose="10" preserve-order="true" name="vtyTest">
+        <parameter name="browseNumber" value="1"/>
+        <parameter name="testName" value="vtyTest"/>
+        <groups>
+            <dependencies>
+                <group name="vtyBet" depends-on="vtyLogin"/>
+            </dependencies>
+        </groups>
+        <classes>
+            <class name="com.test.testCases.vtyPCLoginTest"/>
+<!--            <class name="com.test.testCases.betPCTest"/>-->
+        </classes>
+    </test>
+    <listeners>
+        <listener class-name="com.test.testListener.TestLogListener"/>
+        <listener class-name="com.test.testListener.TestReportListener"/>
+    </listeners>
+</suite>

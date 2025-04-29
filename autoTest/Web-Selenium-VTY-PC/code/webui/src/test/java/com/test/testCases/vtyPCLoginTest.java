@@ -1,6 +1,7 @@
 package com.test.testCases;
 
-import com.test.pageObject.HrmsLoginPageObject;
+import com.test.commonObject.SliderCaptcha;
+import com.test.pageObject.vtyPCLoginPageObject;
 import lombok.extern.slf4j.Slf4j;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
@@ -15,7 +16,7 @@ import java.io.IOException;
  **/
 
 @Slf4j
-public class HrmsLoginTest extends HrmsLoginPageObject {
+public class vtyPCLoginTest extends vtyPCLoginPageObject {
     @BeforeClass(alwaysRun = true)
     public void setValue() throws IOException {
         super.setValue();
@@ -23,12 +24,26 @@ public class HrmsLoginTest extends HrmsLoginPageObject {
 
     @Test(groups = {"vtyPCLogin"}, alwaysRun = true, description = "vty PC登录")
     public void userLogin() throws Exception{
+//        首先打开PC首页
         Boolean success = super.openLoginPage();
+
         if (success) {
+//            第二步关闭广告弹窗进入用户名密码输入页面
+            super.openLoginIput();
+//            用户名密码输入并登录成功校验
+//            用户名密码输入
             super.login();
+//            滑块图片输入
+            super.SliderCaptcha();
+//            用户登录成功nickname验证
             super.validLogin();
-            jedisBase.setKey( "employee_number", super.username );
-            jedisBase.setKey( "employee_name", super.employeeName );
+//            redis记录登录成功用户名及昵称
+            jedisBase.setKey( "userName", super.username );
+            jedisBase.setKey( "customer_name", super.customerName );
+
+//            用户登录成功测试完成后完成用户退出
+            super.userLogOut();
+
         }
     }
 }

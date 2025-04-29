@@ -1,6 +1,6 @@
-package com.hand.utils;
+package com.vty.utils;
 
-import com.hand.constant.BaseConstant;
+import com.vty.constant.BaseConstant;
 import java.io.*;
 import java.util.Properties;
 

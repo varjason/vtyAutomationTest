@@ -1,6 +1,6 @@
 package com.test.testCases;
 
-import com.hand.constant.BaseConstant;
+import com.vty.constant.BaseConstant;
 import com.test.commonObject.ElementObject;
 import lombok.extern.slf4j.Slf4j;
 import org.openqa.selenium.By;

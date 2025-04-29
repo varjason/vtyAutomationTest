@@ -1,0 +1,79 @@
+2025-04-26 15:30:27.382 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-26 15:30:27.382 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-26 15:30:27.434 [TestNG-tests-1-73] INFO  com.vty.base.DriverBase.randomOpenBrowse - 谷歌浏览器启动失败，请确认chromedriver是否存在且与谷歌浏览器版本是否匹配
+2025-04-26 15:30:27.461 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-26 15:30:27.619 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-26 15:30:27.628 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-26 15:30:27.629 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:30:27.634 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:30:27.667 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-26 15:30:27.669 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-26 15:30:27.669 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:30:27.670 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:30:27.700 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-26 15:30:27.717 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-26 15:30:27.735 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-26 15:30:27.740 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-26 15:31:56.010 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-26 15:31:56.010 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-26 15:31:56.058 [TestNG-tests-1-73] INFO  com.vty.base.DriverBase.randomOpenBrowse - 谷歌浏览器启动失败，请确认chromedriver是否存在且与谷歌浏览器版本是否匹配
+2025-04-26 15:31:56.092 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-26 15:31:56.213 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-26 15:31:56.224 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-26 15:31:56.224 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-26 15:31:56.225 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-26 15:31:56.225 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:31:56.225 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:31:56.227 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:31:56.228 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:31:56.294 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-26 15:31:56.294 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-26 15:31:56.311 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-26 15:31:56.312 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-26 15:38:38.179 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-26 15:38:38.179 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-26 15:38:38.224 [TestNG-tests-1-73] INFO  com.vty.base.DriverBase.randomOpenBrowse - 谷歌浏览器启动失败，请确认chromedriver是否存在且与谷歌浏览器版本是否匹配
+2025-04-26 15:38:38.254 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-26 15:38:38.398 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-26 15:38:38.404 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-26 15:38:38.406 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:38:38.409 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:38:38.409 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-26 15:38:38.412 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-26 15:38:38.412 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:38:38.413 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:38:38.475 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-26 15:38:38.481 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-26 15:38:38.500 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-26 15:38:38.500 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================
+2025-04-26 15:41:24.623 [TestNG-tests-2-23] INFO  com.test.testListener.TestLogListener.onStart - ==================== baiduTest测试开始====================
+2025-04-26 15:41:24.623 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-26 15:41:24.664 [TestNG-tests-1-73] INFO  com.vty.base.DriverBase.randomOpenBrowse - 谷歌浏览器启动失败，请确认chromedriver是否存在且与谷歌浏览器版本是否匹配
+2025-04-26 15:41:24.697 [TestNG-tests-2-85] INFO  com.vty.base.DriverBase.randomOpenBrowse - 火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配
+2025-04-26 15:41:24.825 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-26 15:41:24.835 [TestNG-tests-2-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-26 15:41:24.835 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-26 15:41:24.835 [TestNG-tests-2-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.BaiduTest.openBaidu测试开始========
+2025-04-26 15:41:24.837 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:41:24.837 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:41:24.843 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:41:24.844 [TestNG-tests-2-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.BaiduTest.openBaidu测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-04-26 15:41:24.872 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-04-26 15:41:24.910 [TestNG-tests-2-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-04-26 15:41:24.921 [TestNG-tests-2-57] INFO  com.test.testListener.TestLogListener.onFinish - ==================== baiduTest测试结束====================

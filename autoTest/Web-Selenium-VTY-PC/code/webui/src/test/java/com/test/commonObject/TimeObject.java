@@ -1,7 +1,7 @@
 package com.test.commonObject;
 
-import com.hand.constant.BaseConstant;
-import com.hand.utils.ThreadLocalUtil;
+import com.vty.constant.BaseConstant;
+import com.vty.utils.ThreadLocalUtil;
 import com.test.BaseTest;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.WebDriverWait;

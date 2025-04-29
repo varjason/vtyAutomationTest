@@ -1,6 +1,6 @@
 package com.test.commonObject;
 
-import com.hand.constant.BaseConstant;
+import com.vty.constant.BaseConstant;
 import com.test.BaseTest;
 import lombok.extern.slf4j.Slf4j;
 

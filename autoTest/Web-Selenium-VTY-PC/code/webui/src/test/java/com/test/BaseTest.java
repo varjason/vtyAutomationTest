@@ -1,8 +1,8 @@
 package com.test;
 
-import com.hand.base.DriverBase;
-import com.hand.base.JedisBase;
-import com.hand.utils.PropertyReader;
+import com.vty.base.DriverBase;
+import com.vty.base.JedisBase;
+import com.vty.utils.PropertyReader;
 import com.test.commonObject.ElementObject;
 import com.test.commonObject.TimeObject;
 import lombok.extern.slf4j.Slf4j;
@@ -23,18 +23,20 @@ import java.util.Properties;
 public class BaseTest{
     public static Properties properties;
     public static DriverBase driverBase = new DriverBase();
-    public WebDriver driver;
+    public static WebDriver driver;
     public WebDriverWait wait;
     public static ElementObject elementPage = new ElementObject();
     public static TimeObject timePage = new TimeObject();
     // 需要用到redis则定义
     public static JedisBase jedisBase = new JedisBase();
     public Jedis jedis;
-
+    public void SliderCaptcha() throws Exception {
+        log.info("进入执行slidercaptcha");
+    }
 
     @BeforeTest(alwaysRun = true)
     @Parameters({"propertiesUrl", "browseNumber"})
-    public void setUp(@Optional("src/test/resources/config/config.properties") String propertiesUrl,
+    public void setUp(@Optional("src/test/resources/config/config-test.properties") String propertiesUrl,
                       @Optional("1") int browseNumber){
         try {
             properties = PropertyReader.getProperties( propertiesUrl );   // 读取配置文件

@@ -1,8 +1,8 @@
-package com.hand.base;
+package com.vty.base;
 
-import com.hand.constant.BaseConstant;
-import com.hand.utils.PropertyReader;
-import com.hand.utils.ThreadLocalUtil;
+import com.vty.constant.BaseConstant;
+import com.vty.utils.PropertyReader;
+import com.vty.utils.ThreadLocalUtil;
 import lombok.extern.slf4j.Slf4j;
 
 import redis.clients.jedis.Jedis;
