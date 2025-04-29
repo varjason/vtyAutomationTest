@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="TestSuite" time="859.196" tests="1" errors="0" skipped="0" failures="1">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="TestSuite" time="47.408" tests="1" errors="0" skipped="0" failures="1">
   <properties>
     <property name="sun.desktop" value="windows"/>
     <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
@@ -18,7 +18,7 @@
     <property name="user.country" value="CN"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="D:\tools\Java\jdk1.8.0_431\jre\bin"/>
-    <property name="sun.java.command" value="C:\Users\LENOVO\AppData\Local\Temp\surefire1530769133095898263\surefirebooter4209408876939685469.jar C:\Users\LENOVO\AppData\Local\Temp\surefire1530769133095898263 2025-04-29T17-41-06_610-jvmRun1 surefire5995379522359555785tmp surefire_04857994194753029496tmp"/>
+    <property name="sun.java.command" value="C:\Users\LENOVO\AppData\Local\Temp\surefire7586400136285291682\surefirebooter8629248901774413241.jar C:\Users\LENOVO\AppData\Local\Temp\surefire7586400136285291682 2025-04-29T19-08-21_734-jvmRun1 surefire297494016558742247tmp surefire_02634711822399248105tmp"/>
     <property name="surefire.test.class.path" value="D:\workspace\project\vtytest\autoTest\Web-Selenium-VTY-PC\code\webui\target\test-classes;D:\workspace\project\vtytest\autoTest\Web-Selenium-VTY-PC\code\webui\target\classes;C:\Users\LENOVO\.m2\repository\org\testng\testng\6.14.3\testng-6.14.3.jar;C:\Users\LENOVO\.m2\repository\com\beust\jcommander\1.72\jcommander-1.72.jar;C:\Users\LENOVO\.m2\repository\org\apache-extras\beanshell\bsh\2.0b6\bsh-2.0b6.jar;C:\Users\LENOVO\.m2\repository\org\openpnp\opencv\4.5.1-2\opencv-4.5.1-2.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv-platform\4.5.1-1.5.5\opencv-platform-4.5.1-1.5.5.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas-platform\0.3.13-1.5.5\openblas-platform-0.3.13-1.5.5.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp-platform\1.5.5\javacpp-platform-1.5.5.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5-android-arm.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5-android-arm64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5-android-x86.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5-android-x86_64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5-ios-arm64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5-ios-x86_64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5-linux-armhf.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5-linux-arm64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5-linux-ppc64le.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5-linux-x86.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5-linux-x86_64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5-macosx-arm64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5-macosx-x86_64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5-windows-x86.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5-windows-x86_64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas\0.3.13-1.5.5\openblas-0.3.13-1.5.5.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas\0.3.13-1.5.5\openblas-0.3.13-1.5.5-android-arm.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas\0.3.13-1.5.5\openblas-0.3.13-1.5.5-android-arm64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas\0.3.13-1.5.5\openblas-0.3.13-1.5.5-android-x86.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas\0.3.13-1.5.5\openblas-0.3.13-1.5.5-android-x86_64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas\0.3.13-1.5.5\openblas-0.3.13-1.5.5-ios-arm64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas\0.3.13-1.5.5\openblas-0.3.13-1.5.5-ios-x86_64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas\0.3.13-1.5.5\openblas-0.3.13-1.5.5-linux-x86.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas\0.3.13-1.5.5\openblas-0.3.13-1.5.5-linux-x86_64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas\0.3.13-1.5.5\openblas-0.3.13-1.5.5-linux-armhf.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas\0.3.13-1.5.5\openblas-0.3.13-1.5.5-linux-arm64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas\0.3.13-1.5.5\openblas-0.3.13-1.5.5-linux-ppc64le.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas\0.3.13-1.5.5\openblas-0.3.13-1.5.5-macosx-x86_64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas\0.3.13-1.5.5\openblas-0.3.13-1.5.5-windows-x86.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\openblas\0.3.13-1.5.5\openblas-0.3.13-1.5.5-windows-x86_64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv\4.5.1-1.5.5\opencv-4.5.1-1.5.5.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\javacpp\1.5.5\javacpp-1.5.5.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv\4.5.1-1.5.5\opencv-4.5.1-1.5.5-android-arm.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv\4.5.1-1.5.5\opencv-4.5.1-1.5.5-android-arm64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv\4.5.1-1.5.5\opencv-4.5.1-1.5.5-android-x86.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv\4.5.1-1.5.5\opencv-4.5.1-1.5.5-android-x86_64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv\4.5.1-1.5.5\opencv-4.5.1-1.5.5-ios-arm64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv\4.5.1-1.5.5\opencv-4.5.1-1.5.5-ios-x86_64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv\4.5.1-1.5.5\opencv-4.5.1-1.5.5-linux-x86.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv\4.5.1-1.5.5\opencv-4.5.1-1.5.5-linux-x86_64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv\4.5.1-1.5.5\opencv-4.5.1-1.5.5-linux-armhf.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv\4.5.1-1.5.5\opencv-4.5.1-1.5.5-linux-arm64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv\4.5.1-1.5.5\opencv-4.5.1-1.5.5-linux-ppc64le.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv\4.5.1-1.5.5\opencv-4.5.1-1.5.5-macosx-x86_64.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv\4.5.1-1.5.5\opencv-4.5.1-1.5.5-windows-x86.jar;C:\Users\LENOVO\.m2\repository\org\bytedeco\opencv\4.5.1-1.5.5\opencv-4.5.1-1.5.5-windows-x86_64.jar;C:\Users\LENOVO\.m2\repository\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;C:\Users\LENOVO\.m2\repository\org\projectlombok\lombok\1.18.4\lombok-1.18.4.jar;C:\Users\LENOVO\.m2\repository\org\apache\logging\log4j\log4j-api\2.11.1\log4j-api-2.11.1.jar;C:\Users\LENOVO\.m2\repository\org\apache\logging\log4j\log4j-core\2.11.1\log4j-core-2.11.1.jar;C:\Users\LENOVO\.m2\repository\org\slf4j\slf4j-api\1.7.25\slf4j-api-1.7.25.jar;C:\Users\LENOVO\.m2\repository\org\apache\logging\log4j\log4j-slf4j-impl\2.11.1\log4j-slf4j-impl-2.11.1.jar;C:\Users\LENOVO\.m2\repository\org\seleniumhq\selenium\selenium-java\3.141.59\selenium-java-3.141.59.jar;C:\Users\LENOVO\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\3.141.59\selenium-chrome-driver-3.141.59.jar;C:\Users\LENOVO\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\3.141.59\selenium-edge-driver-3.141.59.jar;C:\Users\LENOVO\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\3.141.59\selenium-firefox-driver-3.141.59.jar;C:\Users\LENOVO\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\3.141.59\selenium-ie-driver-3.141.59.jar;C:\Users\LENOVO\.m2\repository\org\seleniumhq\selenium\selenium-opera-driver\3.141.59\selenium-opera-driver-3.141.59.jar;C:\Users\LENOVO\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\3.141.59\selenium-remote-driver-3.141.59.jar;C:\Users\LENOVO\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\3.141.59\selenium-safari-driver-3.141.59.jar;C:\Users\LENOVO\.m2\repository\net\bytebuddy\byte-buddy\1.8.15\byte-buddy-1.8.15.jar;C:\Users\LENOVO\.m2\repository\org\apache\commons\commons-exec\1.3\commons-exec-1.3.jar;C:\Users\LENOVO\.m2\repository\com\google\guava\guava\25.0-jre\guava-25.0-jre.jar;C:\Users\LENOVO\.m2\repository\com\google\code\findbugs\jsr305\1.3.9\jsr305-1.3.9.jar;C:\Users\LENOVO\.m2\repository\org\checkerframework\checker-compat-qual\2.0.0\checker-compat-qual-2.0.0.jar;C:\Users\LENOVO\.m2\repository\com\google\errorprone\error_prone_annotations\2.1.3\error_prone_annotations-2.1.3.jar;C:\Users\LENOVO\.m2\repository\com\google\j2objc\j2objc-annotations\1.1\j2objc-annotations-1.1.jar;C:\Users\LENOVO\.m2\repository\org\codehaus\mojo\animal-sniffer-annotations\1.14\animal-sniffer-annotations-1.14.jar;C:\Users\LENOVO\.m2\repository\com\squareup\okhttp3\okhttp\3.11.0\okhttp-3.11.0.jar;C:\Users\LENOVO\.m2\repository\com\squareup\okio\okio\1.14.0\okio-1.14.0.jar;C:\Users\LENOVO\.m2\repository\org\seleniumhq\selenium\selenium-api\3.141.59\selenium-api-3.141.59.jar;C:\Users\LENOVO\.m2\repository\redis\clients\jedis\3.0.1\jedis-3.0.1.jar;C:\Users\LENOVO\.m2\repository\org\apache\commons\commons-pool2\2.6.1\commons-pool2-2.6.1.jar;C:\Users\LENOVO\.m2\repository\net\sourceforge\htmlunit\htmlunit\2.30\htmlunit-2.30.jar;C:\Users\LENOVO\.m2\repository\xalan\xalan\2.7.2\xalan-2.7.2.jar;C:\Users\LENOVO\.m2\repository\xalan\serializer\2.7.2\serializer-2.7.2.jar;C:\Users\LENOVO\.m2\repository\org\apache\commons\commons-lang3\3.7\commons-lang3-3.7.jar;C:\Users\LENOVO\.m2\repository\org\apache\commons\commons-text\1.3\commons-text-1.3.jar;C:\Users\LENOVO\.m2\repository\org\apache\httpcomponents\httpmime\4.5.5\httpmime-4.5.5.jar;C:\Users\LENOVO\.m2\repository\net\sourceforge\htmlunit\htmlunit-core-js\2.28\htmlunit-core-js-2.28.jar;C:\Users\LENOVO\.m2\repository\net\sourceforge\htmlunit\neko-htmlunit\2.30\neko-htmlunit-2.30.jar;C:\Users\LENOVO\.m2\repository\xerces\xercesImpl\2.11.0\xercesImpl-2.11.0.jar;C:\Users\LENOVO\.m2\repository\xml-apis\xml-apis\1.4.01\xml-apis-1.4.01.jar;C:\Users\LENOVO\.m2\repository\net\sourceforge\htmlunit\htmlunit-cssparser\1.0.0\htmlunit-cssparser-1.0.0.jar;C:\Users\LENOVO\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\LENOVO\.m2\repository\commons-net\commons-net\3.6\commons-net-3.6.jar;C:\Users\LENOVO\.m2\repository\org\eclipse\jetty\websocket\websocket-client\9.4.9.v20180320\websocket-client-9.4.9.v20180320.jar;C:\Users\LENOVO\.m2\repository\org\eclipse\jetty\jetty-client\9.4.9.v20180320\jetty-client-9.4.9.v20180320.jar;C:\Users\LENOVO\.m2\repository\org\eclipse\jetty\jetty-http\9.4.9.v20180320\jetty-http-9.4.9.v20180320.jar;C:\Users\LENOVO\.m2\repository\org\eclipse\jetty\jetty-xml\9.4.9.v20180320\jetty-xml-9.4.9.v20180320.jar;C:\Users\LENOVO\.m2\repository\org\eclipse\jetty\jetty-util\9.4.9.v20180320\jetty-util-9.4.9.v20180320.jar;C:\Users\LENOVO\.m2\repository\org\eclipse\jetty\jetty-io\9.4.9.v20180320\jetty-io-9.4.9.v20180320.jar;C:\Users\LENOVO\.m2\repository\org\eclipse\jetty\websocket\websocket-common\9.4.9.v20180320\websocket-common-9.4.9.v20180320.jar;C:\Users\LENOVO\.m2\repository\org\eclipse\jetty\websocket\websocket-api\9.4.9.v20180320\websocket-api-9.4.9.v20180320.jar;C:\Users\LENOVO\.m2\repository\org\json\json\20180813\json-20180813.jar;C:\Users\LENOVO\.m2\repository\com\aventstack\extentreports\3.0.7\extentreports-3.0.7.jar;C:\Users\LENOVO\.m2\repository\org\freemarker\freemarker\2.3.23\freemarker-2.3.23.jar;C:\Users\LENOVO\.m2\repository\org\mongodb\mongodb-driver\3.3.0\mongodb-driver-3.3.0.jar;C:\Users\LENOVO\.m2\repository\org\mongodb\bson\3.3.0\bson-3.3.0.jar;C:\Users\LENOVO\.m2\repository\org\mongodb\mongodb-driver-core\3.3.0\mongodb-driver-core-3.3.0.jar;C:\Users\LENOVO\.m2\repository\org\apache\httpcomponents\httpclient\4.5.2\httpclient-4.5.2.jar;C:\Users\LENOVO\.m2\repository\org\apache\httpcomponents\httpcore\4.4.4\httpcore-4.4.4.jar;C:\Users\LENOVO\.m2\repository\commons-codec\commons-codec\1.9\commons-codec-1.9.jar;C:\Users\LENOVO\.m2\repository\org\jsoup\jsoup\1.9.2\jsoup-1.9.2.jar;C:\Users\LENOVO\.m2\repository\com\google\code\gson\gson\2.8.0\gson-2.8.0.jar;C:\Users\LENOVO\.m2\repository\org\seleniumhq\selenium\selenium-support\3.141.59\selenium-support-3.141.59.jar;C:\Users\LENOVO\.m2\repository\org\apache\maven\surefire\surefire-testng-utils\2.20.1\surefire-testng-utils-2.20.1.jar;C:\Users\LENOVO\.m2\repository\org\apache\maven\surefire\surefire-grouper\2.20.1\surefire-grouper-2.20.1.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\LENOVO"/>
@@ -31,7 +31,7 @@
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
-    <property name="surefire.real.class.path" value="C:\Users\LENOVO\AppData\Local\Temp\surefire1530769133095898263\surefirebooter4209408876939685469.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\LENOVO\AppData\Local\Temp\surefire7586400136285291682\surefirebooter8629248901774413241.jar"/>
     <property name="sun.boot.class.path" value="D:\tools\Java\jdk1.8.0_431\jre\lib\resources.jar;D:\tools\Java\jdk1.8.0_431\jre\lib\rt.jar;D:\tools\Java\jdk1.8.0_431\jre\lib\jsse.jar;D:\tools\Java\jdk1.8.0_431\jre\lib\jce.jar;D:\tools\Java\jdk1.8.0_431\jre\lib\charsets.jar;D:\tools\Java\jdk1.8.0_431\jre\lib\jfr.jar;D:\tools\Java\jdk1.8.0_431\jre\classes"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
@@ -62,119 +62,48 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="52.0"/>
   </properties>
-  <testcase name="stop" classname="com.test.testCases.vtyPCLoginTest" time="855.368">
-    <failure message="java.net.ConnectException: Failed to connect to localhost/0:0:0:0:0:0:0:1:30676&#10;Build info: version: &apos;3.141.59&apos;, revision: &apos;e82be7d358&apos;, time: &apos;2018-11-14T08:17:03&apos;&#10;System info: host: &apos;VTY-KINGSVEY&apos;, ip: &apos;172.24.0.11&apos;, os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;1.8.0_431&apos;&#10;Driver info: driver.version: RemoteWebDriver" type="org.openqa.selenium.WebDriverException">org.openqa.selenium.WebDriverException: 
-java.net.ConnectException: Failed to connect to localhost/0:0:0:0:0:0:0:1:30676
+  <testcase name="userLogin" classname="com.test.testCases.vtyPCLoginTest" time="42.553">
+    <failure message="stale element reference: stale element not found in the current frame&#10;  (Session info: chrome=135.0.7049.115)&#10;For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/stale_element_reference.html&#10;Build info: version: &apos;3.141.59&apos;, revision: &apos;e82be7d358&apos;, time: &apos;2018-11-14T08:17:03&apos;&#10;System info: host: &apos;VTY-KINGSVEY&apos;, ip: &apos;172.24.0.11&apos;, os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;1.8.0_431&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 135.0.7049.115, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51505}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: e08684a1993dfde478958b15f05b8fa3" type="org.openqa.selenium.StaleElementReferenceException">org.openqa.selenium.StaleElementReferenceException: 
+stale element reference: stale element not found in the current frame
+  (Session info: chrome=135.0.7049.115)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/stale_element_reference.html
 Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
 System info: host: 'VTY-KINGSVEY', ip: '172.24.0.11', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
-Driver info: driver.version: RemoteWebDriver
-Caused by: java.net.ConnectException: Failed to connect to localhost/0:0:0:0:0:0:0:1:30676
-Caused by: java.net.ConnectException: Connection refused: connect
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 135.0.7049.115, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51505}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e08684a1993dfde478958b15f05b8fa3
+	at com.test.testCases.vtyPCLoginTest.userLogin(vtyPCLoginTest.java:35)
 </failure>
-    <system-out><![CDATA[2025-04-29 17:41:08.192 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
-2025-04-29 17:41:10.833 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
-2025-04-29 17:41:11.034 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
-2025-04-29 17:41:11.198 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
-2025-04-29 17:41:11.198 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
-2025-04-29 17:41:15.625 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
-2025-04-29 17:41:20.149 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
-2025-04-29 17:41:20.882 [TestNG-tests-1-47] INFO  com.test.commonObject.LoginObject.login - 开始进入滑块验证码操作窗口
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group589/slide/42c5d00f94104bd88310b24f3727ac92.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group589/bg/42c5d00f94104bd88310b24f3727ac92.png
-匹配位置：x = 0.0, y = 34.0
+    <system-out><![CDATA[2025-04-29 19:08:23.353 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-04-29 19:08:25.863 [TestNG-tests-1-70] INFO  com.vty.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-04-29 19:08:26.062 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-04-29 19:08:26.326 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-04-29 19:08:26.327 [TestNG-tests-1-27] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-04-29 19:08:31.000 [TestNG-tests-1-44] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-04-29 19:08:33.852 [TestNG-tests-1-35] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-04-29 19:08:34.454 [TestNG-tests-1-47] INFO  com.test.commonObject.LoginObject.login - 开始进入滑块验证码操作窗口
+Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group592/slide/0176651d50524e859e7f9f2e09a362fa.png
+Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group592/bg/0176651d50524e859e7f9f2e09a362fa.png
+匹配位置：x = 150.0, y = 49.0
 滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/summer3/slide/013f3522e89541c3a77c20728555c3cc.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/summer3/bg/013f3522e89541c3a77c20728555c3cc.png
-匹配位置：x = 216.0, y = 87.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2024_09_02/26a347846f/slide/bf728270e5224be6a282e96f62fe9801.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2024_09_02/26a347846f/bg/bf728270e5224be6a282e96f62fe9801.png
-匹配位置：x = 148.0, y = 22.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/quiet1/slide/9a96887405f94b369541eb6ddcdadc92.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/quiet1/bg/9a96887405f94b369541eb6ddcdadc92.png
-匹配位置：x = 0.0, y = 47.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/summer6/slide/cefe6d928c0d469baab9840efd378c88.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/summer6/bg/cefe6d928c0d469baab9840efd378c88.png
-匹配位置：x = 63.0, y = 119.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/cartoon1/slide/ba069827e09e43ba8da329935d9c6343.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/cartoon1/bg/ba069827e09e43ba8da329935d9c6343.png
-匹配位置：x = 145.0, y = 108.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/quiet4/slide/e08ef55064944fc6a88ce4d24ceb3a41.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/quiet4/bg/e08ef55064944fc6a88ce4d24ceb3a41.png
-匹配位置：x = 83.0, y = 5.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/color3/slide/f365ac0f4a064778aa8eaca75a4a1001.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/color3/bg/f365ac0f4a064778aa8eaca75a4a1001.png
-匹配位置：x = 123.0, y = 113.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2024_09_02/26a347846f/slide/8ed0bc7f6b4d4df785827be00700a4a5.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2024_09_02/26a347846f/bg/8ed0bc7f6b4d4df785827be00700a4a5.png
-匹配位置：x = 141.0, y = 30.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group588/slide/a2482fbbbe564fb4843ab1cd895af60d.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group588/bg/a2482fbbbe564fb4843ab1cd895af60d.png
-匹配位置：x = 60.0, y = 26.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group589/slide/455c6ea6e26a4331828c23055e08cde8.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group589/bg/455c6ea6e26a4331828c23055e08cde8.png
-匹配位置：x = 0.0, y = 34.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2024_09_02/10fd829c70/slide/8ec9c69e8fc04a8c9b0b9c778dbe6c26.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2024_09_02/10fd829c70/bg/8ec9c69e8fc04a8c9b0b9c778dbe6c26.png
-匹配位置：x = 48.0, y = 21.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group609/slide/0ac04705c66d4bf7b807ce111b729209.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group609/bg/0ac04705c66d4bf7b807ce111b729209.png
-匹配位置：x = 60.0, y = 57.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group83/slide/7f83e09574774085be19b8355ab1ed8a.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group83/bg/7f83e09574774085be19b8355ab1ed8a.png
-匹配位置：x = 124.0, y = 88.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group589/slide/35dc1c611586459a9ec97f387daf8482.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group589/bg/35dc1c611586459a9ec97f387daf8482.png
-匹配位置：x = 122.0, y = 48.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/summer3/slide/3b93e1a522f54525afae9f8c43672e5d.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/summer3/bg/3b93e1a522f54525afae9f8c43672e5d.png
-匹配位置：x = 103.0, y = 60.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group81/slide/019d7acaf9aa4f488a332b6baff7176b.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group81/bg/019d7acaf9aa4f488a332b6baff7176b.png
-匹配位置：x = 158.0, y = 120.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/quiet5/slide/3153a2606b994ad79933e78a300ffc01.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/quiet5/bg/3153a2606b994ad79933e78a300ffc01.png
-匹配位置：x = 56.0, y = 120.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2024_09_02/a3c110eb7d/slide/550d2fabc45840a7a791996da4d03bce.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2024_09_02/a3c110eb7d/bg/550d2fabc45840a7a791996da4d03bce.png
-匹配位置：x = 4.0, y = 69.0
-滑块验证码窗口操作完成
-Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/cartoon4/slide/e1481fda39b04536b95210b7cd2cc75f.png
-Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/cartoon4/bg/e1481fda39b04536b95210b7cd2cc75f.png
-匹配位置：x = 203.0, y = 17.0
-滑块验证码窗口操作完成
-report_driver_fail:ChromeDriver: chrome on WINDOWS (4a72aad75bc03274aea676c1ca1d4a9b)2025-04-29 17:55:13.769 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
-org.openqa.selenium.WebDriverException: java.net.ConnectException: Failed to connect to localhost/0:0:0:0:0:0:0:1:30676
+Background image URL_s: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group592/slide/0176651d50524e859e7f9f2e09a362fa.png
+Background image URL_b: https://static.geetest.com/pictures/v4_pic/slide_2021_07_14/Group592/bg/0176651d50524e859e7f9f2e09a362fa.png
+匹配位置：x = 150.0, y = 49.0
+report_driver_fail:ChromeDriver: chrome on WINDOWS (e08684a1993dfde478958b15f05b8fa3)2025-04-29 19:09:08.429 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=135.0.7049.115)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/stale_element_reference.html
 Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
 System info: host: 'VTY-KINGSVEY', ip: '172.24.0.11', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
-Driver info: driver.version: RemoteWebDriver========
-report_driver_fail:ChromeDriver: chrome on WINDOWS (4a72aad75bc03274aea676c1ca1d4a9b)2025-04-29 17:55:17.860 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
-org.openqa.selenium.WebDriverException: java.net.ConnectException: Failed to connect to localhost/0:0:0:0:0:0:0:1:30676
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'VTY-KINGSVEY', ip: '172.24.0.11', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
-Driver info: driver.version: RemoteWebDriver========
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 135.0.7049.115, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51505}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e08684a1993dfde478958b15f05b8fa3========
 ]]></system-out>
-    <system-err><![CDATA[Starting ChromeDriver 135.0.7049.114 (63fd8a7d9d09e41ba37b84386c85d5f249f848f7-refs/branch-heads/7049@{#2175}) on port 30676
+    <system-err><![CDATA[Starting ChromeDriver 135.0.7049.114 (63fd8a7d9d09e41ba37b84386c85d5f249f848f7-refs/branch-heads/7049@{#2175}) on port 18206
 Only local connections are allowed.
 Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
-ChromeDriver was started successfully on port 30676.
-四月 29, 2025 5:41:10 下午 org.openqa.selenium.remote.ProtocolHandshake createSession
+ChromeDriver was started successfully on port 18206.
+四月 29, 2025 7:08:25 下午 org.openqa.selenium.remote.ProtocolHandshake createSession
 信息: Detected dialect: W3C
 ]]></system-err>
   </testcase>

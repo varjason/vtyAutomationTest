@@ -1,13 +1,16 @@
 -------------------------------------------------------------------------------
 Test set: TestSuite
 -------------------------------------------------------------------------------
-Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 859.196 s <<< FAILURE! - in TestSuite
-stop(com.test.testCases.vtyPCLoginTest)  Time elapsed: 855.368 s  <<< FAILURE!
-org.openqa.selenium.WebDriverException: 
-java.net.ConnectException: Failed to connect to localhost/0:0:0:0:0:0:0:1:30676
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 47.408 s <<< FAILURE! - in TestSuite
+userLogin(com.test.testCases.vtyPCLoginTest)  Time elapsed: 42.553 s  <<< FAILURE!
+org.openqa.selenium.StaleElementReferenceException: 
+stale element reference: stale element not found in the current frame
+  (Session info: chrome=135.0.7049.115)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/stale_element_reference.html
 Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
 System info: host: 'VTY-KINGSVEY', ip: '172.24.0.11', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
-Driver info: driver.version: RemoteWebDriver
-Caused by: java.net.ConnectException: Failed to connect to localhost/0:0:0:0:0:0:0:1:30676
-Caused by: java.net.ConnectException: Connection refused: connect
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 135.0.7049.115, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51505}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e08684a1993dfde478958b15f05b8fa3
+	at com.test.testCases.vtyPCLoginTest.userLogin(vtyPCLoginTest.java:35)
 

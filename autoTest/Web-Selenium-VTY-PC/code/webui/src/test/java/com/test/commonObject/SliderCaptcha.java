@@ -182,8 +182,8 @@ public class SliderCaptcha extends LoginObject {
             // Locate success message
             Thread.sleep(1000);
 
-            String text = driver.findElement(vtyPCLoginLocator.CUSTORMER_NAME_LOCATOR).getText();
-            if (text.equals(vtyPCLoginLocator.)) {
+            String text = driver.findElement(vtyPCLoginLocator.SLICE_TEXT_LOCATOR).getText();
+            if (text.contains("验证通过")) {
                 System.out.println( "PC 滑块图片操作验证通过" );
                 break;
             }
