@@ -21,6 +21,7 @@ import java.net.URL;
 import java.net.URLConnection;
 import java.nio.file.Files;
 import java.nio.file.Paths;
+import java.time.Duration;
 import java.util.concurrent.TimeUnit;
 import javax.imageio.ImageIO;
 import java.awt.image.BufferedImage;
@@ -30,6 +31,7 @@ import java.util.regex.Pattern;
 
 import org.apache.commons.io.IOUtils;
 
+import static com.vty.constant.BaseConstant.TEN;
 import static org.opencv.imgcodecs.Imgcodecs.imread;
 
 
@@ -38,11 +40,13 @@ public class SliderCaptcha extends LoginObject {
         OpenCV.loadLocally();
     }
     public static  void  SliderPass()  throws Exception {
-        driver.manage().timeouts().implicitlyWait(10000, TimeUnit.SECONDS);
+        driver.manage().timeouts().implicitlyWait(TEN, TimeUnit.SECONDS);
         // Simulate sleep
         Thread.sleep(10000);
-
-        while (true) {
+        int retryCount = 0;
+        int maxRetries = 5;
+        while (retryCount < maxRetries) {
+            retryCount++;
             // Get two images
             // 定位目标元素slice bg图片
             WebElement element_s = driver.findElement(vtyPCLoginLocator.SLICE_BG_LOCATOR);
@@ -93,101 +97,134 @@ public class SliderCaptcha extends LoginObject {
             }
 
             // Read images using ImageIO
-            BufferedImage simg = ImageIO.read(Files.newInputStream(Paths.get("pic_s.png")));
-            BufferedImage bimg = ImageIO.read(Files.newInputStream(Paths.get("pic_b.png")));
+
+//            BufferedImage simg = ImageIO.read(Files.newInputStream(Paths.get("pic_s.png")));
+//            BufferedImage bimg = ImageIO.read(Files.newInputStream(Paths.get("pic_b.png")));
 
             // Convert to grayscale
-            BufferedImage s_img = new BufferedImage(simg.getWidth(), simg.getHeight(), BufferedImage.TYPE_BYTE_GRAY);
-            for (int x = 0; x < simg.getWidth(); x++) {
-                for (int y = 0; y < simg.getHeight(); y++) {
-                    Color color = new Color(simg.getRGB(x, y));
-                    int gray = (int)(color.getRed() * 0.299 + color.getGreen() * 0.587 + color.getBlue() * 0.114);
-                    s_img.setRGB(x, y, new Color(gray, gray, gray).getRGB());
-                }
-            }
+//            BufferedImage s_img = new BufferedImage(simg.getWidth(), simg.getHeight(), BufferedImage.TYPE_BYTE_GRAY);
+//            for (int x = 0; x < simg.getWidth(); x++) {
+//                for (int y = 0; y < simg.getHeight(); y++) {
+//                    Color color = new Color(simg.getRGB(x, y));
+//                    int gray = (int)(color.getRed() * 0.299 + color.getGreen() * 0.587 + color.getBlue() * 0.114);
+//                    s_img.setRGB(x, y, new Color(gray, gray, gray).getRGB());
+//                }
+//            }
+//
+//            BufferedImage b_img = new BufferedImage(bimg.getWidth(), bimg.getHeight(), BufferedImage.TYPE_BYTE_GRAY);
+//            for (int x = 0; x < bimg.getWidth(); x++) {
+//                for (int y = 0; y < bimg.getHeight(); y++) {
+//                    Color color = new Color(bimg.getRGB(x, y));
+//                    int gray = (int)(color.getRed() * 0.299 + color.getGreen() * 0.587 + color.getBlue() * 0.114);
+//                    b_img.setRGB(x, y, new Color(gray, gray, gray).getRGB());
+//                }
+//            }
+//
+//            // Save grayscale images
+//            ImageIO.write(s_img, "png", new File("hui_simg.png"));
+//            ImageIO.write(b_img, "png", new File("hui_bimg.png"));
 
-            BufferedImage b_img = new BufferedImage(bimg.getWidth(), bimg.getHeight(), BufferedImage.TYPE_BYTE_GRAY);
-            for (int x = 0; x < bimg.getWidth(); x++) {
-                for (int y = 0; y < bimg.getHeight(); y++) {
-                    Color color = new Color(bimg.getRGB(x, y));
-                    int gray = (int)(color.getRed() * 0.299 + color.getGreen() * 0.587 + color.getBlue() * 0.114);
-                    b_img.setRGB(x, y, new Color(gray, gray, gray).getRGB());
-                }
-            }
-
-            // Save grayscale images
-            ImageIO.write(s_img, "png", new File("hui_simg.png"));
-            ImageIO.write(b_img, "png", new File("hui_bimg.png"));
-
-
-            // Process slider image, save valid part
-            // (Assuming some method to crop the image based on non-zero rows)
-
-            // OpenCV matching algorithm (not implemented in this example)
-            // You would need to use a library like JavaCV or OpenCV for Java
-
-            // Get coordinates
-            // (Assuming some method to find the max index and coordinates)
-
-            // Locate the slider
             // 读取背景图和滑块图
-            Mat background = Imgcodecs.imread("hui_bimg.png", Imgcodecs.IMREAD_GRAYSCALE);
-            Mat slider = Imgcodecs.imread("hui_simg.png", Imgcodecs.IMREAD_GRAYSCALE);
+//            Mat background = Imgcodecs.imread("hui_bimg.png", Imgcodecs.IMREAD_GRAYSCALE);
+//            Mat slider = Imgcodecs.imread("hui_simg.png", Imgcodecs.IMREAD_GRAYSCALE);
 
+            Mat background = Imgcodecs.imread("pic_b.png");
+            Mat slider = Imgcodecs.imread("pic_s.png");
             // 检查图像是否成功加载
-            if (background.empty() || slider.empty()) {
-                System.out.println("无法加载图像，请检查文件路径。");
-                return;
-            }
+                if (background.empty() || slider.empty()) {
+                    System.out.println("无法加载图像，请检查文件路径。");
+                    return;
+                }
 
-            // 创建结果矩阵
-            int resultCols = background.cols() - slider.cols() + 1;
-            int resultRows = background.rows() - slider.rows() + 1;
+                // 转换为灰度图
+                Mat bgGray = new Mat();
+                Mat sliderGray = new Mat();
+                Imgproc.cvtColor(background, bgGray, Imgproc.COLOR_BGR2GRAY);
+                Imgproc.cvtColor(slider, sliderGray, Imgproc.COLOR_BGR2GRAY);
+
+// 应用高斯模糊
+                Imgproc.GaussianBlur(bgGray, bgGray, new Size(3, 3), 0);
+                Imgproc.GaussianBlur(sliderGray, sliderGray, new Size(3, 3), 0);
+
+// 应用Canny边缘检测
+                Mat bgEdge = new Mat();
+                Mat sliderEdge = new Mat();
+                Imgproc.Canny(bgGray, bgEdge, 50, 150);
+                Imgproc.Canny(sliderGray, sliderEdge, 50, 150);
+
+                // 创建结果矩阵
+                int resultCols = background.cols() - slider.cols() + 1;
+                int resultRows = background.rows() - slider.rows() + 1;
 //            Mat result = new Mat(resultRows, resultCols, CvType.CV_32FC1);
 
-            // 执行模板匹配
+                // 执行模板匹配
 //            Imgproc.matchTemplate(background, slider, result, Imgproc.TM_CCOEFF_NORMED);
-            Mat result = new Mat();
-            int matchMethod = Imgproc.TM_CCOEFF_NORMED;
-            Imgproc.matchTemplate(background, slider, result, matchMethod);
+                Mat result = new Mat();
+                int matchMethod = Imgproc.TM_CCOEFF_NORMED;
+                Imgproc.matchTemplate(bgEdge, sliderEdge, result, matchMethod);
+//            Imgproc.Canny(bgEdge, sliderEdge, result, matchMethod);
 
-            // 归一化结果
+                // 归一化结果
 //            Core.normalize(result, result, 0, 1, Core.NORM_MINMAX, -1, new Mat());
 
-            // 找到最佳匹配位置
-            Core.MinMaxLocResult mmr = Core.minMaxLoc(result);
-            Point matchLoc = mmr.maxLoc;
+                // 找到最佳匹配位置
+                Core.MinMaxLocResult mmr = Core.minMaxLoc(result);
+                Point matchLoc = mmr.maxLoc;
 
-            // 输出匹配位置的 x  y坐标
-            int x = (int) matchLoc.x;
-            int y = (int) matchLoc.y;
+//            double moveDistance = matchLoc.x;
+
+                // 输出匹配位置的 x  y坐标
+                int x = (int) matchLoc.x;
+                int y = (int) matchLoc.y;
 
 //            System.out.println("滑块需要移动的距离 x：" + x);
 
-            System.out.println("匹配位置：x = " + matchLoc.x + ", y = " + matchLoc.y);
+                System.out.println("匹配位置：x = " + matchLoc.x + ", y = " + matchLoc.y);
 
 //            绘制匹配结果
-            Imgproc.rectangle(background, matchLoc, new Point(matchLoc.x + slider.cols(), matchLoc.y + slider.rows()), new Scalar(0, 255, 0), 2);
-            Imgcodecs.imwrite("match_result.png", background);
+                Imgproc.rectangle(background, matchLoc, new Point(matchLoc.x + slider.cols(), matchLoc.y + slider.rows()), new Scalar(0, 255, 0), 2);
+                Imgcodecs.imwrite("match_result.png", background);
+                // 滑块移动操作（示例，需根据实际情况调整）
+//            int sliderWidth = slider.cols();
+                // 计算滑块需要移动的距离
+                int moveDistance = (int) matchLoc.x;
+//            根据需要调整 moveDistance，例如加上滑块宽度3/4
+//            moveDistance += (int) (sliderWidth / 1.2);
+//            moveDistance += (int) (sliderWidth * 0.8);
+                WebElement ele = driver.findElement(vtyPCLoginLocator.SLICE_BT_LOCATOR);
+                // Instantiate Actions
+                Actions action = new Actions(driver);
+                // Drag the slider
+                Thread.sleep(1000);
+//            action.dragAndDropBy(ele, x, 0).perform();
+                System.out.println("匹配实际滑动距离位置：moveDistance = " + moveDistance);
+//            action.clickAndHold(ele).moveByOffset(moveDistance, 0).release().perform();
+                if (ele.isDisplayed() && ele.getSize().getHeight() > 0 && ele.getSize().getWidth() > 0) {
+                    action.clickAndHold(ele).perform();
+                    action.moveByOffset((int) (moveDistance * 0.6), 0).pause(Duration.ofMillis(200)).perform();
+                    action.moveByOffset((int) (moveDistance * 0.3), 0).pause(Duration.ofMillis(100)).perform();
+                    action.moveByOffset((int) (moveDistance * 0.1), 0).pause(Duration.ofMillis(100)).perform();
+                    action.release().perform();
 
-            WebElement ele = driver.findElement(vtyPCLoginLocator.SLICE_BT_LOCATOR);
-            // Instantiate Actions
-            Actions action = new Actions(driver);
-            // Drag the slider
-            Thread.sleep(10000);
-            action.dragAndDropBy(ele, x, 0).perform();
-//            action.clickAndHold(ele).moveByOffset(x, 0).release().perform();
+                    System.out.println("滑块验证码窗口操作完成");
+                    // Locate success message
+                    Thread.sleep(1000);
 
-            System.out.println( "滑块验证码窗口操作完成" );
-            // Locate success message
-            Thread.sleep(1000);
-
-            String text = driver.findElement(vtyPCLoginLocator.SLICE_TEXT_LOCATOR).getText();
-            if (text.contains("验证通过")) {
-                System.out.println( "PC 滑块图片操作验证通过" );
-                break;
-            }
-
+//                String text = driver.findElement(vtyPCLoginLocator.SLICE_TEXT_LOCATOR).getText();
+                    WebElement eleAD = driver.findElement(vtyPCLoginLocator.SLICE_TEXT_LOCATOR);
+//                if (text.contains("今日不再提示")) {
+                    if (eleAD.isEnabled()) {
+                        System.out.println("PC 滑块图片操作验证通过");
+                        break;
+                    }
+                } else {
+                    // 处理元素不可见或尺寸为零的情况
+                    System.out.println("PC 处理元素不可见或尺寸为零");
+                    break;
+                }
+                        }
+        if (retryCount == maxRetries) {
+            System.out.println("滑块识别失败，达到最大重试次数");
         }
     }
     private static byte[] downloadImage(String urlString, String userAgent) throws IOException {

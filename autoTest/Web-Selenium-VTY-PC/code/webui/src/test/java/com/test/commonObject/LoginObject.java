@@ -13,6 +13,10 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
 import sun.security.mscapi.CPublicKey;
 
+import java.util.concurrent.TimeUnit;
+
+import static com.vty.constant.BaseConstant.TEN;
+
 /**
  * @Author ： kingsvey
  * @Email: kingsvey@kunpeng.family
@@ -49,6 +53,18 @@ public class LoginObject extends ElementObject {
         log.info( "PC 登录操作成功完成" );
     }
 
+    // 关闭广告进入登录窗口页面
+    public void loginedADClosed(By adLoginedClosedLocator){
+        try{
+            log.info( "登錄成功後ad廣告再次開始操作PC 广告窗口关闭start" );
+            driver.manage().timeouts().implicitlyWait(TEN, TimeUnit.SECONDS);
+            Thread.sleep(5000L);
+            click(adLoginedClosedLocator);
+            log.info( "登錄成功後再次操作PC 广告窗口关闭成功" );
+        }catch (Exception e){
+            e.printStackTrace();
+        }
+    }
 
     // 验证登录
     public void validLogin(By userNameLocator, String username) {
@@ -62,7 +78,8 @@ public class LoginObject extends ElementObject {
     }
 
     // 登录成功测试完成后退出
-    public void userLogOut(By logoutQuitLocator, String username) {
+    public void userLogOut(By nameOverLocator,By logoutQuitLocator, String username) {
+        mouseOver(nameOverLocator);
         click(logoutQuitLocator);
         log.info( String.format( "用户%s退出成功", username ) );
     }

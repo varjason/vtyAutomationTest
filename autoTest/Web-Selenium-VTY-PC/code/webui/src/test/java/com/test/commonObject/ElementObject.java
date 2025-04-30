@@ -8,6 +8,7 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
@@ -67,6 +68,13 @@ public class ElementObject extends BaseTest {
     // 点击
     public void click(By locator){
         locatedElement( locator ).click();
+    }
+
+    // 鼠標懸停
+    public void mouseOver(By locator){
+        WebElement mouseToHover = driver.findElement(locator);
+        Actions actions = new Actions(driver);
+        actions.moveToElement(mouseToHover).perform();
     }
 
     // 点击后等待
