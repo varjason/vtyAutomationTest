@@ -7,10 +7,13 @@ import com.test.commonObject.ElementObject;
 import com.test.commonObject.TimeObject;
 import lombok.extern.slf4j.Slf4j;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.remote.DesiredCapabilities;
+import org.openqa.selenium.remote.RemoteWebDriver;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.*;
 import redis.clients.jedis.Jedis;
 
+import java.net.URL;
 import java.util.Properties;
 
 
@@ -39,19 +42,28 @@ public class BaseTest{
     public void setUp(@Optional("src/test/resources/config/config-test.properties") String propertiesUrl,
                       @Optional("1") int browseNumber){
         try {
+
             properties = PropertyReader.getProperties( propertiesUrl );   // 读取配置文件
             driverBase.randomOpenBrowse( browseNumber );
             // 需要用到redis时调用
             jedisBase.getJedisPool();
             jedisBase.setJedisThread();
-//            System.out.print( "threadId:" + Thread.currentThread().getId() + "\n");
-//            System.out.print( "threadName:" + Thread.currentThread().getName() + "\n");
+            System.out.print( "threadId:" + Thread.currentThread().getId() + "\n");
+            System.out.print( "threadName:" + Thread.currentThread().getName() + "\n");
         }catch (Exception e){
             e.printStackTrace();
         }
     }
 
     @BeforeClass(alwaysRun = true)
+    public  void SeleniumTest (String[] args) throws Exception {
+        DesiredCapabilities capabilities = DesiredCapabilities.chrome();
+        WebDriver driver = new RemoteWebDriver(new URL("http://localhost:4444/wd/hub"), capabilities);
+        driver.get("https://www.baidu.com");
+        System.out.println("Title: " + driver.getTitle());
+        driver.quit();
+    }
+
     public void beforeClassInit() throws Exception{
         driver = driverBase.getDriver();
         timePage.setTimeouts( driver );

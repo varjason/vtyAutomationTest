@@ -144,4 +144,6 @@ public class ElementObject extends BaseTest {
         locatedElement( locator ).sendKeys( file.getPath() );
         Thread.sleep( waitTime );
     }
+
+
 }
