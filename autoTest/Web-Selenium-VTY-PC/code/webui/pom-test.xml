@@ -146,6 +146,10 @@
           <target>1.8</target>
           <fork>false</fork>
           <encoding>UTF-8</encoding>
+          <compilerArgs>
+            <arg>--add-modules=jdk.crypto.mscapi</arg>
+            <arg>--add-exports=jdk.crypto.mscapi/sun.security.mscapi=ALL-UNNAMED</arg>
+          </compilerArgs>
         </configuration>
       </plugin>
       <plugin>
