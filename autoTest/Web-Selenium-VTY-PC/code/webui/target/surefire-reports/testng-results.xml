@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results skipped="0" failed="0" ignored="0" total="1" passed="1">
+<testng-results skipped="1" failed="0" ignored="0" total="1" passed="0">
   <reporter-output>
   </reporter-output>
-  <suite name="All Test Suite" duration-ms="31898" started-at="2025-04-30T13:44:53Z" finished-at="2025-04-30T13:45:25Z">
+  <suite name="All Test Suite" duration-ms="20945" started-at="2025-05-01T10:43:06Z" finished-at="2025-05-01T10:43:27Z">
     <groups>
       <group name="vtyPCLogin">
-        <method signature="vtyPCLoginTest.userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@1941a8ff]" name="userLogin" class="com.test.testCases.vtyPCLoginTest"/>
+        <method signature="vtyPCLoginTest.userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@3a12c404]" name="userLogin" class="com.test.testCases.vtyPCLoginTest"/>
       </group> <!-- vtyPCLogin -->
     </groups>
-    <test name="vtyTest" duration-ms="31898" started-at="2025-04-30T13:44:53Z" finished-at="2025-04-30T13:45:25Z">
+    <test name="vtyTest" duration-ms="20945" started-at="2025-05-01T10:43:06Z" finished-at="2025-05-01T10:43:27Z">
       <class name="com.test.testCases.vtyPCLoginTest">
-        <test-method status="PASS" signature="setUp(java.lang.String, int)[pri:0, instance:com.test.testCases.vtyPCLoginTest@1941a8ff]" name="setUp" is-config="true" duration-ms="2174" started-at="2025-04-30T13:44:53Z" finished-at="2025-04-30T13:44:56Z">
+        <test-method status="PASS" signature="setUp(java.lang.String, int)[pri:0, instance:com.test.testCases.vtyPCLoginTest@3a12c404]" name="setUp" is-config="true" duration-ms="20832" started-at="2025-05-01T10:43:06Z" finished-at="2025-05-01T10:43:27Z">
           <params>
             <param index="0">
               <value>
@@ -26,19 +26,81 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method status="PASS" signature="beforeClassInit()[pri:0, instance:com.test.testCases.vtyPCLoginTest@1941a8ff]" name="beforeClassInit" is-config="true" duration-ms="78" started-at="2025-04-30T13:44:56Z" finished-at="2025-04-30T13:44:56Z">
+        <test-method status="FAIL" signature="SeleniumTest([Ljava.lang.String;)[pri:0, instance:com.test.testCases.vtyPCLoginTest@3a12c404]" name="SeleniumTest" is-config="true" duration-ms="0" started-at="2025-05-01T10:43:27Z" finished-at="2025-05-01T10:43:27Z">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Can inject only one of <ITestContext, XmlTest> into a @BeforeClass annotated SeleniumTest.
+For more information on native dependency injection please refer to http://testng.org/doc/documentation-main.html#native-dependency-injection]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Can inject only one of <ITestContext, XmlTest> into a @BeforeClass annotated SeleniumTest.
+For more information on native dependency injection please refer to http://testng.org/doc/documentation-main.html#native-dependency-injection
+at org.testng.internal.Parameters.checkParameterTypes(Parameters.java:407)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:356)
+at org.testng.internal.Parameters.createParameters(Parameters.java:635)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:190)
+at org.testng.internal.Invoker.invokeConfigurations(Invoker.java:209)
+at org.testng.internal.Invoker.invokeConfigurations(Invoker.java:142)
+at org.testng.internal.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:168)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:105)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.access$000(SuiteRunner.java:40)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:489)
+at org.testng.internal.thread.ThreadUtil$1.call(ThreadUtil.java:52)
+at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+at java.lang.Thread.run(Thread.java:750)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- beforeClassInit -->
-        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyPCLoginTest@1941a8ff]" name="setValue" is-config="true" duration-ms="0" started-at="2025-04-30T13:44:56Z" finished-at="2025-04-30T13:44:56Z">
+        </test-method> <!-- SeleniumTest -->
+        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyPCLoginTest@3a12c404]" name="setValue" is-config="true" duration-ms="0" started-at="2025-05-01T10:43:27Z" finished-at="2025-05-01T10:43:27Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setValue -->
-        <test-method status="PASS" signature="userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@1941a8ff]" name="userLogin" duration-ms="28781" started-at="2025-04-30T13:44:56Z" description="vty PC登录" finished-at="2025-04-30T13:45:24Z">
+        <test-method status="SKIP" signature="userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@3a12c404]" name="userLogin" duration-ms="0" started-at="2025-05-01T10:43:27Z" description="vty PC登录" finished-at="2025-05-01T10:43:27Z">
+          <exception class="org.testng.TestNGException">
+            <message>
+              <![CDATA[
+Can inject only one of <ITestContext, XmlTest> into a @BeforeClass annotated SeleniumTest.
+For more information on native dependency injection please refer to http://testng.org/doc/documentation-main.html#native-dependency-injection]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.TestNGException: 
+Can inject only one of <ITestContext, XmlTest> into a @BeforeClass annotated SeleniumTest.
+For more information on native dependency injection please refer to http://testng.org/doc/documentation-main.html#native-dependency-injection
+at org.testng.internal.Parameters.checkParameterTypes(Parameters.java:407)
+at org.testng.internal.Parameters.createParametersForMethod(Parameters.java:356)
+at org.testng.internal.Parameters.createParameters(Parameters.java:635)
+at org.testng.internal.Parameters.createConfigurationParameters(Parameters.java:190)
+at org.testng.internal.Invoker.invokeConfigurations(Invoker.java:209)
+at org.testng.internal.Invoker.invokeConfigurations(Invoker.java:142)
+at org.testng.internal.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:168)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:105)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.access$000(SuiteRunner.java:40)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:489)
+at org.testng.internal.thread.ThreadUtil$1.call(ThreadUtil.java:52)
+at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+at java.lang.Thread.run(Thread.java:750)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.TestNGException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- userLogin -->
-        <test-method status="PASS" signature="stop()[pri:0, instance:com.test.testCases.vtyPCLoginTest@1941a8ff]" name="stop" is-config="true" duration-ms="851" started-at="2025-04-30T13:45:24Z" finished-at="2025-04-30T13:45:25Z">
+        <test-method status="PASS" signature="stop()[pri:0, instance:com.test.testCases.vtyPCLoginTest@3a12c404]" name="stop" is-config="true" duration-ms="82" started-at="2025-05-01T10:43:27Z" finished-at="2025-05-01T10:43:27Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- stop -->

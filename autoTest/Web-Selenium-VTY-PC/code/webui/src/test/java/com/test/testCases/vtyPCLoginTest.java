@@ -1,11 +1,9 @@
 package com.test.testCases;
 
-import com.test.commonObject.SliderCaptcha;
 import com.test.pageObject.vtyPCLoginPageObject;
 import lombok.extern.slf4j.Slf4j;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
-
 import java.io.IOException;
 
 

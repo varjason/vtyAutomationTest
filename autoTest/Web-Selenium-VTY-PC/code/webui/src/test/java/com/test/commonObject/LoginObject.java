@@ -1,21 +1,8 @@
 package com.test.commonObject;
 
 import lombok.extern.slf4j.Slf4j;
-import lombok.var;
-import org.opencv.core.Mat;
-import org.opencv.core.Point;
-import org.opencv.imgcodecs.Imgcodecs;
-import org.opencv.imgproc.Imgproc;
 import org.openqa.selenium.By;
-import nu.pattern.OpenCV;
-import org.opencv.core.Core;
-import org.openqa.selenium.WebElement;
-import org.openqa.selenium.interactions.Actions;
-import sun.security.mscapi.CPublicKey;
 
-import java.util.concurrent.TimeUnit;
-
-import static com.vty.constant.BaseConstant.TEN;
 
 /**
  * @Author ： kingsvey
