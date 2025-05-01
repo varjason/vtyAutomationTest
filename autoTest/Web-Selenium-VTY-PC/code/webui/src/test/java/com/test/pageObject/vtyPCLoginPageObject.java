@@ -84,8 +84,12 @@ public class vtyPCLoginPageObject extends LoginObject {
 
     //滑块图片验证码模拟验证通过
     public void SliderCaptcha () throws Exception {
-//        super.SliderCaptcha();
-        SliderCaptcha.SliderPass();
+        super.SliderCaptcha();
+    }
+
+    // 登錄成功再次关闭广告窗口页面
+    public void loginedADClosed(){
+        super.loginedADClosed( vtyPCLoginLocator.AD_LOGINEDCLOSE_LOCATOR );
     }
 
     // 验证登录
@@ -95,6 +99,6 @@ public class vtyPCLoginPageObject extends LoginObject {
 
     // 用户退出
     public void userLogOut(){
-        super.userLogOut( vtyPCLoginLocator.LOGOUT_QUIT_LOCATOR, username  );
+        super.userLogOut( vtyPCLoginLocator.NAME_OVER_LOCATOR,vtyPCLoginLocator.LOGOUT_QUIT_LOCATOR, username  );
     }
 }

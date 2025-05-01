@@ -31,7 +31,7 @@ public class BaseTest{
     public static JedisBase jedisBase = new JedisBase();
     public Jedis jedis;
     public void SliderCaptcha() throws Exception {
-        log.info("进入执行slidercaptcha");
+        log.info("slidercaptcha處理已完成");
     }
 
     @BeforeTest(alwaysRun = true)

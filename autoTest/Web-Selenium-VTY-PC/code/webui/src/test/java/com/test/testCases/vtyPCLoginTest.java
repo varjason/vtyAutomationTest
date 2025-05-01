@@ -35,11 +35,14 @@ public class vtyPCLoginTest extends vtyPCLoginPageObject {
             super.login();
 //            滑块图片输入
             super.SliderCaptcha();
+//            登錄成功再次關閉廣告窗口
+            super.loginedADClosed();
+
 //            用户登录成功nickname验证
             super.validLogin();
 //            redis记录登录成功用户名及昵称
-            jedisBase.setKey( "userName", super.username );
-            jedisBase.setKey( "customer_name", super.customerName );
+//            jedisBase.setKey( "userName", super.username );
+//            jedisBase.setKey( "customerName", super.customerName );
 
 //            用户登录成功测试完成后完成用户退出
             super.userLogOut();

@@ -57,7 +57,6 @@ public class LoginObject extends ElementObject {
     public void loginedADClosed(By adLoginedClosedLocator){
         try{
             log.info( "登錄成功後ad廣告再次開始操作PC 广告窗口关闭start" );
-            driver.manage().timeouts().implicitlyWait(TEN, TimeUnit.SECONDS);
             Thread.sleep(5000L);
             click(adLoginedClosedLocator);
             log.info( "登錄成功後再次操作PC 广告窗口关闭成功" );
