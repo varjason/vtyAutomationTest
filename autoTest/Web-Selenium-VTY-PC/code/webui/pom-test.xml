@@ -144,6 +144,7 @@
           <!--使用jdk 1.8的版本来编译-->
           <source>1.8</source>
           <target>1.8</target>
+          <fork>false</fork>
           <encoding>UTF-8</encoding>
         </configuration>
       </plugin>
