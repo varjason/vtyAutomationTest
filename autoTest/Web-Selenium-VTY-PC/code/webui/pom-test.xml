@@ -23,7 +23,7 @@
     <jedis-version>3.0.1</jedis-version>
     <commons-pool2-version>2.6.1</commons-pool2-version>
     <extentreports_version>4.0.9</extentreports_version>
-    <allure.version>2.24.0</allure.version>
+    <allure.version>2.29.1</allure.version>
     <aspectj.version>1.9.20.1</aspectj.version>
   </properties>
 
@@ -44,6 +44,7 @@
     <dependency>
       <groupId>io.qameta.allure</groupId>
       <artifactId>allure-testng</artifactId>
+      <version>${allure.version}</version>
       <scope>test</scope>
     </dependency>
     <!-- 添加 OpenCV 的 Java 绑定依赖 -->
