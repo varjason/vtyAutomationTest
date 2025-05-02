@@ -5,6 +5,9 @@
     <option name="originalFiles">
       <list>
         <option value="$PROJECT_DIR$/autoTest/Web-Selenium-VTY-PC/code/webui/pom.xml" />
+        <option value="$PROJECT_DIR$/autoTest/Web-Selenium-VTY-PC/code/webui/pom-prod.xml" />
+        <option value="$PROJECT_DIR$/autoTest/Web-Selenium-VTY-PC/code/webui/pom-uat.xml" />
+        <option value="$PROJECT_DIR$/autoTest/Web-Selenium-VTY-PC/code/webui/pom-test.xml" />
       </list>
     </option>
   </component>

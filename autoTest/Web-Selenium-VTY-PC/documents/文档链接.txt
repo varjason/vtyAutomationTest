@@ -5,5 +5,5 @@
 5、第四节redjs数据存取：https://note.youdao.com/ynoteshare1/index.html?id=135ede6af056e85d5f7c611662676b93&type=note
 6、第五节常用方法封装：https://note.youdao.com/ynoteshare1/index.html?id=a54b134acc04a818412adfd22be407e6&type=note
 7、第六节监听配置： https://note.youdao.com/ynoteshare1/index.html?id=2b8f23ab3372c2dc6d993652fca2940c&type=note
-8、第七节HRMS登录查询测试实现流程：https://note.youdao.com/ynoteshare1/index.html?id=6d1aa01ec228a895ef8980a1a9064136&type=note
+8、第七节vty登录查询测试实现流程：https://note.youdao.com/ynoteshare1/index.html?id=6d1aa01ec228a895ef8980a1a9064136&type=note
 9、Web-Selenium1.0框架问题记录及解决：https://note.youdao.com/ynoteshare1/index.html?id=f282f1d3b4909b9d279300ab0b2db026&type=note

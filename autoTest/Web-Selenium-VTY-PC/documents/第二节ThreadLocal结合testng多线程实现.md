@@ -27,7 +27,7 @@
     + 介绍
         + 由于框架中涉及到的driver,jedis,browseName 等对象均需要使用ThreadLocal使其变得线程安全，而ThreadLocal是泛型的，可自定义一个泛型类，封装ThreadLocal的set()和get()方法，提高代码的复用性。  
      + 封装  
-       src/main/java/com/hand/utils/ThreadLocalUtil.java：
+       src/main/java/com/vty/utils/ThreadLocalUtil.java：
         ```
         public class ThreadLocalUtil<T> {
         // 设置当前线程变量

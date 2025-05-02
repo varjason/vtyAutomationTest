@@ -113,7 +113,7 @@
             }
         }
         ```
-    详细代码请参考src/main/java/com/hand/base/JedisBase.java文件  
+    详细代码请参考src/main/java/com/vty/base/JedisBase.java文件  
     
    + jedis使用   
    &emsp;&emsp;在实际的项目中，我们可以把常用的一些数据保存在redis中，需要用时再从redis中获取，加快数据获取速度，提高程序运行效率。  
