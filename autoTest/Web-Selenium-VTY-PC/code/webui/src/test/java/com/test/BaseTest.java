@@ -16,7 +16,6 @@ import redis.clients.jedis.Jedis;
 import java.net.URL;
 import java.util.Properties;
 
-
 /**
  * @Author ： kingsvey
  * @Email: kingsvey@kunpeng.family
@@ -55,17 +54,30 @@ public class BaseTest{
         }
     }
 
-    @BeforeClass(alwaysRun = true)
-    public  void SeleniumTest (String[] args) throws Exception {
-        DesiredCapabilities capabilities = DesiredCapabilities.chrome();
-        WebDriver driver = new RemoteWebDriver(new URL("http://localhost:4444/wd/hub"), capabilities);
-//        WebDriver driver = new RemoteWebDriver(new URL("http://47.239.197.4:4444/wd/hub"), capabilities);
-        driver.get("https://www.baidu.com");
-        System.out.println("Title: " + driver.getTitle());
-        driver.quit();
-    }
+//    @BeforeClass(alwaysRun = true)
+//    public  void SeleniumTest (String[] args) throws Exception {
+//        DesiredCapabilities capabilities = DesiredCapabilities.chrome();
+//        WebDriver driver = new RemoteWebDriver(new URL("http://localhost:4444/wd/hub"), capabilities);
+////        WebDriver driver = new RemoteWebDriver(new URL("http://47.239.197.4:4444/wd/hub"), capabilities);
+//        driver.get("https://www.baidu.com");
+//        System.out.println("Title: " + driver.getTitle());
+//        driver.quit();
+//    }
 
     public void beforeClassInit() throws Exception{
+        // 设置远程节点的 URL
+        URL remoteUrl = new URL("http://localhost:4444/wd/hub");
+//        URL remoteUrl = new URL("http://47.239.197.4:4444/wd/hub");
+
+        // 设置浏览器的 DesiredCapabilities
+        DesiredCapabilities capabilities = new DesiredCapabilities();
+        capabilities.setBrowserName("chrome");
+        capabilities.setPlatform(org.openqa.selenium.Platform.WINDOWS);
+
+        // 初始化 RemoteWebDriver
+        new RemoteWebDriver(remoteUrl, capabilities);
+        WebDriver driver;
+
         driver = driverBase.getDriver();
         timePage.setTimeouts( driver );
         wait = timePage.getWait();
