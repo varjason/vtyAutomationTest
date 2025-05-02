@@ -2,15 +2,15 @@
 <testng-results skipped="1" failed="0" ignored="0" total="1" passed="0">
   <reporter-output>
   </reporter-output>
-  <suite name="All Test Suite" duration-ms="3350" started-at="2025-05-02T05:18:29Z" finished-at="2025-05-02T05:18:32Z">
+  <suite name="All Test Suite" duration-ms="20825" started-at="2025-05-02T05:39:26Z" finished-at="2025-05-02T05:39:47Z">
     <groups>
       <group name="vtyPCLogin">
-        <method signature="vtyPCLoginTest.userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@7d528cf7]" name="userLogin" class="com.test.testCases.vtyPCLoginTest"/>
+        <method signature="vtyPCLoginTest.userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@47148f3f]" name="userLogin" class="com.test.testCases.vtyPCLoginTest"/>
       </group> <!-- vtyPCLogin -->
     </groups>
-    <test name="vtyTest" duration-ms="3350" started-at="2025-05-02T05:18:29Z" finished-at="2025-05-02T05:18:32Z">
+    <test name="vtyTest" duration-ms="20825" started-at="2025-05-02T05:39:26Z" finished-at="2025-05-02T05:39:47Z">
       <class name="com.test.testCases.vtyPCLoginTest">
-        <test-method status="PASS" signature="setUp(java.lang.String, int)[pri:0, instance:com.test.testCases.vtyPCLoginTest@7d528cf7]" name="setUp" is-config="true" duration-ms="2285" started-at="2025-05-02T05:18:29Z" finished-at="2025-05-02T05:18:31Z">
+        <test-method status="PASS" signature="setUp(java.lang.String, int)[pri:0, instance:com.test.testCases.vtyPCLoginTest@47148f3f]" name="setUp" is-config="true" duration-ms="20688" started-at="2025-05-02T05:39:26Z" finished-at="2025-05-02T05:39:46Z">
           <params>
             <param index="0">
               <value>
@@ -26,7 +26,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method status="FAIL" signature="SeleniumTest([Ljava.lang.String;)[pri:0, instance:com.test.testCases.vtyPCLoginTest@7d528cf7]" name="SeleniumTest" is-config="true" duration-ms="0" started-at="2025-05-02T05:18:31Z" finished-at="2025-05-02T05:18:31Z">
+        <test-method status="FAIL" signature="SeleniumTest([Ljava.lang.String;)[pri:0, instance:com.test.testCases.vtyPCLoginTest@47148f3f]" name="SeleniumTest" is-config="true" duration-ms="0" started-at="2025-05-02T05:39:46Z" finished-at="2025-05-02T05:39:46Z">
           <exception class="org.testng.TestNGException">
             <message>
               <![CDATA[
@@ -61,11 +61,11 @@ at java.lang.Thread.run(Thread.java:750)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- SeleniumTest -->
-        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyPCLoginTest@7d528cf7]" name="setValue" is-config="true" duration-ms="1" started-at="2025-05-02T05:18:31Z" finished-at="2025-05-02T05:18:31Z">
+        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyPCLoginTest@47148f3f]" name="setValue" is-config="true" duration-ms="0" started-at="2025-05-02T05:39:47Z" finished-at="2025-05-02T05:39:47Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setValue -->
-        <test-method status="SKIP" signature="userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@7d528cf7]" name="userLogin" duration-ms="0" started-at="2025-05-02T05:18:31Z" description="vty PC登录" finished-at="2025-05-02T05:18:31Z">
+        <test-method status="SKIP" signature="userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@47148f3f]" name="userLogin" duration-ms="0" started-at="2025-05-02T05:39:47Z" description="vty PC登录" finished-at="2025-05-02T05:39:47Z">
           <exception class="org.testng.TestNGException">
             <message>
               <![CDATA[
@@ -100,7 +100,7 @@ at java.lang.Thread.run(Thread.java:750)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- userLogin -->
-        <test-method status="PASS" signature="stop()[pri:0, instance:com.test.testCases.vtyPCLoginTest@7d528cf7]" name="stop" is-config="true" duration-ms="929" started-at="2025-05-02T05:18:31Z" finished-at="2025-05-02T05:18:32Z">
+        <test-method status="PASS" signature="stop()[pri:0, instance:com.test.testCases.vtyPCLoginTest@47148f3f]" name="stop" is-config="true" duration-ms="2" started-at="2025-05-02T05:39:47Z" finished-at="2025-05-02T05:39:47Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- stop -->

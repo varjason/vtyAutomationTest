@@ -8,3 +8,21 @@ For more information on native dependency injection please refer to http://testn
 2025-05-02 12:18:32.778 [TestNG-tests-1-147] INFO  com.vty.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
 2025-05-02 12:18:32.784 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
 2025-05-02 12:18:32.805 [TestNG-tests-1-58] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-05-02 12:38:51.472 [TestNG-tests-1-24] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-02 12:39:12.068 [TestNG-tests-1-73] INFO  com.vty.base.DriverBase.randomOpenBrowse - 谷歌浏览器启动失败，请确认chromedriver是否存在且与谷歌浏览器版本是否匹配
+2025-05-02 12:39:12.114 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-02 12:39:12.218 [TestNG-tests-1-52] INFO  com.test.testListener.TestLogListener.onTestSkipped - ========com.test.testCases.vtyPCLoginTest.userLogin跳过测试,跳过测试原因如下：
+org.testng.TestNGException: 
+Can inject only one of <ITestContext, XmlTest> into a @BeforeClass annotated SeleniumTest.
+For more information on native dependency injection please refer to http://testng.org/doc/documentation-main.html#native-dependency-injection========
+2025-05-02 12:39:12.223 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-02 12:39:12.244 [TestNG-tests-1-58] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-05-02 12:39:26.295 [TestNG-tests-1-24] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-02 12:39:46.905 [TestNG-tests-1-73] INFO  com.vty.base.DriverBase.randomOpenBrowse - 谷歌浏览器启动失败，请确认chromedriver是否存在且与谷歌浏览器版本是否匹配
+2025-05-02 12:39:46.986 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-02 12:39:47.109 [TestNG-tests-1-52] INFO  com.test.testListener.TestLogListener.onTestSkipped - ========com.test.testCases.vtyPCLoginTest.userLogin跳过测试,跳过测试原因如下：
+org.testng.TestNGException: 
+Can inject only one of <ITestContext, XmlTest> into a @BeforeClass annotated SeleniumTest.
+For more information on native dependency injection please refer to http://testng.org/doc/documentation-main.html#native-dependency-injection========
+2025-05-02 12:39:47.113 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-02 12:39:47.146 [TestNG-tests-1-58] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================

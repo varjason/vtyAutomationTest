@@ -59,6 +59,7 @@ public class BaseTest{
     public  void SeleniumTest (String[] args) throws Exception {
         DesiredCapabilities capabilities = DesiredCapabilities.chrome();
         WebDriver driver = new RemoteWebDriver(new URL("http://localhost:4444/wd/hub"), capabilities);
+//        WebDriver driver = new RemoteWebDriver(new URL("http://47.239.197.4:4444/wd/hub"), capabilities);
         driver.get("https://www.baidu.com");
         System.out.println("Title: " + driver.getTitle());
         driver.quit();
