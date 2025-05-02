@@ -1,6 +1,6 @@
 com\vty\base\JedisBase.class
 com\vty\constant\BaseConstant.class
-com\vty\utils\ScreenShot.class
+com\vtyTest\utils\ScreenShot.class
 com\vty\utils\ThreadLocalUtil.class
 com\vty\base\DriverBase.class
 com\vty\utils\PropertyReader.class
