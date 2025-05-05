@@ -190,6 +190,38 @@
           </dependency>
         </dependencies>
       </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-resources-plugin</artifactId>
+        <version>3.3.1</version>
+        <configuration>
+          <nonFilteredFileExtensions>
+            <nonFilteredFileExtension>exe</nonFilteredFileExtension>
+            <nonFilteredFileExtension>sh</nonFilteredFileExtension>
+          </nonFilteredFileExtensions>
+        </configuration>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-antrun-plugin</artifactId>
+        <version>3.1.0</version>
+        <executions>
+          <execution>
+            <phase>process-test-classes</phase>
+            <goals>
+              <goal>run</goal>
+            </goals>
+            <configuration>
+              <target>
+                <!-- 为所有驱动文件添加执行权限 -->
+                <chmod file="${project.build.testOutputDirectory}/drivers/chromedriver" perm="+rwx"/>
+                <chmod file="${project.build.testOutputDirectory}/drivers/geckodriver" perm="+rwx"/>
+                <chmod file="${project.build.testOutputDirectory}/drivers/msedgedriver" perm="+rwx"/>
+              </target>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
     </plugins>
   </build>
 </project>
