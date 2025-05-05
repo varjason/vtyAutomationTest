@@ -40,8 +40,16 @@ public class DriverBase {
     private String edgeDriverKey = "driver.edgeDriver";
     private static ThreadLocalUtil<WebDriver> driverThreadLocalUtil = new ThreadLocalUtil<WebDriver>();
     private static ThreadLocalUtil<String> browseNameThreadLocalUtil = new ThreadLocalUtil<String>();
+    private static ThreadLocalUtil<String> browsePlatformNameThreadLocalUtil = new ThreadLocalUtil<String>();
+    private static ThreadLocalUtil<String> browseVersionThreadLocalUtil = new ThreadLocalUtil<String>();
+    private static ThreadLocalUtil<String> browseSizeThreadLocalUtil = new ThreadLocalUtil<String>();
+    private static ThreadLocalUtil<String> browseInfobarsThreadLocalUtil = new ThreadLocalUtil<String>();
+
     private static ThreadLocal<WebDriver> threadDriver = new ThreadLocal<WebDriver>();
     private static ThreadLocal<String> threadBrowseName = new ThreadLocal<String>();
+    private static ThreadLocal<String> threadPlatformName = new ThreadLocal<String>();
+    private static ThreadLocal<String> threadBrowseVersion = new ThreadLocal<String>();
+    private static ThreadLocal<String> addArguments = new ThreadLocal<String>();
 
     // 根据读取的配置文件，给变量赋值
     public void setValue() throws IOException{
@@ -64,9 +72,18 @@ public class DriverBase {
         switch (browseNumber){
             case 1:   //谷歌
                 try {
+                    // 设置 Chrome 选项
+
                     System.setProperty( BaseConstant.CHROME_DRIVER_NAME, driverBasePath + chromeDriverPath);
                     driverThreadLocalUtil.setThreadValue( threadDriver, new ChromeDriver() );
                     browseNameThreadLocalUtil.setThreadValue( threadBrowseName, "谷歌" );
+                    browseVersionThreadLocalUtil.setThreadValue( threadBrowseVersion, "latest" );
+                    browsePlatformNameThreadLocalUtil.setThreadValue( threadPlatformName, "LINUX" );
+
+                    // 其他可选配置
+                    browseSizeThreadLocalUtil.setThreadValue(addArguments,"--start-maximized");
+                    browseInfobarsThreadLocalUtil.setThreadValue(addArguments,"--disable-infobars");
+
                     log.info("成功启动谷歌浏览器");
                 }catch (Exception e){
                     e.printStackTrace();
@@ -79,6 +96,13 @@ public class DriverBase {
                     System.setProperty( BaseConstant.FIREFOX_DRIVER_NAME, driverBasePath + firefoxDriverPath);
                     driverThreadLocalUtil.setThreadValue( threadDriver, new FirefoxDriver() );
                     browseNameThreadLocalUtil.setThreadValue( threadBrowseName, "火狐" );
+
+                    browseVersionThreadLocalUtil.setThreadValue( threadBrowseVersion, "latest" );
+                    browsePlatformNameThreadLocalUtil.setThreadValue( threadPlatformName, "LINUX" );
+
+                    // 其他可选配置
+                    browseSizeThreadLocalUtil.setThreadValue(addArguments,"--start-maximized");
+
                     log.info( "成功启动火狐浏览器" );
                 }catch (Exception e){
                     e.printStackTrace();
@@ -91,6 +115,12 @@ public class DriverBase {
                     System.setProperty( BaseConstant.EDGE_DRIVER_NAME, driverBasePath + edgeDriverPath);
                     driverThreadLocalUtil.setThreadValue( threadDriver, new EdgeDriver() );
                     browseNameThreadLocalUtil.setThreadValue( threadBrowseName, "Edge" );
+
+                    browseVersionThreadLocalUtil.setThreadValue( threadBrowseVersion, "latest" );
+                    browsePlatformNameThreadLocalUtil.setThreadValue( threadPlatformName, "LINUX" );
+
+                    // 其他可选配置
+                    browseSizeThreadLocalUtil.setThreadValue(addArguments,"--start-maximized");
                     log.info( "成功启动Edge浏览器" );
                 }
                 catch (Exception e){

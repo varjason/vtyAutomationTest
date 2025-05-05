@@ -6,6 +6,7 @@ import com.vty.utils.PropertyReader;
 import com.test.commonObject.ElementObject;
 import com.test.commonObject.TimeObject;
 import lombok.extern.slf4j.Slf4j;
+import org.openqa.selenium.Platform;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.remote.DesiredCapabilities;
 import org.openqa.selenium.remote.RemoteWebDriver;
@@ -66,16 +67,17 @@ public class BaseTest{
 
     public void beforeClassInit() throws Exception{
         // 设置远程节点的 URL
-        URL remoteUrl = new URL("http://localhost:4444/wd/hub");
-//        URL remoteUrl = new URL("http://47.239.197.4:4444/wd/hub");
+        URL gridUrl  = new URL("http://localhost:4444/wd/hub");
+//        URL gridUrl  = new URL("http://47.239.197.4:4444/wd/hub");
 
         // 设置浏览器的 DesiredCapabilities
         DesiredCapabilities capabilities = new DesiredCapabilities();
         capabilities.setBrowserName("chrome");
-        capabilities.setPlatform(org.openqa.selenium.Platform.WINDOWS);
+        capabilities.setPlatform(Platform.LINUX);
+//        capabilities.setPlatform(org.openqa.selenium.Platform.WINDOWS);
 
         // 初始化 RemoteWebDriver
-        new RemoteWebDriver(remoteUrl, capabilities);
+        new RemoteWebDriver(gridUrl , capabilities);
         WebDriver driver;
 
         driver = driverBase.getDriver();
