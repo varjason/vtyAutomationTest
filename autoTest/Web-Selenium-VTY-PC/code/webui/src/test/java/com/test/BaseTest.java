@@ -40,11 +40,11 @@ public class BaseTest{
     @BeforeTest(alwaysRun = true)
     @Parameters({"propertiesUrl", "browseNumber"})
     public void setUp(@Optional("src/test/resources/config/config-test.properties") String propertiesUrl,
-                      @Optional("1") int browseNumber){
+                      @Optional("1") int browseNumber, Object WebDriverManager){
         try {
 
             properties = PropertyReader.getProperties( propertiesUrl );   // 读取配置文件
-            driverBase.randomOpenBrowse( browseNumber );
+            driverBase.randomOpenBrowse( browseNumber, WebDriverManager);
             // 需要用到redis时调用
             jedisBase.getJedisPool();
             jedisBase.setJedisThread();
@@ -72,7 +72,7 @@ public class BaseTest{
 
         // 设置浏览器的 DesiredCapabilities
         DesiredCapabilities capabilities = new DesiredCapabilities();
-        capabilities.setBrowserName("chrome");
+//        capabilities.setBrowserName("chrome");
         capabilities.setPlatform(Platform.LINUX);
 //        capabilities.setPlatform(org.openqa.selenium.Platform.WINDOWS);
 

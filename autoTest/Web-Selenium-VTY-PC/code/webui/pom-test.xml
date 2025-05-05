@@ -25,6 +25,7 @@
     <extentreports_version>4.0.9</extentreports_version>
     <allure.version>2.29.1</allure.version>
     <aspectj.version>1.9.20.1</aspectj.version>
+    <webdrivermanager.version>5.6.3</webdrivermanager.version>
   </properties>
 
   <dependencies>
@@ -47,7 +48,11 @@
       <version>${allure.version}</version>
       <scope>test</scope>
     </dependency>
-
+    <dependency>
+      <groupId>io.github.bonigarcia</groupId>
+      <artifactId>webdrivermanager</artifactId>
+      <version>${webdrivermanager.version}</version>
+    </dependency>
     <!-- 添加 OpenCV 的 Java 绑定依赖 -->
     <dependency>
       <groupId>org.openpnp</groupId>
