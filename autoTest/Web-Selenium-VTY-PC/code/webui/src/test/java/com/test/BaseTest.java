@@ -40,11 +40,11 @@ public class BaseTest{
     @BeforeTest(alwaysRun = true)
     @Parameters({"propertiesUrl", "browseNumber"})
     public void setUp(@Optional("src/test/resources/config/config-test.properties") String propertiesUrl,
-                      @Optional("1") int browseNumber, Object WebDriverManager){
+                      @Optional("1") int browseNumber){
         try {
 
             properties = PropertyReader.getProperties( propertiesUrl );   // 读取配置文件
-            driverBase.randomOpenBrowse( browseNumber, WebDriverManager);
+            driverBase.randomOpenBrowse( browseNumber);
             // 需要用到redis时调用
             jedisBase.getJedisPool();
             jedisBase.setJedisThread();

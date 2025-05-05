@@ -65,7 +65,7 @@ public class DriverBase {
     }
 
     //随机启动四种浏览器
-    public void randomOpenBrowse(int browseNumber, Object webDriverManager) throws IOException {
+    public void randomOpenBrowse(int browseNumber) throws IOException {
         setValue();
         // 驱动路径前缀
         String driverBasePath = this.getClass().getResource("/").getPath();
