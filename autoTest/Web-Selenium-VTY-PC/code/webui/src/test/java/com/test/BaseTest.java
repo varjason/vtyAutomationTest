@@ -1,6 +1,6 @@
 package com.test;
 
-import com.vty.base.DriverBase;
+import com.vtyTest.base.DriverBase;
 import com.vty.base.JedisBase;
 import com.vty.utils.PropertyReader;
 import com.test.commonObject.ElementObject;
