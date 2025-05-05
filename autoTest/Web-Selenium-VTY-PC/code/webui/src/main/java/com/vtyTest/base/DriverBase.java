@@ -1,4 +1,4 @@
-package com.vty.base;
+package com.vtyTest.base;
 import java.io.*;
 import com.vty.constant.BaseConstant;
 import com.vty.utils.PropertyReader;
@@ -87,6 +87,12 @@ public class DriverBase {
                     log.info("成功启动谷歌浏览器");
                 }catch (Exception e){
                     e.printStackTrace();
+                    if (e.getMessage().contains("Timed out waiting for driver server to start")) {
+                        System.err.println("驱动启动超时，请检查：");
+                        System.err.println("1. chromedriver是否在PATH中");
+                        System.err.println("2. 端口29919是否被占用");
+                        System.err.println("3. 浏览器版本是否匹配");
+                    }
                     log.info("谷歌浏览器启动失败，请确认chromedriver是否存在且与谷歌浏览器版本是否匹配");
                 }finally {
                     break;
@@ -106,6 +112,12 @@ public class DriverBase {
                     log.info( "成功启动火狐浏览器" );
                 }catch (Exception e){
                     e.printStackTrace();
+                    if (e.getMessage().contains("Timed out waiting for driver server to start")) {
+                        System.err.println("驱动启动超时，请检查：");
+                        System.err.println("1. chromedriver是否在PATH中");
+                        System.err.println("2. 端口29919是否被占用");
+                        System.err.println("3. 浏览器版本是否匹配");
+                    }
                     log.info("火狐浏览器启动失败，请确认geckodriver是否存在且与火狐浏览器版本是否匹配");
                 }finally {
                     break;
@@ -125,6 +137,12 @@ public class DriverBase {
                 }
                 catch (Exception e){
                     e.printStackTrace();
+                    if (e.getMessage().contains("Timed out waiting for driver server to start")) {
+                        System.err.println("驱动启动超时，请检查：");
+                        System.err.println("1. chromedriver是否在PATH中");
+                        System.err.println("2. 端口29919是否被占用");
+                        System.err.println("3. 浏览器版本是否匹配");
+                    }
                     log.info("Edge浏览器启动失败，请确认MicrosoftWebDriver是否存在且与Edge浏览器版本是否匹配");
                 }finally {
                     break;
@@ -141,6 +159,12 @@ public class DriverBase {
                     log.info( "成功启动IE浏览器" );
                 }catch (Exception e){
                     e.printStackTrace();
+                    if (e.getMessage().contains("Timed out waiting for driver server to start")) {
+                        System.err.println("驱动启动超时，请检查：");
+                        System.err.println("1. chromedriver是否在PATH中");
+                        System.err.println("2. 端口29919是否被占用");
+                        System.err.println("3. 浏览器版本是否匹配");
+                    }
                     log.info("IE浏览器启动失败，请确认MicrosoftWebDriver是否存在且与IE浏览器版本是否匹配");
                 }finally {
                     break;
