@@ -7,7 +7,8 @@ threadNum=$2
 # 参数 3 次数
 count=$3
 ########################################
-jmeter_test_home=D:\workspace\B Sport\V Sprot\project\vtytest\Loadtest_Redis2in1
+# jmeter_test_home=D:\workspace\B Sport\V Sprot\project\vtytest\Loadtest_Redis2in1
+jmeter_test_home=/home/ecs-user/workspace/vtyLoadTest_autoTest/Loadtest_Redis2in1
 
 DATE=`date +%F | sed 's/-//g'``date +%T | sed 's/://g'` 
 script_name=.jmx

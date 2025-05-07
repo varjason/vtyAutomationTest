@@ -10,16 +10,16 @@
       <boolProp name="TestPlan.serialize_threadgroups">false</boolProp>
     </TestPlan>
     <hashTree>
-      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="fordebug-kingsveyg jmeter执行机用户定义的全局变量">
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="fordebug-kingsveyg jmeter执行机用户定义的全局变量" enabled="false">
         <collectionProp name="Arguments.arguments">
           <elementProp name="filepath" elementType="Argument">
             <stringProp name="Argument.name">filepath</stringProp>
-            <stringProp name="Argument.value">D:/workspace/B Sport/V Sprot/project/vtytest/Loadtest_Redis2in1/data</stringProp>
+            <stringProp name="Argument.value">./vtytest/Loadtest_Redis2in1/data</stringProp>
             <stringProp name="Argument.metadata">=</stringProp>
           </elementProp>
           <elementProp name="jspath" elementType="Argument">
             <stringProp name="Argument.name">jspath</stringProp>
-            <stringProp name="Argument.value">D:/tools/apache-jmeter-5.6.3</stringProp>
+            <stringProp name="Argument.value">/usr/local/apache-jmeter-5.6.3</stringProp>
             <stringProp name="Argument.metadata">=</stringProp>
           </elementProp>
           <elementProp name="EncodeRandom" elementType="Argument">
@@ -44,28 +44,28 @@
           </elementProp>
           <elementProp name="access_token_admin1" elementType="Argument">
             <stringProp name="Argument.name">access_token_admin1</stringProp>
-            <stringProp name="Argument.value">eyJhbGciOiJIUzUxMiJ9.eyJ1c2VyX2lkIjoyODQsInVzZXJfbmFtZSI6ImtpbmdzdmV5MTExIiwidXNlcl9rZXkiOiIxZjk2NGQ4YS05NTNmLTRkOGEtOTA0MC1iMzA4OGQ3OTMyZDcifQ.78pOVRTe-8AzxFk1go8tKWrlC5oaLcfbSxujkeQXgC0rWxtBSKsnvZTmYBUjb6_5BIAyDWnUMZlfFm9uVulkAg</stringProp>
+            <stringProp name="Argument.value">eyJhbGciOiJIUzUxMiJ9.eyJ1c2VyX2lkIjoxOTgsInVzZXJfbmFtZSI6ImtpbmdzdmV5MTEiLCJ1c2VyX2tleSI6ImVlZDFlOTA0LTVkN2QtNDI2Zi1iYzRmLWI3NjNmNjE1YzdiYiJ9.IHG8zynsfmvbf38WjyA72SPSuneKYYEXilrP1za2qsh0TQ6-FFHu70k47i_V-hqiQs54S5nYHRO7PIqQMY6AWg</stringProp>
             <stringProp name="Argument.metadata">=</stringProp>
           </elementProp>
           <elementProp name="access_token_admin2" elementType="Argument">
             <stringProp name="Argument.name">access_token_admin2</stringProp>
-            <stringProp name="Argument.value">eyJhbGciOiJIUzUxMiJ9.eyJ1c2VyX2lkIjoxOTYsInVzZXJfbmFtZSI6ImtpbmdzdmV5IiwidXNlcl9rZXkiOiIyZDE0Yzg1ZC1lZmFkLTQ0MzMtOTQ1YS00OThlNjczOTI2NjMifQ.v-of78C1v5XVUMFkL8n5WrJthuYjB9vxjyMslyU6KF0d33LJ567hiLV_OiXUBCH7KeNlMlk8img9IjTqqKT8tw</stringProp>
+            <stringProp name="Argument.value">eyJhbGciOiJIUzUxMiJ9.eyJ1c2VyX2lkIjoyODQsInVzZXJfbmFtZSI6ImtpbmdzdmV5MTExIiwidXNlcl9rZXkiOiJkZmU4ZDNmZS0wNjJmLTQ0NmEtODQ2NS0xNzlkYWE1OTAzY2MifQ.QulRY-unbDTXA034G8sRVUJVdU1aiyKFAvwg1kf0ai_aDVFtEN211VF3SorpRPtVQnVaOyYpdWu1PUuHKHqlew</stringProp>
             <stringProp name="Argument.metadata">=</stringProp>
           </elementProp>
           <elementProp name="access_token_admin3" elementType="Argument">
             <stringProp name="Argument.name">access_token_admin3</stringProp>
-            <stringProp name="Argument.value">eyJhbGciOiJIUzUxMiJ9.eyJ1c2VyX2lkIjo5LCJ1c2VyX25hbWUiOiJkZXZ0ZXN0IiwidXNlcl9rZXkiOiI0OWI5NGJjNi1mZjRkLTQ2YWUtODQ2Ni0yNzZlYjY5MTQ1MDYifQ.SwXIVMS4DGJDDp_jj_L2d60kFtPNbQgqZmNe5AtwT8W_aJit8rFEwRiePQ5wjp6YSBMCuvQSsovBSPiFjznTmg</stringProp>
+            <stringProp name="Argument.value">eyJhbGciOiJIUzUxMiJ9.eyJ1c2VyX2lkIjoxOTksInVzZXJfbmFtZSI6ImtpbmdzdmV5MjIiLCJ1c2VyX2tleSI6ImZkOTVmNTQ3LTY1MjgtNDZmZC04MDI3LTAxNDdhMjEwNGU2ZSJ9.i-59lNzDhGMMAmzxdWiQxeyD5AB-usYfQuq4foNpnwZ2Oh2XGENV0fcYf8j-fszt7_Xo9PrfcYDdAuQp2_Mrkw</stringProp>
             <stringProp name="Argument.metadata">=</stringProp>
           </elementProp>
           <elementProp name="access_token_proxy" elementType="Argument">
             <stringProp name="Argument.name">access_token_proxy</stringProp>
-            <stringProp name="Argument.value">eyJhbGciOiJIUzUxMiJ9.8wt7ljtrvceyJzdWIiOiJraW5ncHJveHkzMTUiLCJkYXRhIjp7InRlbmFudElkIjoxLCJpZCI6NjI0NDQ3NTUyOTU1MjM2MzUyLCJ1c2VyTmFtZSI6Imtpbmdwcm94eTMxNSJ9LCJpYXQiOjE3NDI3MTM0MTUsImV4cCI6MTc0Mjc5OTgxNX0.4HDx0xr8cUgVo506YtbVjiQ-6TFB25dr61FTBbhcmOlU3W6VYut7ocr-w1SmzFc2rrDvA-PF_GyyZSbgQx_ulQ</stringProp>
+            <stringProp name="Argument.value">eyJhbGciOiJIUzUxMiJ9.kweabdu9vxeyJzdWIiOiIxMTg4emgiLCJkYXRhIjp7InRlbmFudElkIjoxLCJpZCI6NTE2ODgyNDgyNTU0NjQ2NTI4LCJ1c2VyTmFtZSI6IjExODh6aCJ9LCJpYXQiOjE3NDY2MTE4MjAsImV4cCI6MTc0NjY5ODIyMH0.TaCrRsrEWGWWE5zKyWxMVuJ6NcYtA0bJ_NXNvCEuTepngR9NMpzNqn2qY2FyA8FjrbbKspNDdG2ZvDH0kqzksQ</stringProp>
             <stringProp name="Argument.metadata">=</stringProp>
           </elementProp>
         </collectionProp>
       </Arguments>
       <hashTree/>
-      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="forjenkins-xxx jmeter执行机用户定义的全局变量" enabled="false">
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="forjenkins-xxx jmeter执行机用户定义的全局变量">
         <collectionProp name="Arguments.arguments">
           <elementProp name="jspath" elementType="Argument">
             <stringProp name="Argument.name">jspath</stringProp>
@@ -104,7 +104,7 @@
         <stringProp name="HTTPSampler.implementation"></stringProp>
       </ConfigTestElement>
       <hashTree/>
-      <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="request_account_token数据文件">
+      <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="request_account_token数据文件" enabled="true">
         <stringProp name="delimiter">,</stringProp>
         <stringProp name="fileEncoding">UTF-8</stringProp>
         <stringProp name="filename">${filepath}/access_token.txt</stringProp>
@@ -128,7 +128,7 @@
         <stringProp name="variableNames">Protocol,IP,PORT</stringProp>
       </CSVDataSet>
       <hashTree/>
-      <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="request_account数据文件">
+      <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="request_account数据文件" enabled="true">
         <stringProp name="delimiter">,</stringProp>
         <stringProp name="fileEncoding">UTF-8</stringProp>
         <stringProp name="filename">${filepath}/account_id.txt</stringProp>
@@ -140,7 +140,7 @@
         <stringProp name="variableNames">account_id</stringProp>
       </CSVDataSet>
       <hashTree/>
-      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="察看结果树">
+      <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="察看结果树" enabled="true">
         <boolProp name="ResultCollector.error_logging">false</boolProp>
         <objProp>
           <name>saveConfig</name>
@@ -177,7 +177,7 @@
         <stringProp name="filename"></stringProp>
       </ResultCollector>
       <hashTree/>
-      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="V体育平台-出入款上下分接口并发测试Redis2合1调整项">
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="V体育平台-出入款上下分接口并发测试Redis2合1调整项" enabled="true">
         <stringProp name="TestPlan.comments">${__P(loopNum,10)}   ${__P(threadNum,1)}</stringProp>
         <boolProp name="ThreadGroup.delayedStart">true</boolProp>
         <stringProp name="ThreadGroup.num_threads">${__P(threadNum,1)}</stringProp>
@@ -192,7 +192,7 @@
         </elementProp>
       </ThreadGroup>
       <hashTree>
-        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员登录-充值订单-kingsvey">
+        <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员登录-充值订单-kingsvey" enabled="true">
           <boolProp name="TransactionController.parent">true</boolProp>
           <boolProp name="TransactionController.includeTimers">false</boolProp>
         </TransactionController>
@@ -347,12 +347,12 @@ saveErrorResponse();</stringProp>
               <hashTree/>
             </hashTree>
           </hashTree>
-          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员充值">
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员充值" enabled="true">
             <boolProp name="TransactionController.parent">true</boolProp>
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
           <hashTree>
-            <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员充值-usdt">
+            <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员充值-usdt" enabled="true">
               <intProp name="ThroughputController.style">1</intProp>
               <boolProp name="ThroughputController.perThread">false</boolProp>
               <intProp name="ThroughputController.maxThroughput">1</intProp>
@@ -363,7 +363,7 @@ saveErrorResponse();</stringProp>
               </FloatProperty>
             </ThroughputController>
             <hashTree>
-              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey-会员-usdt充值">
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey-会员-usdt充值" enabled="true">
                 <intProp name="HTTPSampler.connect_timeout">120000</intProp>
                 <intProp name="HTTPSampler.response_timeout">120000</intProp>
                 <stringProp name="HTTPSampler.path">/api/fund/deposit/usdtOrder</stringProp>
@@ -403,7 +403,7 @@ saveErrorResponse();</stringProp>
                   </collectionProp>
                 </HeaderManager>
                 <hashTree/>
-                <ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="固定定时器">
+                <ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="固定定时器" enabled="true">
                   <stringProp name="ConstantTimer.delay">300</stringProp>
                 </ConstantTimer>
                 <hashTree/>
@@ -678,7 +678,7 @@ saveErrorResponse();</stringProp>
                 <hashTree/>
               </hashTree>
             </hashTree>
-            <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员充值-银联">
+            <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员充值-银联" enabled="true">
               <intProp name="ThroughputController.style">1</intProp>
               <boolProp name="ThroughputController.perThread">false</boolProp>
               <intProp name="ThroughputController.maxThroughput">1</intProp>
@@ -689,7 +689,7 @@ saveErrorResponse();</stringProp>
               </FloatProperty>
             </ThroughputController>
             <hashTree>
-              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey-会员-银联充值">
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey-会员-银联充值" enabled="true">
                 <intProp name="HTTPSampler.connect_timeout">120000</intProp>
                 <intProp name="HTTPSampler.response_timeout">120000</intProp>
                 <stringProp name="HTTPSampler.path">/api/fund/deposit/order</stringProp>
@@ -708,7 +708,7 @@ saveErrorResponse();</stringProp>
                 </elementProp>
               </HTTPSamplerProxy>
               <hashTree>
-                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器" enabled="true">
                   <collectionProp name="HeaderManager.headers">
                     <elementProp name="" elementType="Header">
                       <stringProp name="Header.name">Authorization</stringProp>
@@ -729,7 +729,7 @@ saveErrorResponse();</stringProp>
                   </collectionProp>
                 </HeaderManager>
                 <hashTree/>
-                <ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="固定定时器">
+                <ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="固定定时器" enabled="true">
                   <stringProp name="ConstantTimer.delay">300</stringProp>
                 </ConstantTimer>
                 <hashTree/>
@@ -784,7 +784,7 @@ saveErrorResponse();</stringProp>
         </hashTree>
         <TestFragmentController guiclass="TestFragmentControllerGui" testclass="TestFragmentController" testname="v体育会员资金调整及审核"/>
         <hashTree>
-          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-后台用户登录-资金调整add-kingsvey">
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-后台用户登录-资金调整add-kingsvey" enabled="true">
             <boolProp name="TransactionController.parent">true</boolProp>
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
@@ -939,12 +939,12 @@ saveErrorResponse();</stringProp>
                 <hashTree/>
               </hashTree>
             </hashTree>
-            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员资金调整">
+            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员资金调整" enabled="true">
               <boolProp name="TransactionController.parent">true</boolProp>
               <boolProp name="TransactionController.includeTimers">false</boolProp>
             </TransactionController>
             <hashTree>
-              <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员资金调整">
+              <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员资金调整" enabled="true">
                 <intProp name="ThroughputController.style">1</intProp>
                 <boolProp name="ThroughputController.perThread">false</boolProp>
                 <intProp name="ThroughputController.maxThroughput">1</intProp>
@@ -955,7 +955,7 @@ saveErrorResponse();</stringProp>
                 </FloatProperty>
               </ThroughputController>
               <hashTree>
-                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey-资金调整-会员额度调整-会员余额查询">
+                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey-资金调整-会员额度调整-会员余额查询" enabled="true">
                   <intProp name="HTTPSampler.connect_timeout">120000</intProp>
                   <intProp name="HTTPSampler.response_timeout">120000</intProp>
                   <stringProp name="HTTPSampler.domain">admin.cty6668.com</stringProp>
@@ -964,12 +964,12 @@ saveErrorResponse();</stringProp>
                   <stringProp name="HTTPSampler.method">POST</stringProp>
                   <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
                   <boolProp name="HTTPSampler.postBodyRaw">false</boolProp>
-                  <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="用户定义的变量">
+                  <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
                     <collectionProp name="Arguments.arguments"/>
                   </elementProp>
                 </HTTPSamplerProxy>
                 <hashTree>
-                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器" enabled="true">
                     <collectionProp name="HeaderManager.headers">
                       <elementProp name="" elementType="Header">
                         <stringProp name="Header.name">authorization</stringProp>
@@ -996,7 +996,7 @@ saveErrorResponse();</stringProp>
                     <intProp name="Assertion.test_type">16</intProp>
                   </ResponseAssertion>
                   <hashTree/>
-                  <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="balancetNum-JSON提取器">
+                  <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="balancetNum-JSON提取器" enabled="true">
                     <stringProp name="JSONPostProcessor.referenceNames">balancetNum</stringProp>
                     <stringProp name="JSONPostProcessor.jsonPathExprs">$.data.balancetNum</stringProp>
                     <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
@@ -1031,7 +1031,7 @@ saveErrorResponse();</stringProp>
                   </BeanShellPostProcessor>
                   <hashTree/>
                 </hashTree>
-                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey-资金调整-会员额度调整-新增发起完成">
+                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey-资金调整-会员额度调整-新增发起完成" enabled="true">
                   <intProp name="HTTPSampler.connect_timeout">120000</intProp>
                   <intProp name="HTTPSampler.response_timeout">120000</intProp>
                   <stringProp name="HTTPSampler.domain">admin.cty6668.com</stringProp>
@@ -1059,7 +1059,7 @@ saveErrorResponse();</stringProp>
                   </elementProp>
                 </HTTPSamplerProxy>
                 <hashTree>
-                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器" enabled="true">
                     <collectionProp name="HeaderManager.headers">
                       <elementProp name="" elementType="Header">
                         <stringProp name="Header.name">authorization</stringProp>
@@ -1076,7 +1076,7 @@ saveErrorResponse();</stringProp>
                     </collectionProp>
                   </HeaderManager>
                   <hashTree/>
-                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言">
+                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
                     <collectionProp name="Asserion.test_strings">
                       <stringProp name="-999492280">&quot;msg&quot;:&quot;成功&quot;</stringProp>
                     </collectionProp>
@@ -1086,7 +1086,7 @@ saveErrorResponse();</stringProp>
                     <intProp name="Assertion.test_type">16</intProp>
                   </ResponseAssertion>
                   <hashTree/>
-                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2资金调整add-保存未成功的响应信息">
+                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2资金调整add-保存未成功的响应信息" enabled="true">
                     <boolProp name="resetInterpreter">false</boolProp>
                     <stringProp name="parameters"></stringProp>
                     <stringProp name="filename"></stringProp>
@@ -1118,12 +1118,12 @@ saveErrorResponse();</stringProp>
               </hashTree>
             </hashTree>
           </hashTree>
-          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员资金调整审核-1审">
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员资金调整审核-1审" enabled="true">
             <boolProp name="TransactionController.parent">true</boolProp>
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
           <hashTree>
-            <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员资金调整-1审-通过">
+            <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员资金调整-1审-通过" enabled="true">
               <intProp name="ThroughputController.style">1</intProp>
               <boolProp name="ThroughputController.perThread">false</boolProp>
               <intProp name="ThroughputController.maxThroughput">1</intProp>
@@ -1134,7 +1134,7 @@ saveErrorResponse();</stringProp>
               </FloatProperty>
             </ThroughputController>
             <hashTree>
-              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey11-资金调整审核-待审核订单查询">
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey11-资金调整审核-待审核订单查询" enabled="true">
                 <intProp name="HTTPSampler.connect_timeout">120000</intProp>
                 <intProp name="HTTPSampler.response_timeout">120000</intProp>
                 <stringProp name="HTTPSampler.domain">admin.cty6668.com</stringProp>
@@ -1154,7 +1154,7 @@ saveErrorResponse();</stringProp>
                 </elementProp>
               </HTTPSamplerProxy>
               <hashTree>
-                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器" enabled="true">
                   <collectionProp name="HeaderManager.headers">
                     <elementProp name="" elementType="Header">
                       <stringProp name="Header.name">authorization</stringProp>
@@ -1216,7 +1216,7 @@ saveErrorResponse();</stringProp>
                 </BeanShellPostProcessor>
                 <hashTree/>
               </hashTree>
-              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey11-资金调整审核-1审通过">
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey11-资金调整审核-1审通过" enabled="true">
                 <intProp name="HTTPSampler.connect_timeout">120000</intProp>
                 <intProp name="HTTPSampler.response_timeout">120000</intProp>
                 <stringProp name="HTTPSampler.domain">admin.cty6668.com</stringProp>
@@ -1236,7 +1236,7 @@ saveErrorResponse();</stringProp>
                 </elementProp>
               </HTTPSamplerProxy>
               <hashTree>
-                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器" enabled="true">
                   <collectionProp name="HeaderManager.headers">
                     <elementProp name="" elementType="Header">
                       <stringProp name="Header.name">authorization</stringProp>
@@ -1253,7 +1253,7 @@ saveErrorResponse();</stringProp>
                   </collectionProp>
                 </HeaderManager>
                 <hashTree/>
-                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言">
+                <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
                   <collectionProp name="Asserion.test_strings">
                     <stringProp name="799375">成功</stringProp>
                   </collectionProp>
@@ -1294,7 +1294,7 @@ saveErrorResponse();</stringProp>
               </hashTree>
             </hashTree>
           </hashTree>
-          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员资金调整审核-2审">
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员资金调整审核-2审" enabled="true">
             <boolProp name="TransactionController.parent">true</boolProp>
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
@@ -1310,7 +1310,7 @@ saveErrorResponse();</stringProp>
               </FloatProperty>
             </ThroughputController>
             <hashTree>
-              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey22-资金调整审核-待审核订单查询">
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey22-资金调整审核-待审核订单查询" enabled="true">
                 <intProp name="HTTPSampler.connect_timeout">120000</intProp>
                 <intProp name="HTTPSampler.response_timeout">120000</intProp>
                 <stringProp name="HTTPSampler.domain">admin.cty6668.com</stringProp>
@@ -1330,7 +1330,7 @@ saveErrorResponse();</stringProp>
                 </elementProp>
               </HTTPSamplerProxy>
               <hashTree>
-                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器" enabled="true">
                   <collectionProp name="HeaderManager.headers">
                     <elementProp name="" elementType="Header">
                       <stringProp name="Header.name">authorization</stringProp>
@@ -1392,7 +1392,7 @@ saveErrorResponse();</stringProp>
                 </BeanShellPostProcessor>
                 <hashTree/>
               </hashTree>
-              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey22-资金调整审核-2审通过">
+              <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="kingsvey22-资金调整审核-2审通过" enabled="true">
                 <intProp name="HTTPSampler.connect_timeout">120000</intProp>
                 <intProp name="HTTPSampler.response_timeout">120000</intProp>
                 <stringProp name="HTTPSampler.domain">admin.cty6668.com</stringProp>
@@ -1412,7 +1412,7 @@ saveErrorResponse();</stringProp>
                 </elementProp>
               </HTTPSamplerProxy>
               <hashTree>
-                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器" enabled="true">
                   <collectionProp name="HeaderManager.headers">
                     <elementProp name="" elementType="Header">
                       <stringProp name="Header.name">authorization</stringProp>
@@ -1471,9 +1471,9 @@ saveErrorResponse();</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TestFragmentController guiclass="TestFragmentControllerGui" testclass="TestFragmentController" testname="vty游戏上下分-会员客户端转入"/>
+        <TestFragmentController guiclass="TestFragmentControllerGui" testclass="TestFragmentController" testname="vty游戏上下分-会员客户端转入" enabled="true"/>
         <hashTree>
-          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-游戏上下分-会员客户端转入">
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-游戏上下分-会员客户端转入" enabled="true">
             <boolProp name="TransactionController.parent">true</boolProp>
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
@@ -1628,12 +1628,12 @@ saveErrorResponse();</stringProp>
                 <hashTree/>
               </hashTree>
             </hashTree>
-            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-游戏上下分-会员客户端转入">
+            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-游戏上下分-会员客户端转入" enabled="true">
               <boolProp name="TransactionController.parent">true</boolProp>
               <boolProp name="TransactionController.includeTimers">false</boolProp>
             </TransactionController>
             <hashTree>
-              <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台--游戏上下分-会员客户端转入">
+              <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台--游戏上下分-会员客户端转入" enabled="true">
                 <intProp name="ThroughputController.style">1</intProp>
                 <boolProp name="ThroughputController.perThread">false</boolProp>
                 <intProp name="ThroughputController.maxThroughput">1</intProp>
@@ -1644,7 +1644,7 @@ saveErrorResponse();</stringProp>
                 </FloatProperty>
               </ThroughputController>
               <hashTree>
-                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="accountToken-游戏上分-会员客户端转入">
+                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="accountToken-游戏上分-会员客户端转入" enabled="true">
                   <intProp name="HTTPSampler.connect_timeout">120000</intProp>
                   <intProp name="HTTPSampler.response_timeout">120000</intProp>
                   <stringProp name="HTTPSampler.path">/api/game/test/score/lobby/client/transfer/up</stringProp>
@@ -1665,7 +1665,7 @@ saveErrorResponse();</stringProp>
                   </elementProp>
                 </HTTPSamplerProxy>
                 <hashTree>
-                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器" enabled="true">
                     <collectionProp name="HeaderManager.headers">
                       <elementProp name="" elementType="Header">
                         <stringProp name="Header.name">authorization</stringProp>
@@ -1682,7 +1682,7 @@ saveErrorResponse();</stringProp>
                     </collectionProp>
                   </HeaderManager>
                   <hashTree/>
-                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言">
+                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
                     <collectionProp name="Asserion.test_strings">
                       <stringProp name="1453384143">&quot;处理成功&quot;</stringProp>
                     </collectionProp>
@@ -1698,7 +1698,7 @@ saveErrorResponse();</stringProp>
                     <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
                   </JSONPostProcessor>
                   <hashTree/>
-                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2上分接口查询-保存未成功的响应信息">
+                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2上分接口查询-保存未成功的响应信息" enabled="true">
                     <boolProp name="resetInterpreter">false</boolProp>
                     <stringProp name="parameters"></stringProp>
                     <stringProp name="filename"></stringProp>
@@ -1726,16 +1726,16 @@ public void saveErrorResponse() throws IOException{
 saveErrorResponse();</stringProp>
                   </BeanShellPostProcessor>
                   <hashTree/>
-                  <ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="固定定时器">
+                  <ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="固定定时器" enabled="true">
                     <stringProp name="ConstantTimer.delay">300</stringProp>
                   </ConstantTimer>
                   <hashTree/>
                 </hashTree>
-                <ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="固定定时器">
+                <ConstantTimer guiclass="ConstantTimerGui" testclass="ConstantTimer" testname="固定定时器" enabled="true">
                   <stringProp name="ConstantTimer.delay">300</stringProp>
                 </ConstantTimer>
                 <hashTree/>
-                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="accountToken-游戏下分-会员客户端转入">
+                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="accountToken-游戏下分-会员客户端转入" enabled="true">
                   <intProp name="HTTPSampler.connect_timeout">120000</intProp>
                   <intProp name="HTTPSampler.response_timeout">120000</intProp>
                   <stringProp name="HTTPSampler.path">/api/game/test/score/lobby/client/transfer/down</stringProp>
@@ -1756,7 +1756,7 @@ saveErrorResponse();</stringProp>
                   </elementProp>
                 </HTTPSamplerProxy>
                 <hashTree>
-                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器" enabled="true">
                     <collectionProp name="HeaderManager.headers">
                       <elementProp name="" elementType="Header">
                         <stringProp name="Header.name">authorization</stringProp>
@@ -1773,7 +1773,7 @@ saveErrorResponse();</stringProp>
                     </collectionProp>
                   </HeaderManager>
                   <hashTree/>
-                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言">
+                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
                     <collectionProp name="Asserion.test_strings">
                       <stringProp name="1453384143">&quot;处理成功&quot;</stringProp>
                       <stringProp name="1138879867">失败: 有处理中的订单</stringProp>
@@ -1784,7 +1784,7 @@ saveErrorResponse();</stringProp>
                     <intProp name="Assertion.test_type">48</intProp>
                   </ResponseAssertion>
                   <hashTree/>
-                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2下分接口查询-保存未成功的响应信息">
+                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2下分接口查询-保存未成功的响应信息" enabled="true">
                     <boolProp name="resetInterpreter">false</boolProp>
                     <stringProp name="parameters"></stringProp>
                     <stringProp name="filename"></stringProp>
@@ -1817,9 +1817,9 @@ saveErrorResponse();</stringProp>
             </hashTree>
           </hashTree>
         </hashTree>
-        <TestFragmentController guiclass="TestFragmentControllerGui" testclass="TestFragmentController" testname="vty-游戏金额转入"/>
+        <TestFragmentController guiclass="TestFragmentControllerGui" testclass="TestFragmentController" testname="vty-游戏金额转入" enabled="true"/>
         <hashTree>
-          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-后台用户登录-游戏上分-kingsvey11-DB棋牌">
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-后台用户登录-游戏上分-kingsvey11-DB棋牌" enabled="true">
             <boolProp name="TransactionController.parent">true</boolProp>
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
@@ -1974,12 +1974,12 @@ saveErrorResponse();</stringProp>
                 <hashTree/>
               </hashTree>
             </hashTree>
-            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员kingsvey11-DB棋牌-转入">
+            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-会员kingsvey11-DB棋牌-转入" enabled="true">
               <boolProp name="TransactionController.parent">true</boolProp>
               <boolProp name="TransactionController.includeTimers">false</boolProp>
             </TransactionController>
             <hashTree>
-              <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员kingsvey11-DB棋牌-转入">
+              <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-会员kingsvey11-DB棋牌-转入" enabled="true">
                 <intProp name="ThroughputController.style">1</intProp>
                 <boolProp name="ThroughputController.perThread">false</boolProp>
                 <intProp name="ThroughputController.maxThroughput">1</intProp>
@@ -1990,7 +1990,7 @@ saveErrorResponse();</stringProp>
                 </FloatProperty>
               </ThroughputController>
               <hashTree>
-                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="V体育平台-会员kingsvey11-DB棋牌-转入">
+                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="V体育平台-会员kingsvey11-DB棋牌-转入" enabled="true">
                   <intProp name="HTTPSampler.connect_timeout">120000</intProp>
                   <intProp name="HTTPSampler.response_timeout">120000</intProp>
                   <stringProp name="HTTPSampler.domain">admin.cty6668.com</stringProp>
@@ -2010,7 +2010,7 @@ saveErrorResponse();</stringProp>
                   </elementProp>
                 </HTTPSamplerProxy>
                 <hashTree>
-                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器" enabled="true">
                     <collectionProp name="HeaderManager.headers">
                       <elementProp name="" elementType="Header">
                         <stringProp name="Header.name">authorization</stringProp>
@@ -2027,7 +2027,7 @@ saveErrorResponse();</stringProp>
                     </collectionProp>
                   </HeaderManager>
                   <hashTree/>
-                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言">
+                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
                     <collectionProp name="Asserion.test_strings">
                       <stringProp name="-999492280">&quot;msg&quot;:&quot;成功&quot;</stringProp>
                     </collectionProp>
@@ -2043,7 +2043,7 @@ saveErrorResponse();</stringProp>
                     <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
                   </JSONPostProcessor>
                   <hashTree/>
-                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2游戏转入-保存未成功的响应信息">
+                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2游戏转入-保存未成功的响应信息" enabled="true">
                     <boolProp name="resetInterpreter">false</boolProp>
                     <stringProp name="parameters"></stringProp>
                     <stringProp name="filename"></stringProp>
@@ -2078,7 +2078,7 @@ saveErrorResponse();</stringProp>
         </hashTree>
         <TestFragmentController guiclass="TestFragmentControllerGui" testclass="TestFragmentController" testname="vty-代理后台-代理代存加额"/>
         <hashTree>
-          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-代理后台-代理代存加额">
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-代理后台-代理代存加额" enabled="true">
             <boolProp name="TransactionController.parent">true</boolProp>
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
@@ -2233,12 +2233,12 @@ saveErrorResponse();</stringProp>
                 <hashTree/>
               </hashTree>
             </hashTree>
-            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-代理后台-代理代存加额">
+            <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="V体育平台-代理后台-代理代存加额" enabled="true">
               <boolProp name="TransactionController.parent">true</boolProp>
               <boolProp name="TransactionController.includeTimers">false</boolProp>
             </TransactionController>
             <hashTree>
-              <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-代理后台-代理代存加额">
+              <ThroughputController guiclass="ThroughputControllerGui" testclass="ThroughputController" testname="V体育平台-代理后台-代理代存加额" enabled="true">
                 <intProp name="ThroughputController.style">1</intProp>
                 <boolProp name="ThroughputController.perThread">false</boolProp>
                 <intProp name="ThroughputController.maxThroughput">1</intProp>
@@ -2249,7 +2249,7 @@ saveErrorResponse();</stringProp>
                 </FloatProperty>
               </ThroughputController>
               <hashTree>
-                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="V体育平台-代理后台-代理代存加额">
+                <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="V体育平台-代理后台-代理代存加额" enabled="true">
                   <intProp name="HTTPSampler.connect_timeout">120000</intProp>
                   <intProp name="HTTPSampler.response_timeout">120000</intProp>
                   <stringProp name="HTTPSampler.domain">pc.jqiuba55.com</stringProp>
@@ -2279,7 +2279,7 @@ saveErrorResponse();</stringProp>
                   </elementProp>
                 </HTTPSamplerProxy>
                 <hashTree>
-                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器">
+                  <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP信息头管理器" enabled="true">
                     <collectionProp name="HeaderManager.headers">
                       <elementProp name="" elementType="Header">
                         <stringProp name="Header.name">authorization</stringProp>
@@ -2292,7 +2292,7 @@ saveErrorResponse();</stringProp>
                     </collectionProp>
                   </HeaderManager>
                   <hashTree/>
-                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言">
+                  <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="响应断言" enabled="true">
                     <collectionProp name="Asserion.test_strings">
                       <stringProp name="-1215066851">&quot;msg&quot;:&quot;代理代存申请-提交成功.&quot;</stringProp>
                     </collectionProp>
@@ -2308,7 +2308,7 @@ saveErrorResponse();</stringProp>
                     <stringProp name="JSONPostProcessor.match_numbers"></stringProp>
                   </JSONPostProcessor>
                   <hashTree/>
-                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2游戏转入-保存未成功的响应信息">
+                  <BeanShellPostProcessor guiclass="TestBeanGUI" testclass="BeanShellPostProcessor" testname="BeanShell-2游戏转入-保存未成功的响应信息" enabled="true">
                     <boolProp name="resetInterpreter">false</boolProp>
                     <stringProp name="parameters"></stringProp>
                     <stringProp name="filename"></stringProp>
