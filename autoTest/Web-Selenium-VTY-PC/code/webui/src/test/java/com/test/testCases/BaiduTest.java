@@ -9,9 +9,9 @@ import org.testng.annotations.Test;
 
 
 /**
- * @Author ： kingsvey
- * @Email: kingsvey@kunpeng.family
- * @DATE : 2025/4/25 19:56
+ * @author ： kingsvey
+ * Created by  E-mail: kingsvey@kunpeng.family
+ * Created  Date : 2025/4/25 19:56
  **/
 @Slf4j
 public class BaiduTest extends ElementObject {

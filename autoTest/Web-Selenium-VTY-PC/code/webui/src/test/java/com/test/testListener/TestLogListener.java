@@ -11,9 +11,9 @@ import org.testng.TestListenerAdapter;
 
 
 /**
- * @Author ： kingsvey
- * @Email: kingsvey@kunpeng.family
- * @DATE : 2025/5//19 11:27
+ * @author ： kingsvey
+ * Created by  E-mail: kingsvey@kunpeng.family
+ * Created  Date : 2025/5//19 11:27
  **/
 
 @Slf4j

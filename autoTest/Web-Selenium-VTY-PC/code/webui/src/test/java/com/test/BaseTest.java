@@ -18,10 +18,11 @@ import java.net.URL;
 import java.util.Properties;
 
 /**
- * @Author ： kingsvey
- * @Email: kingsvey@kunpeng.family
- * @DATE : 2025/5//5 16:32
+ * @author ： kingsvey
+ * Created by  E-mail: kingsvey@kunpeng.family
+ * Created  Date: 2025/5//5 16:32
  **/
+@SuppressWarnings("deprecation")
 @Slf4j
 public class BaseTest{
     public static Properties properties;
@@ -55,16 +56,7 @@ public class BaseTest{
         }
     }
 
-//    @BeforeClass(alwaysRun = true)
-//    public  void SeleniumTest (String[] args) throws Exception {
-//        DesiredCapabilities capabilities = DesiredCapabilities.chrome();
-//        WebDriver driver = new RemoteWebDriver(new URL("http://localhost:4444/wd/hub"), capabilities);
-////        WebDriver driver = new RemoteWebDriver(new URL("http://47.239.197.4:4444/wd/hub"), capabilities);
-//        driver.get("https://www.baidu.com");
-//        System.out.println("Title: " + driver.getTitle());
-//        driver.quit();
-//    }
-
+    @BeforeTest(alwaysRun = true)
     public void beforeClassInit() throws Exception{
         // 设置远程节点的 URL
         URL gridUrl  = new URL("http://localhost:4444/wd/hub");
@@ -77,9 +69,8 @@ public class BaseTest{
 //        capabilities.setPlatform(org.openqa.selenium.Platform.WINDOWS);
 
         // 初始化 RemoteWebDriver
-        new RemoteWebDriver(gridUrl , capabilities);
-        WebDriver driver;
-
+        driver = new RemoteWebDriver(gridUrl , capabilities);
+        driver.manage().window().maximize();
         driver = driverBase.getDriver();
         timePage.setTimeouts( driver );
         wait = timePage.getWait();

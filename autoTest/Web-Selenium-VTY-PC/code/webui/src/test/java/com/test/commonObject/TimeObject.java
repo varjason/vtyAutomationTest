@@ -8,9 +8,9 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import java.util.concurrent.TimeUnit;
 
 /**
- * @Author ： kingsvey
- * @Email: kingsvey@kunpeng.family
- * @DATE : 2025/5//18 11:43
+ * @author ： kingsvey
+ * Created by  E-mail: kingsvey@kunpeng.family
+ * Created  Date : 2025/5//18 11:43
  **/
 
 public class TimeObject extends BaseTest {

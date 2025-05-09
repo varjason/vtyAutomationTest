@@ -3,9 +3,9 @@ package com.test.pageLocator;
 import org.openqa.selenium.By;
 
 /**
- * @Author ： kingsvey
- * @Email: kingsvey@kunpeng.family
- * @DATE : 2025/4/25 23:03
+ * @author ： kingsvey
+ * Created by  E-mail: kingsvey@kunpeng.family
+ * Created  Date : 2025/4/25 23:03
  **/
 
 public class vtyPCLoginLocator {
