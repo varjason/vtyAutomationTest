@@ -59,8 +59,8 @@ public class BaseTest{
     @BeforeTest(alwaysRun = true)
     public void beforeClassInit() throws Exception{
         // 设置远程节点的 URL
-        URL gridUrl  = new URL("http://localhost:4444/wd/hub");
-//        URL gridUrl  = new URL("http://47.239.197.4:4444/wd/hub");
+//        URL gridUrl  = new URL("http://localhost:4444/wd/hub");
+        URL gridUrl  = new URL("http://47.239.197.4:4444/wd/hub");
 
         // 设置浏览器的 DesiredCapabilities
         DesiredCapabilities capabilities = new DesiredCapabilities();
