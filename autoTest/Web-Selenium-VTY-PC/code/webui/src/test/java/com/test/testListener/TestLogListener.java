@@ -1,8 +1,7 @@
 package com.test.testListener;
 
-
-import com.test.BaseTest;
 import com.vtyTest.utils.ScreenShot;
+import com.test.BaseTest;
 import lombok.extern.slf4j.Slf4j;
 import org.openqa.selenium.WebDriver;
 import org.testng.ITestContext;
@@ -11,9 +10,9 @@ import org.testng.TestListenerAdapter;
 
 
 /**
- * @author ： kingsvey
- * Created by  E-mail: kingsvey@kunpeng.family
- * Created  Date : 2025/5//19 11:27
+ * @Author ： kingsvey
+ * @Email: kingsvey@kunpeng.family
+ * @DATE : 2025/5//19 11:27
  **/
 
 @Slf4j

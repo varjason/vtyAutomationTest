@@ -1,6 +1,6 @@
-com\vty\base\JedisBase.class
-com\vty\constant\BaseConstant.class
+com\vtyTest\base\JedisBase.class
+com\vtyTest\utils\PropertyReader.class
 com\vtyTest\utils\ScreenShot.class
-com\vty\utils\ThreadLocalUtil.class
-com\vty\base\DriverBase.class
-com\vty\utils\PropertyReader.class
+com\vtyTest\constant\BaseConstant.class
+com\vtyTest\base\DriverBase.class
+com\vtyTest\utils\ThreadLocalUtil.class

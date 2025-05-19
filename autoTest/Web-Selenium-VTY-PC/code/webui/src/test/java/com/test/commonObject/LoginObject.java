@@ -3,16 +3,18 @@ package com.test.commonObject;
 import lombok.extern.slf4j.Slf4j;
 import org.openqa.selenium.By;
 
+import java.util.concurrent.TimeUnit;
+
+import static com.vtyTest.constant.BaseConstant.TEN;
 
 /**
- * @author ： kingsvey
- * Created by  E-mail: kingsvey@kunpeng.family
- * Created  Date : 2025/5//16 17:56
+ * @Author ： kingsvey
+ * @Email: kingsvey@kunpeng.family
+ * @DATE : 2025/5//16 17:56
  **/
 
 @Slf4j
 public class LoginObject extends ElementObject {
-    protected String customerName;
     // 访问PC首页
     public Boolean openLoginPage(String loginUrl, String pageName, String pageTitle){
         log.info( "PC 首页打开访问成功");
@@ -44,6 +46,7 @@ public class LoginObject extends ElementObject {
     public void loginedADClosed(By adLoginedClosedLocator){
         try{
             log.info( "登錄成功後ad廣告再次開始操作PC 广告窗口关闭start" );
+            driver.manage().timeouts().implicitlyWait(TEN, TimeUnit.SECONDS);
             Thread.sleep(5000L);
             click(adLoginedClosedLocator);
             log.info( "登錄成功後再次操作PC 广告窗口关闭成功" );
@@ -53,22 +56,22 @@ public class LoginObject extends ElementObject {
     }
 
     // 验证登录
-    public void validLogin(By userNameLocator, String username) {
-        String pageUsername = locatedElement( userNameLocator ).getText();
-        if (pageUsername.equals( username )) {
-            log.info( String.format( "用户%s登录成功", username ) );
+    public void validLogin(By customerNameLocator, String customerName) {
+        String pageUsername = locatedElement( customerNameLocator ).getText();
+        if (pageUsername.equals( customerName )) {
+            log.info( "当前登录用户名正确为：", pageUsername  );
+            log.info( String.format( "用户%s登录成功", customerName ) );
 
         } else {
-            log.info( String.format( "用户%s登录失败", username ) );
+            log.info( "当前登录用户名错误为：", pageUsername );
+            log.info( String.format( "用户%s登录失败", customerName ) );
         }
     }
 
     // 登录成功测试完成后退出
-    public void userLogOut(By nameOverLocator,By logoutQuitLocator, String username) {
-        mouseOver(nameOverLocator);
-        click(logoutQuitLocator);
-        log.info( String.format( "用户%s退出成功", username ) );
+    public void userLogOut(By vtyNameOver, By vtyPCLogout, String username) {
+        mouseOver(vtyNameOver);
+        click(vtyPCLogout);
+        log.info( String.format( "pc用户登录场景测试完成，用户%s退出成功", username ) );
     }
-
-
 }

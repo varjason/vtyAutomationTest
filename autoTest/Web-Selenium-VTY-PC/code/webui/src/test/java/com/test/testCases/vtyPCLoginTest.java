@@ -1,16 +1,18 @@
 package com.test.testCases;
 
+import com.test.commonObject.SliderCaptcha;
 import com.test.pageObject.vtyPCLoginPageObject;
 import lombok.extern.slf4j.Slf4j;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
+
 import java.io.IOException;
 
 
 /**
- * @author ： kingsvey
- * Created by  E-mail: kingsvey@kunpeng.family
- * Created  Date : 2025/4/25 10:48
+ * @Author ： kingsvey
+ * @Email: kingsvey@kunpeng.family
+ * @DATE : 2025/4/25 10:48
  **/
 
 @Slf4j
@@ -20,7 +22,7 @@ public class vtyPCLoginTest extends vtyPCLoginPageObject {
         super.setValue();
     }
 
-    @Test(groups = {"vtyPCLogin"}, alwaysRun = true, description = "vty PC登录")
+    @Test(groups = {"vtyPCLogin"}, alwaysRun = true, description = "vty PC登录测试场景")
     public void userLogin() throws Exception{
 //        首先打开PC首页
         Boolean success = super.openLoginPage();
@@ -33,14 +35,13 @@ public class vtyPCLoginTest extends vtyPCLoginPageObject {
             super.login();
 //            滑块图片输入
             super.SliderCaptcha();
-//            登錄成功再次關閉廣告窗口
+//            登录成功后广告弹窗关闭
             super.loginedADClosed();
-
 //            用户登录成功nickname验证
             super.validLogin();
 //            redis记录登录成功用户名及昵称
-//            jedisBase.setKey( "userName", super.username );
-//            jedisBase.setKey( "customerName", super.customerName );
+            jedisBase.setKey( "userName", super.username );
+            jedisBase.setKey( "customer_name", super.customerName );
 
 //            用户登录成功测试完成后完成用户退出
             super.userLogOut();

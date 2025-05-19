@@ -1,28 +1,24 @@
 package com.test;
 
 import com.vtyTest.base.DriverBase;
-import com.vty.base.JedisBase;
-import com.vty.utils.PropertyReader;
+import com.vtyTest.base.JedisBase;
+import com.vtyTest.utils.PropertyReader;
 import com.test.commonObject.ElementObject;
 import com.test.commonObject.TimeObject;
 import lombok.extern.slf4j.Slf4j;
-import org.openqa.selenium.Platform;
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.remote.DesiredCapabilities;
-import org.openqa.selenium.remote.RemoteWebDriver;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.*;
 import redis.clients.jedis.Jedis;
 
-import java.net.URL;
 import java.util.Properties;
 
+
 /**
- * @author ： kingsvey
- * Created by  E-mail: kingsvey@kunpeng.family
- * Created  Date: 2025/5//5 16:32
+ * @Author ： kingsvey
+ * @Email: kingsvey@kunpeng.family
+ * @DATE : 2025/5//5 16:32
  **/
-@SuppressWarnings("deprecation")
 @Slf4j
 public class BaseTest{
     public static Properties properties;
@@ -35,7 +31,7 @@ public class BaseTest{
     public static JedisBase jedisBase = new JedisBase();
     public Jedis jedis;
     public void SliderCaptcha() throws Exception {
-        log.info("slidercaptcha處理已完成");
+        log.info("进入执行slidercaptcha");
     }
 
     @BeforeTest(alwaysRun = true)
@@ -43,34 +39,20 @@ public class BaseTest{
     public void setUp(@Optional("src/test/resources/config/config-test.properties") String propertiesUrl,
                       @Optional("1") int browseNumber){
         try {
-
             properties = PropertyReader.getProperties( propertiesUrl );   // 读取配置文件
-            driverBase.randomOpenBrowse( browseNumber);
+            driverBase.randomOpenBrowse( browseNumber );
             // 需要用到redis时调用
             jedisBase.getJedisPool();
             jedisBase.setJedisThread();
-            System.out.print( "threadId:" + Thread.currentThread().getId() + "\n");
-            System.out.print( "threadName:" + Thread.currentThread().getName() + "\n");
+//            System.out.print( "threadId:" + Thread.currentThread().getId() + "\n");
+//            System.out.print( "threadName:" + Thread.currentThread().getName() + "\n");
         }catch (Exception e){
             e.printStackTrace();
         }
     }
 
-    @BeforeTest(alwaysRun = true)
+    @BeforeClass(alwaysRun = true)
     public void beforeClassInit() throws Exception{
-        // 设置远程节点的 URL
-//        URL gridUrl  = new URL("http://localhost:4444/wd/hub");
-        URL gridUrl  = new URL("http://47.239.197.4:4444/wd/hub");
-
-        // 设置浏览器的 DesiredCapabilities
-        DesiredCapabilities capabilities = new DesiredCapabilities();
-//        capabilities.setBrowserName("chrome");
-        capabilities.setPlatform(Platform.LINUX);
-//        capabilities.setPlatform(org.openqa.selenium.Platform.WINDOWS);
-
-        // 初始化 RemoteWebDriver
-        driver = new RemoteWebDriver(gridUrl , capabilities);
-        driver.manage().window().maximize();
         driver = driverBase.getDriver();
         timePage.setTimeouts( driver );
         wait = timePage.getWait();

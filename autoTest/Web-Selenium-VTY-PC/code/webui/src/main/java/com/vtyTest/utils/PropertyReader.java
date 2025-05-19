@@ -1,6 +1,6 @@
-package com.vty.utils;
+package com.vtyTest.utils;
 
-import com.vty.constant.BaseConstant;
+import com.vtyTest.constant.BaseConstant;
 import java.io.*;
 import java.util.Properties;
 

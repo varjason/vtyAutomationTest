@@ -1,20 +1,24 @@
 package com.test.commonObject;
 
+import com.vtyTest.constant.BaseConstant;
 import com.test.BaseTest;
 import lombok.extern.slf4j.Slf4j;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
 import java.io.File;
 
 
 /**
- * @author ： kingsvey
- * Created by  E-mail: kingsvey@kunpeng.family
- * Created  Date : 2025/5//16 17:43
+ * @Author ： kingsvey
+ * @Email: kingsvey@kunpeng.family
+ * @DATE : 2025/5//16 17:43
  **/
 
 @Slf4j
@@ -140,6 +144,4 @@ public class ElementObject extends BaseTest {
         locatedElement( locator ).sendKeys( file.getPath() );
         Thread.sleep( waitTime );
     }
-
-
 }

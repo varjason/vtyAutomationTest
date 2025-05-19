@@ -1,8 +1,8 @@
-package com.vty.base;
+package com.vtyTest.base;
 
-import com.vty.constant.BaseConstant;
-import com.vty.utils.PropertyReader;
-import com.vty.utils.ThreadLocalUtil;
+import com.vtyTest.constant.BaseConstant;
+import com.vtyTest.utils.PropertyReader;
+import com.vtyTest.utils.ThreadLocalUtil;
 import lombok.extern.slf4j.Slf4j;
 
 import redis.clients.jedis.Jedis;

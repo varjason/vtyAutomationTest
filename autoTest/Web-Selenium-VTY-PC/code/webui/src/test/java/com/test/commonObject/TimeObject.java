@@ -1,16 +1,16 @@
 package com.test.commonObject;
 
-import com.vty.constant.BaseConstant;
-import com.vty.utils.ThreadLocalUtil;
+import com.vtyTest.constant.BaseConstant;
+import com.vtyTest.utils.ThreadLocalUtil;
 import com.test.BaseTest;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import java.util.concurrent.TimeUnit;
 
 /**
- * @author ： kingsvey
- * Created by  E-mail: kingsvey@kunpeng.family
- * Created  Date : 2025/5//18 11:43
+ * @Author ： kingsvey
+ * @Email: kingsvey@kunpeng.family
+ * @DATE : 2025/5//18 11:43
  **/
 
 public class TimeObject extends BaseTest {

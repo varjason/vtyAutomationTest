@@ -1,6 +1,6 @@
 package com.test.testCases;
 
-import com.vty.constant.BaseConstant;
+import com.vtyTest.constant.BaseConstant;
 import com.test.commonObject.ElementObject;
 import lombok.extern.slf4j.Slf4j;
 import org.openqa.selenium.By;
@@ -9,9 +9,9 @@ import org.testng.annotations.Test;
 
 
 /**
- * @author ： kingsvey
- * Created by  E-mail: kingsvey@kunpeng.family
- * Created  Date : 2025/4/25 19:56
+ * @Author ： kingsvey
+ * @Email: kingsvey@kunpeng.family
+ * @DATE : 2025/4/25 19:56
  **/
 @Slf4j
 public class BaiduTest extends ElementObject {

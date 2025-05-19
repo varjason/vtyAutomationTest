@@ -7,12 +7,12 @@
         <parameter name="testName" value="vtyTest"/>
         <groups>
             <dependencies>
-                <group name="vtyBet" depends-on="vtyLogin"/>
+<!--                <group name="vtyBet" depends-on="vtyLogin"/>-->
             </dependencies>
         </groups>
         <classes>
             <class name="com.test.testCases.vtyPCLoginTest"/>
-<!--            <class name="com.test.testCases.betPCTest"/>-->
+            <class name="com.test.testCases.vtyBetPCTest"/>
         </classes>
     </test>
     <listeners>

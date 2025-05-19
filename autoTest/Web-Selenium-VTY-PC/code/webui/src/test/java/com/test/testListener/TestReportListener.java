@@ -10,9 +10,9 @@ import java.text.SimpleDateFormat;
 import java.util.*;
 
 /**
- * @author ： kingsvey
- * Created by  E-mail: kingsvey@kunpeng.family
- * Created  Date : 2025/04/25 15:25
+ * @Author ： kingsvey
+ * @Email: kingsvey@kunpeng.family
+ * @DATE : 2025/04/25 15:25
  **/
 
 public class TestReportListener implements IReporter{

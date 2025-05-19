@@ -1,0 +1,70 @@
+package com.test.commonObject;
+
+import lombok.extern.slf4j.Slf4j;
+import org.openqa.selenium.By;
+
+import java.util.concurrent.TimeUnit;
+
+import static com.vtyTest.constant.BaseConstant.TEN;
+
+
+/**
+ * @author ： kingsvey
+ * Created by  E-mail: kingsvey@kunpeng.family
+ * Created  Date : 2025/5//16 17:56
+ **/
+
+@Slf4j
+public class LoginedObject extends ElementObject {
+    // 访问PC首页
+    public Boolean openLoginedPage(String loginUrl, String pageName, String pageTitle){
+        log.info( "PC 首页打开访问成功");
+        return openPage( loginUrl, pageName, pageTitle);
+    }
+
+    // 关闭广告进入登录窗口页面
+    public void openLoginedIput(By adClosedLocator,By loginButtonLocator){
+        click(adClosedLocator);
+        click(loginButtonLocator);
+        log.info( "PC 广告窗口关闭成功" );
+    }
+
+    // 登录
+    public void logined(String username, String password, By usernameLocator, By passwordLocator,  By rememberTickLocator,By btnLocator) throws Exception {
+        sendKeysToInputbox( usernameLocator, username );
+        sendKeysToInputbox( passwordLocator, password );
+        click(rememberTickLocator);
+        click(btnLocator);
+
+//        滑块验证码模拟操作
+        log.info( "开始进入滑块验证码操作窗口" );
+        SliderCaptcha.SliderPass();
+        log.info( "PC 登录操作成功完成" );
+    }
+
+    // 关闭广告进入登录窗口页面
+    public void loginedADClosed(By adLoginedClosedLocator){
+        try{
+            log.info( "登錄成功後ad廣告再次開始操作PC 广告窗口关闭start" );
+            driver.manage().timeouts().implicitlyWait(TEN, TimeUnit.SECONDS);
+            Thread.sleep(5000L);
+            click(adLoginedClosedLocator);
+            log.info( "登錄成功後再次操作PC 广告窗口关闭成功" );
+        }catch (Exception e){
+            e.printStackTrace();
+        }
+    }
+
+    // 验证登录
+    public void validLogined(By customerNameLocator, String customerName) {
+        String pageUsername = locatedElement( customerNameLocator ).getText();
+        if (pageUsername.equals( customerName )) {
+            log.info( "当前登录用户名正确为：", pageUsername  );
+            log.info( String.format( "用户%s登录成功", customerName ) );
+
+        } else {
+            log.info( "当前登录用户名错误为：", pageUsername );
+            log.info( String.format( "用户%s登录失败", customerName ) );
+        }
+    }
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="maven-antrun-" default="main">
+  <target name="main">
+    <chmod file="D:\workspace\project\vtytest\autoTest\Web-Selenium-VTY-PC\code\webui\target\test-classes/drivers/chromedriver" perm="+rwx" />
+    <chmod file="D:\workspace\project\vtytest\autoTest\Web-Selenium-VTY-PC\code\webui\target\test-classes/drivers/geckodriver" perm="+rwx" />
+    <chmod file="D:\workspace\project\vtytest\autoTest\Web-Selenium-VTY-PC\code\webui\target\test-classes/drivers/msedgedriver" perm="+rwx" />
+  </target>
+</project>

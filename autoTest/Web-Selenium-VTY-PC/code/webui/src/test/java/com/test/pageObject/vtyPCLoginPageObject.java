@@ -1,18 +1,19 @@
 package com.test.pageObject;
 
 import com.test.commonObject.SliderCaptcha;
-import com.vty.utils.PropertyReader;
+import com.vtyTest.utils.PropertyReader;
 import com.test.commonObject.LoginObject;
 import com.test.pageLocator.vtyPCLoginLocator;
 import lombok.extern.slf4j.Slf4j;
+import org.openqa.selenium.By;
 
 import java.io.IOException;
 
 
 /**
- * @author ： kingsvey
- * Created by  E-mail: kingsvey@kunpeng.family
- * Created  Date : 2025/5//16 0:08
+ * @Author ： kingsvey
+ * @Email: kingsvey@kunpeng.family
+ * @DATE : 2025/5//16 0:08
  **/
 
 @Slf4j
@@ -21,7 +22,10 @@ public class vtyPCLoginPageObject extends LoginObject {
     protected String vtyPagename;
     protected String vtyTitle;
     protected String vtyADClosed;
+    protected By vtyADLoginedClosed;
+
     protected String vtyPCLoginPageInput;
+
     protected String username;
     protected String password;
 
@@ -31,7 +35,7 @@ public class vtyPCLoginPageObject extends LoginObject {
     protected String vtyStext;
 
     protected String customerName;
-    protected String vtyPCLogout;
+    protected By vtyPCLogout;
     protected String vtyPCRememberTick;
     protected String vtyUrlKey = "vty.vtyUrl";
     protected String vtyPagenameKey = "vty.pageName";
@@ -39,7 +43,7 @@ public class vtyPCLoginPageObject extends LoginObject {
     protected String usernameKey = "vty.username";
     protected String passwordKey = "vty.password";
     protected String customerNameKey = "vty.customerName";
-    private String logoutQuitLocator;
+
     private String loginButtonLocator;
     private String adClosedLocator;
     private String rememberTickLocator;
@@ -47,6 +51,8 @@ public class vtyPCLoginPageObject extends LoginObject {
     private String sBgLocator;
     private String sBTLocator;
     private String sTextLocator;
+    private By vtyNameOver;
+    protected By customerNameLocator;
 
     // 变量赋值
     public void setValue() throws IOException {
@@ -54,17 +60,23 @@ public class vtyPCLoginPageObject extends LoginObject {
         this.vtyPagename = PropertyReader.getValue( vtyPagenameKey );
         this.vtyTitle = PropertyReader.getValue( vtyTitleKey );
         this.vtyADClosed = adClosedLocator;
+        this.vtyADLoginedClosed = vtyPCLoginLocator.AD_LOGINEDCLOSE_LOCATOR;
+
         this.vtyPCLoginPageInput = loginButtonLocator;
         this.vtyPCRememberTick = rememberTickLocator;
         this.vtySliceBg = sliceBgLocator;
         this.vtySBg = sBgLocator;
         this.vtySBt = sBTLocator;
         this.vtyStext = sTextLocator;
-        this.vtyPCLogout = logoutQuitLocator;
+
+        this.vtyNameOver = vtyPCLoginLocator.NAMEMOUSE_LOCATOR;
+        this.vtyPCLogout = vtyPCLoginLocator.LOGOUT_QUIT_LOCATOR;
 
         this.username = PropertyReader.getValue( usernameKey );
         this.password = PropertyReader.getValue( passwordKey );
         this.customerName = PropertyReader.getValue( customerNameKey );
+
+        this.customerNameLocator = vtyPCLoginLocator.CUSTORMER_NAME_LOCATOR;
     }
 
     // 打开PC首页
@@ -84,21 +96,23 @@ public class vtyPCLoginPageObject extends LoginObject {
 
     //滑块图片验证码模拟验证通过
     public void SliderCaptcha () throws Exception {
-        super.SliderCaptcha();
+//        super.SliderCaptcha();
+//        SliderCaptcha.SliderPass();
+        log.info("登录操作已完成准备进行登录正确性验证");
     }
 
-    // 登錄成功再次关闭广告窗口页面
+    // 登录成功后再次关闭广告弹窗页面
     public void loginedADClosed(){
-        super.loginedADClosed( vtyPCLoginLocator.AD_LOGINEDCLOSE_LOCATOR );
+        super.loginedADClosed( vtyADLoginedClosed );
     }
 
     // 验证登录
     public void validLogin(){
-        super.validLogin( vtyPCLoginLocator.CUSTORMER_NAME_LOCATOR, customerName );
+        super.validLogin( customerNameLocator, customerName );
     }
 
     // 用户退出
     public void userLogOut(){
-        super.userLogOut( vtyPCLoginLocator.NAME_OVER_LOCATOR,vtyPCLoginLocator.LOGOUT_QUIT_LOCATOR, username  );
+        super.userLogOut( vtyNameOver,vtyPCLogout, username  );
     }
 }

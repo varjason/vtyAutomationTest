@@ -3,6 +3,9 @@ D:\workspace\project\vtytest\autoTest\Web-Selenium-VTY-PC\code\webui\src\test\ja
 D:\workspace\project\vtytest\autoTest\Web-Selenium-VTY-PC\code\webui\src\test\java\com\test\pageObject\vtyBetPCPageObject.java
 D:\workspace\project\vtytest\autoTest\Web-Selenium-VTY-PC\code\webui\src\test\java\com\test\pageObject\vtyPCLoginPageObject.java
 D:\workspace\project\vtytest\autoTest\Web-Selenium-VTY-PC\code\webui\src\test\java\com\test\BaseTest.java
+D:\workspace\project\vtytest\autoTest\Web-Selenium-VTY-PC\code\webui\src\test\java\com\test\commonObject\LoginedObject.java
+D:\workspace\project\vtytest\autoTest\Web-Selenium-VTY-PC\code\webui\src\test\java\com\test\commonObject\betPCObject.java
+D:\workspace\project\vtytest\autoTest\Web-Selenium-VTY-PC\code\webui\src\test\java\com\test\pageObject\vtyPCLoginedPageObject.java
 D:\workspace\project\vtytest\autoTest\Web-Selenium-VTY-PC\code\webui\src\test\java\com\test\commonObject\ElementObject.java
 D:\workspace\project\vtytest\autoTest\Web-Selenium-VTY-PC\code\webui\src\test\java\com\test\testCases\vtyPCLoginTest.java
 D:\workspace\project\vtytest\autoTest\Web-Selenium-VTY-PC\code\webui\src\test\java\com\test\testListener\TestReportListener.java

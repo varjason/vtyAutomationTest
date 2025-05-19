@@ -1,23 +1,39 @@
 package com.test.commonObject;
-
+import com.aventstack.extentreports.ExtentTest;
+import com.test.BaseTest;
 import com.test.pageLocator.vtyPCLoginLocator;
 import nu.pattern.OpenCV;
 import org.opencv.core.*;
 import org.opencv.imgcodecs.Imgcodecs;
 import org.opencv.imgproc.Imgproc;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.chrome.ChromeDriver;
+import lombok.extern.slf4j.Slf4j;
+import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.net.HttpURLConnection;
 import java.net.URL;
+import java.net.URLConnection;
+import java.nio.file.Files;
+import java.nio.file.Paths;
 import java.time.Duration;
 import java.util.concurrent.TimeUnit;
+import javax.imageio.ImageIO;
+import java.awt.image.BufferedImage;
+import java.awt.Color;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
+
 import org.apache.commons.io.IOUtils;
-import static com.vty.constant.BaseConstant.TEN;
+
+import static com.vtyTest.constant.BaseConstant.TEN;
+import static org.opencv.imgcodecs.Imgcodecs.imread;
+
 
 public class SliderCaptcha extends LoginObject {
     static {
@@ -66,6 +82,8 @@ public class SliderCaptcha extends LoginObject {
                     "Version/16.6 Mobile/15E148 Safari/604.1";
             // 移除控制字符
             userAgent = userAgent.replaceAll("[\\r\\n]", "");
+//            connection.setRequestProperty("User-Agent", userAgent);
+//            String userAgent = "Mozilla/5.0 (iPhone; CPU iPhone OS 16_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1\n";
 
             byte[] data_s = downloadImage(url_s, userAgent);
             byte[] data_b = downloadImage(url_b, userAgent);
@@ -159,6 +177,8 @@ public class SliderCaptcha extends LoginObject {
                 int x = (int) matchLoc.x;
                 int y = (int) matchLoc.y;
 
+//            System.out.println("滑块需要移动的距离 x：" + x);
+
                 System.out.println("匹配位置：x = " + matchLoc.x + ", y = " + matchLoc.y);
 
 //            绘制匹配结果
@@ -202,7 +222,7 @@ public class SliderCaptcha extends LoginObject {
                     System.out.println("PC 处理元素不可见或尺寸为零");
                     break;
                 }
-                        }
+                      }
         if (retryCount == maxRetries) {
             System.out.println("滑块识别失败，达到最大重试次数");
         }

@@ -10,10 +10,19 @@
     <parameter name="browseNumber" value="1"/>
     <parameter name="testName" value="vtyTest"/>
     <classes>
+      <class name="com.test.testCases.vtyBetPCTest">
+        <methods>
+          <include name="beforeClassInit"/>
+          <include name="setValue"/>
+          <include name="setUp"/>
+          <include name="stop"/>
+          <include name="userLogined"/>
+        </methods>
+      </class> <!-- com.test.testCases.vtyBetPCTest -->
       <class name="com.test.testCases.vtyPCLoginTest">
         <methods>
           <include name="userLogin"/>
-          <include name="SeleniumTest"/>
+          <include name="beforeClassInit"/>
           <include name="setValue"/>
           <include name="setUp"/>
           <include name="stop"/>

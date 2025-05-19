@@ -1,4 +1,4 @@
-package com.vty.constant;
+package com.vtyTest.constant;
 
 /**
  * @Author ： kingsvey

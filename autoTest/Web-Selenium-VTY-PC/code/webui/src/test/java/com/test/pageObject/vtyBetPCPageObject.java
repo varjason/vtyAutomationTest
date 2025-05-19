@@ -1,4 +1,4 @@
-//package com.test.pageObject;
+package com.test.pageObject;//package com.test.pageObject;
 //
 //import com.vty.constant.BaseConstant;
 //import com.vty.utils.PropertyReader;
@@ -14,9 +14,9 @@
 //import java.util.List;
 //
 ///**
-// * @author ： kingsvey
-// * Created by  E-mail: kingsvey@kunpeng.family
-// * Created  Date : 2025/5//16 17:36
+// * @Author ： kingsvey
+// * @Email: kingsvey@kunpeng.family
+// * @DATE : 2025/5//16 17:36
 // **/
 //
 //@Slf4j

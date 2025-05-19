@@ -1,11 +1,11 @@
-//package com.test.pageLocator;
+package com.test.pageLocator;//package com.test.pageLocator;
 //
 //import org.openqa.selenium.By;
 //
 ///**
-// * @author ： kingsvey
-// * Created by  E-mail: kingsvey@kunpeng.family
-// * Created  Date : 2025/5//16 17:26
+// * @Author ： kingsvey
+// * @Email: kingsvey@kunpeng.family
+// * @DATE : 2025/5//16 17:26
 // **/
 //
 //public class vtyQueryLocator {

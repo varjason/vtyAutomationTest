@@ -1,0 +1,1446 @@
+2025-05-13 10:40:33.788 [TestNG-tests-1-24] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-13 10:40:36.207 [TestNG-tests-1-100] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-13 10:40:36.267 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-13 10:40:36.288 [TestNG-tests-1-30] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-13 10:40:36.308 [TestNG-tests-1-18] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-13 10:40:36.310 [TestNG-tests-1-44] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-05-13 10:40:37.118 [TestNG-tests-1-204] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-13 10:40:37.119 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-13 10:40:37.133 [TestNG-tests-1-58] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-05-13 12:38:12.590 [TestNG-tests-1-24] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-13 12:38:14.976 [TestNG-tests-1-100] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-13 12:38:15.031 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-13 12:38:15.049 [TestNG-tests-1-30] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-13 12:38:15.073 [TestNG-tests-1-18] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-13 12:38:15.074 [TestNG-tests-1-44] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-05-13 12:38:15.858 [TestNG-tests-1-204] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-13 12:38:15.860 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-13 12:38:15.884 [TestNG-tests-1-58] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-05-13 12:42:40.833 [TestNG-tests-1-24] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-13 12:42:43.187 [TestNG-tests-1-100] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-13 12:42:43.240 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-13 12:42:43.256 [TestNG-tests-1-30] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-13 12:42:43.286 [TestNG-tests-1-18] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-13 12:42:43.289 [TestNG-tests-1-44] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-05-13 12:42:44.078 [TestNG-tests-1-204] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-13 12:42:44.079 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-13 12:42:44.110 [TestNG-tests-1-58] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-05-13 12:49:10.011 [TestNG-tests-1-24] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-13 12:49:12.506 [TestNG-tests-1-100] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-13 12:49:12.559 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-13 12:49:12.578 [TestNG-tests-1-30] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-13 12:49:12.600 [TestNG-tests-1-18] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-13 12:49:12.601 [TestNG-tests-1-44] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-05-13 12:49:13.405 [TestNG-tests-1-204] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-13 12:49:13.406 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-13 12:49:13.423 [TestNG-tests-1-58] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-05-13 13:32:06.890 [TestNG-tests-1-24] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-13 13:32:06.922 [TestNG-tests-1-48] INFO  com.test.BaseTest.setUp - propertiesUrl:src/test/resources/config/config-test.properties
+
+2025-05-13 13:32:07.122 [TestNG-tests-1-63] DEBUG io.netty.util.internal.logging.InternalLoggerFactory.useSlf4JLoggerFactory - Using SLF4J as the default logging framework
+2025-05-13 13:32:07.130 [TestNG-tests-1-129] DEBUG io.netty.util.ResourceLeakDetector.<clinit> - -Dio.netty.leakDetection.level: simple
+2025-05-13 13:32:07.130 [TestNG-tests-1-130] DEBUG io.netty.util.ResourceLeakDetector.<clinit> - -Dio.netty.leakDetection.targetRecords: 4
+2025-05-13 13:32:07.134 [TestNG-tests-1-196] DEBUG io.netty.util.ResourceLeakDetectorFactory$DefaultResourceLeakDetectorFactory.newResourceLeakDetector - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@3547aa85
+2025-05-13 13:32:07.165 [TestNG-tests-1-497] DEBUG io.netty.util.internal.PlatformDependent0.explicitNoUnsafeCause0 - -Dio.netty.noUnsafe: false
+2025-05-13 13:32:07.165 [TestNG-tests-1-1001] DEBUG io.netty.util.internal.PlatformDependent0.javaVersion0 - Java version: 8
+2025-05-13 13:32:07.166 [TestNG-tests-1-137] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.theUnsafe: available
+2025-05-13 13:32:07.167 [TestNG-tests-1-161] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.copyMemory: available
+2025-05-13 13:32:07.167 [TestNG-tests-1-193] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.storeFence: available
+2025-05-13 13:32:07.167 [TestNG-tests-1-236] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.Buffer.address: available
+2025-05-13 13:32:07.167 [TestNG-tests-1-308] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - direct buffer constructor: available
+2025-05-13 13:32:07.169 [TestNG-tests-1-386] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.Bits.unaligned: available, true
+2025-05-13 13:32:07.169 [TestNG-tests-1-460] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable prior to Java9
+2025-05-13 13:32:07.169 [TestNG-tests-1-483] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.DirectByteBuffer.<init>(long, {int,long}): available
+2025-05-13 13:32:07.169 [TestNG-tests-1-1159] DEBUG io.netty.util.internal.PlatformDependent.unsafeUnavailabilityCause0 - sun.misc.Unsafe: available
+2025-05-13 13:32:07.170 [TestNG-tests-1-1289] DEBUG io.netty.util.internal.PlatformDependent.tmpdir0 - -Dio.netty.tmpdir: C:\Users\LENOVO\AppData\Local\Temp (java.io.tmpdir)
+2025-05-13 13:32:07.170 [TestNG-tests-1-1368] DEBUG io.netty.util.internal.PlatformDependent.bitMode0 - -Dio.netty.bitMode: 64 (sun.arch.data.model)
+2025-05-13 13:32:07.170 [TestNG-tests-1-1119] DEBUG io.netty.util.internal.PlatformDependent.isWindows0 - Platform: Windows
+2025-05-13 13:32:07.172 [TestNG-tests-1-178] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.maxDirectMemory: 5659688960 bytes
+2025-05-13 13:32:07.172 [TestNG-tests-1-185] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.uninitializedArrayAllocationThreshold: -1
+2025-05-13 13:32:07.173 [TestNG-tests-1-92] DEBUG io.netty.util.internal.CleanerJava6.<clinit> - java.nio.ByteBuffer.cleaner(): available
+2025-05-13 13:32:07.173 [TestNG-tests-1-205] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.noPreferDirect: false
+2025-05-13 13:32:07.190 [TestNG-tests-1-1010] DEBUG io.netty.util.internal.PlatformDependent$Mpsc.<clinit> - org.jctools-core.MpscChunkedArrayQueue: available
+2025-05-13 13:32:07.225 [TestNG-tests-1-100] DEBUG io.netty.util.internal.InternalThreadLocalMap.<clinit> - -Dio.netty.threadLocalMap.stringBuilder.initialSize: 1024
+2025-05-13 13:32:07.225 [TestNG-tests-1-101] DEBUG io.netty.util.internal.InternalThreadLocalMap.<clinit> - -Dio.netty.threadLocalMap.stringBuilder.maxSize: 4096
+2025-05-13 13:32:07.754 [TestNG-tests-1-83] DEBUG io.netty.handler.ssl.JdkSslContext.<clinit> - Default protocols (JDK): [TLSv1.3, TLSv1.2] 
+2025-05-13 13:32:07.754 [TestNG-tests-1-84] DEBUG io.netty.handler.ssl.JdkSslContext.<clinit> - Default cipher suites (JDK): [TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA, TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA, TLS_RSA_WITH_AES_128_GCM_SHA256, TLS_RSA_WITH_AES_128_CBC_SHA, TLS_RSA_WITH_AES_256_CBC_SHA, TLS_AES_128_GCM_SHA256, TLS_AES_256_GCM_SHA384]
+2025-05-13 13:32:07.784 [TestNG-tests-1-53] DEBUG io.netty.util.concurrent.GlobalEventExecutor.<clinit> - -Dio.netty.globalEventExecutor.quietPeriodSeconds: 1
+2025-05-13 13:32:07.805 [TestNG-tests-1-44] DEBUG io.netty.channel.MultithreadEventLoopGroup.<clinit> - -Dio.netty.eventLoopThreads: 32
+2025-05-13 13:32:07.815 [TestNG-tests-1-110] DEBUG io.netty.channel.nio.NioEventLoop.<clinit> - -Dio.netty.noKeySetOptimization: false
+2025-05-13 13:32:07.815 [TestNG-tests-1-111] DEBUG io.netty.channel.nio.NioEventLoop.<clinit> - -Dio.netty.selectorAutoRebuildThreshold: 512
+2025-05-13 13:32:07.868 [TestNG-tests-1-157] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.numHeapArenas: 32
+2025-05-13 13:32:07.868 [TestNG-tests-1-158] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.numDirectArenas: 32
+2025-05-13 13:32:07.868 [TestNG-tests-1-160] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.pageSize: 8192
+2025-05-13 13:32:07.868 [TestNG-tests-1-165] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxOrder: 9
+2025-05-13 13:32:07.869 [TestNG-tests-1-169] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.chunkSize: 4194304
+2025-05-13 13:32:07.869 [TestNG-tests-1-170] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.smallCacheSize: 256
+2025-05-13 13:32:07.869 [TestNG-tests-1-171] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.normalCacheSize: 64
+2025-05-13 13:32:07.869 [TestNG-tests-1-172] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxCachedBufferCapacity: 32768
+2025-05-13 13:32:07.869 [TestNG-tests-1-173] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.cacheTrimInterval: 8192
+2025-05-13 13:32:07.869 [TestNG-tests-1-174] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.cacheTrimIntervalMillis: 0
+2025-05-13 13:32:07.870 [TestNG-tests-1-175] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.useCacheForAllThreads: false
+2025-05-13 13:32:07.870 [TestNG-tests-1-176] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxCachedByteBuffersPerChunk: 1023
+2025-05-13 13:32:07.884 [TestNG-tests-1-89] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.allocator.type: pooled
+2025-05-13 13:32:07.884 [TestNG-tests-1-98] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.threadLocalDirectBufferSize: 0
+2025-05-13 13:32:07.884 [TestNG-tests-1-101] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.maxThreadLocalCharBufferSize: 16384
+2025-05-13 13:32:08.247 [Forwarding newSession on session null to remote-79] DEBUG io.netty.channel.DefaultChannelId.<clinit> - -Dio.netty.processId: 37088 (auto-detected)
+2025-05-13 13:32:08.250 [Forwarding newSession on session null to remote-148] DEBUG io.netty.util.NetUtil.<clinit> - -Djava.net.preferIPv4Stack: false
+2025-05-13 13:32:08.250 [Forwarding newSession on session null to remote-149] DEBUG io.netty.util.NetUtil.<clinit> - -Djava.net.preferIPv6Addresses: false
+2025-05-13 13:32:08.537 [Forwarding newSession on session null to remote-145] DEBUG io.netty.util.NetUtilInitializations.determineLoopback - Loopback interface: lo (Software Loopback Interface 1, 127.0.0.1)
+2025-05-13 13:32:08.538 [Forwarding newSession on session null to remote-206] DEBUG io.netty.util.NetUtil$SoMaxConnAction.run - Failed to get SOMAXCONN from sysctl and file \proc\sys\net\core\somaxconn. Default: 200
+2025-05-13 13:32:08.557 [Forwarding newSession on session null to remote-101] DEBUG io.netty.channel.DefaultChannelId.<clinit> - -Dio.netty.machineId: a0:d3:65:ff:fe:98:84:d8 (auto-detected)
+2025-05-13 13:32:08.608 [AsyncHttpClient-1-2-63] DEBUG io.netty.buffer.AbstractByteBuf.<clinit> - -Dio.netty.buffer.checkAccessible: true
+2025-05-13 13:32:08.609 [AsyncHttpClient-1-2-64] DEBUG io.netty.buffer.AbstractByteBuf.<clinit> - -Dio.netty.buffer.checkBounds: true
+2025-05-13 13:32:08.609 [AsyncHttpClient-1-2-196] DEBUG io.netty.util.ResourceLeakDetectorFactory$DefaultResourceLeakDetectorFactory.newResourceLeakDetector - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@56837443
+2025-05-13 13:32:08.635 [AsyncHttpClient-1-2-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0x63f84751, L:/127.0.0.1:53172 - R:localhost/127.0.0.1:5898]' for 'POST' to '/session'
+2025-05-13 13:32:08.650 [AsyncHttpClient-1-2-96] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.maxCapacityPerThread: 4096
+2025-05-13 13:32:08.650 [AsyncHttpClient-1-2-97] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.ratio: 8
+2025-05-13 13:32:08.650 [AsyncHttpClient-1-2-98] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.chunkSize: 32
+2025-05-13 13:32:08.650 [AsyncHttpClient-1-2-99] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.blocking: false
+2025-05-13 13:32:08.650 [AsyncHttpClient-1-2-100] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.batchFastThreadLocalOnly: true
+2025-05-13 13:32:09.489 [AsyncHttpClient-1-2-38] DEBUG io.netty.handler.codec.compression.Brotli.<clinit> - brotli4j not in the classpath; Brotli support will be unavailable.
+2025-05-13 13:32:09.490 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session HTTP/1.1
+User-Agent: selenium/4.12.0 (java windows)
+Content-Length: 254
+Content-Type: application/json; charset=utf-8
+host: localhost:5898
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 882
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 13:32:09.495 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:5898 for channel [id: 0x63f84751, L:/127.0.0.1:53172 - R:localhost/127.0.0.1:5898]
+2025-05-13 13:32:09.595 [AsyncHttpClient-1-3-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0x76ba8b42, L:/127.0.0.1:53189 - R:localhost/127.0.0.1:53173]' for 'GET' to '/json/version'
+2025-05-13 13:32:09.605 [AsyncHttpClient-1-3-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /json/version HTTP/1.1
+User-Agent: selenium/4.12.0 (java windows)
+host: localhost:53173
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Security-Policy: frame-ancestors 'none'
+Content-Length: 422
+Content-Type: application/json; charset=UTF-8
+
+2025-05-13 13:32:09.605 [AsyncHttpClient-1-3-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:53173 for channel [id: 0x76ba8b42, L:/127.0.0.1:53189 - R:localhost/127.0.0.1:53173]
+2025-05-13 13:32:09.616 [TestNG-tests-1-214] DEBUG io.netty.util.internal.ThreadLocalRandom.newSeed - -Dio.netty.initialSeedUniquifier: 0xfed44fed02306b1d
+2025-05-13 13:32:09.620 [AsyncHttpClient-1-4-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0x8a1f0909, L:/127.0.0.1:53190 - R:localhost/127.0.0.1:53173]' for 'GET' to '/devtools/browser/1f6a8ebd-1247-4a35-bc86-7ea52f62b08f'
+2025-05-13 13:32:09.622 [AsyncHttpClient-1-4-105] DEBUG org.asynchttpclient.netty.handler.WebSocketHandler.handleRead - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /devtools/browser/1f6a8ebd-1247-4a35-bc86-7ea52f62b08f HTTP/1.1
+upgrade: websocket
+connection: upgrade
+sec-websocket-key: UTBPlPM/yg5PZaxpsSHuBw==
+sec-websocket-version: 13
+origin: http://localhost:53173
+host: localhost:53173
+accept: */*
+user-agent: AHC/2.1
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 101 WebSocket Protocol Handshake
+Upgrade: WebSocket
+Connection: Upgrade
+Sec-WebSocket-Accept: ZHIuko4nlzd6KE57eXKIGlEHN8w=
+
+2025-05-13 13:32:09.666 [TestNG-tests-1-100] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-13 13:32:09.666 [TestNG-tests-1-50] INFO  com.test.BaseTest.setUp - browseNumber:1
+
+2025-05-13 13:32:09.709 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-13 13:32:09.709 [TestNG-tests-1-55] INFO  com.test.BaseTest.setUp - threadId:25
+
+2025-05-13 13:32:09.709 [TestNG-tests-1-57] INFO  com.test.BaseTest.setUp - threadName:TestNG-tests-1
+
+2025-05-13 13:32:09.723 [TestNG-tests-1-30] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-13 13:32:09.741 [TestNG-tests-1-18] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-13 13:32:09.743 [TestNG-tests-1-44] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-05-13 13:32:09.748 [Forwarding screenshot on session 1eafa13cae797c563d27e12d2d98beee to remote-593] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.pollPooledChannel - Using pooled Channel '[id: 0x63f84751, L:/127.0.0.1:53172 - R:localhost/127.0.0.1:5898]' for 'GET' to 'http://localhost:5898/session/1eafa13cae797c563d27e12d2d98beee/screenshot'
+2025-05-13 13:32:09.749 [Forwarding screenshot on session 1eafa13cae797c563d27e12d2d98beee to remote-251] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.sendRequestWithOpenChannel - Using open Channel [id: 0x63f84751, L:/127.0.0.1:53172 - R:localhost/127.0.0.1:5898] for GET '/session/1eafa13cae797c563d27e12d2d98beee/screenshot'
+2025-05-13 13:32:09.805 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /session/1eafa13cae797c563d27e12d2d98beee/screenshot HTTP/1.1
+Cache-Control: no-cache
+User-Agent: selenium/4.12.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:5898
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 5768
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 13:32:09.806 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:5898 for channel [id: 0x63f84751, L:/127.0.0.1:53172 - R:localhost/127.0.0.1:5898]
+2025-05-13 13:32:09.898 [Driver Command Executor-593] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.pollPooledChannel - Using pooled Channel '[id: 0x63f84751, L:/127.0.0.1:53172 - R:localhost/127.0.0.1:5898]' for 'DELETE' to 'http://localhost:5898/session/1eafa13cae797c563d27e12d2d98beee'
+2025-05-13 13:32:09.898 [Driver Command Executor-251] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.sendRequestWithOpenChannel - Using open Channel [id: 0x63f84751, L:/127.0.0.1:53172 - R:localhost/127.0.0.1:5898] for DELETE '/session/1eafa13cae797c563d27e12d2d98beee'
+2025-05-13 13:32:09.902 [AsyncHttpClient-1-4-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0x8a1f0909, L:/127.0.0.1:53190 ! R:localhost/127.0.0.1:53173] with attribute DISCARD
+2025-05-13 13:32:09.903 [AsyncHttpClient-1-1-348] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.run - Entry count for : http://localhost:53173 : 1
+2025-05-13 13:32:09.987 [AsyncHttpClient-1-3-159] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.exceptionCaught - Unexpected I/O exception on channel [id: 0x76ba8b42, L:/127.0.0.1:53189 - R:localhost/127.0.0.1:53173]
+java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at sun.nio.ch.SocketDispatcher.read0(Native Method) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:43) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:223) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.read(IOUtil.java:192) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:378) ~[?:1.8.0_431]
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:254) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:357) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_431]
+2025-05-13 13:32:09.993 [AsyncHttpClient-1-3-315] DEBUG org.asynchttpclient.netty.channel.ChannelManager.closeChannel - Closing Channel [id: 0x76ba8b42, L:/127.0.0.1:53189 - R:localhost/127.0.0.1:53173] 
+2025-05-13 13:32:09.996 [AsyncHttpClient-1-3-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0x76ba8b42, L:/127.0.0.1:53189 ! R:localhost/127.0.0.1:53173] with attribute DISCARD
+2025-05-13 13:32:10.031 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+DELETE /session/1eafa13cae797c563d27e12d2d98beee HTTP/1.1
+User-Agent: selenium/4.12.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:5898
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 13:32:10.031 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:5898 for channel [id: 0x63f84751, L:/127.0.0.1:53172 - R:localhost/127.0.0.1:5898]
+2025-05-13 13:32:10.089 [AsyncHttpClient-1-2-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0x63f84751, L:/127.0.0.1:53172 ! R:localhost/127.0.0.1:5898] with attribute DISCARD
+2025-05-13 13:32:10.615 [TestNG-tests-1-204] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-13 13:32:10.617 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-13 13:32:10.632 [TestNG-tests-1-58] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-05-13 13:33:31.744 [TestNG-tests-1-24] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-13 13:33:31.776 [TestNG-tests-1-48] INFO  com.test.BaseTest.setUp - propertiesUrl:src/test/resources/config/config-test.properties
+
+2025-05-13 13:33:31.952 [TestNG-tests-1-63] DEBUG io.netty.util.internal.logging.InternalLoggerFactory.useSlf4JLoggerFactory - Using SLF4J as the default logging framework
+2025-05-13 13:33:31.957 [TestNG-tests-1-129] DEBUG io.netty.util.ResourceLeakDetector.<clinit> - -Dio.netty.leakDetection.level: simple
+2025-05-13 13:33:31.958 [TestNG-tests-1-130] DEBUG io.netty.util.ResourceLeakDetector.<clinit> - -Dio.netty.leakDetection.targetRecords: 4
+2025-05-13 13:33:31.962 [TestNG-tests-1-196] DEBUG io.netty.util.ResourceLeakDetectorFactory$DefaultResourceLeakDetectorFactory.newResourceLeakDetector - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@14a6e216
+2025-05-13 13:33:31.989 [TestNG-tests-1-497] DEBUG io.netty.util.internal.PlatformDependent0.explicitNoUnsafeCause0 - -Dio.netty.noUnsafe: false
+2025-05-13 13:33:31.989 [TestNG-tests-1-1001] DEBUG io.netty.util.internal.PlatformDependent0.javaVersion0 - Java version: 8
+2025-05-13 13:33:31.990 [TestNG-tests-1-137] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.theUnsafe: available
+2025-05-13 13:33:31.990 [TestNG-tests-1-161] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.copyMemory: available
+2025-05-13 13:33:31.991 [TestNG-tests-1-193] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.storeFence: available
+2025-05-13 13:33:31.991 [TestNG-tests-1-236] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.Buffer.address: available
+2025-05-13 13:33:31.992 [TestNG-tests-1-308] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - direct buffer constructor: available
+2025-05-13 13:33:31.992 [TestNG-tests-1-386] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.Bits.unaligned: available, true
+2025-05-13 13:33:31.992 [TestNG-tests-1-460] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable prior to Java9
+2025-05-13 13:33:31.992 [TestNG-tests-1-483] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.DirectByteBuffer.<init>(long, {int,long}): available
+2025-05-13 13:33:31.993 [TestNG-tests-1-1159] DEBUG io.netty.util.internal.PlatformDependent.unsafeUnavailabilityCause0 - sun.misc.Unsafe: available
+2025-05-13 13:33:31.994 [TestNG-tests-1-1289] DEBUG io.netty.util.internal.PlatformDependent.tmpdir0 - -Dio.netty.tmpdir: C:\Users\LENOVO\AppData\Local\Temp (java.io.tmpdir)
+2025-05-13 13:33:31.994 [TestNG-tests-1-1368] DEBUG io.netty.util.internal.PlatformDependent.bitMode0 - -Dio.netty.bitMode: 64 (sun.arch.data.model)
+2025-05-13 13:33:31.994 [TestNG-tests-1-1119] DEBUG io.netty.util.internal.PlatformDependent.isWindows0 - Platform: Windows
+2025-05-13 13:33:31.995 [TestNG-tests-1-178] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.maxDirectMemory: 5659688960 bytes
+2025-05-13 13:33:31.995 [TestNG-tests-1-185] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.uninitializedArrayAllocationThreshold: -1
+2025-05-13 13:33:31.997 [TestNG-tests-1-92] DEBUG io.netty.util.internal.CleanerJava6.<clinit> - java.nio.ByteBuffer.cleaner(): available
+2025-05-13 13:33:31.998 [TestNG-tests-1-205] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.noPreferDirect: false
+2025-05-13 13:33:32.016 [TestNG-tests-1-1010] DEBUG io.netty.util.internal.PlatformDependent$Mpsc.<clinit> - org.jctools-core.MpscChunkedArrayQueue: available
+2025-05-13 13:33:32.050 [TestNG-tests-1-100] DEBUG io.netty.util.internal.InternalThreadLocalMap.<clinit> - -Dio.netty.threadLocalMap.stringBuilder.initialSize: 1024
+2025-05-13 13:33:32.050 [TestNG-tests-1-101] DEBUG io.netty.util.internal.InternalThreadLocalMap.<clinit> - -Dio.netty.threadLocalMap.stringBuilder.maxSize: 4096
+2025-05-13 13:33:32.551 [TestNG-tests-1-83] DEBUG io.netty.handler.ssl.JdkSslContext.<clinit> - Default protocols (JDK): [TLSv1.3, TLSv1.2] 
+2025-05-13 13:33:32.551 [TestNG-tests-1-84] DEBUG io.netty.handler.ssl.JdkSslContext.<clinit> - Default cipher suites (JDK): [TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA, TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA, TLS_RSA_WITH_AES_128_GCM_SHA256, TLS_RSA_WITH_AES_128_CBC_SHA, TLS_RSA_WITH_AES_256_CBC_SHA, TLS_AES_128_GCM_SHA256, TLS_AES_256_GCM_SHA384]
+2025-05-13 13:33:32.586 [TestNG-tests-1-53] DEBUG io.netty.util.concurrent.GlobalEventExecutor.<clinit> - -Dio.netty.globalEventExecutor.quietPeriodSeconds: 1
+2025-05-13 13:33:32.613 [TestNG-tests-1-44] DEBUG io.netty.channel.MultithreadEventLoopGroup.<clinit> - -Dio.netty.eventLoopThreads: 32
+2025-05-13 13:33:32.626 [TestNG-tests-1-110] DEBUG io.netty.channel.nio.NioEventLoop.<clinit> - -Dio.netty.noKeySetOptimization: false
+2025-05-13 13:33:32.627 [TestNG-tests-1-111] DEBUG io.netty.channel.nio.NioEventLoop.<clinit> - -Dio.netty.selectorAutoRebuildThreshold: 512
+2025-05-13 13:33:32.680 [TestNG-tests-1-157] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.numHeapArenas: 32
+2025-05-13 13:33:32.680 [TestNG-tests-1-158] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.numDirectArenas: 32
+2025-05-13 13:33:32.680 [TestNG-tests-1-160] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.pageSize: 8192
+2025-05-13 13:33:32.680 [TestNG-tests-1-165] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxOrder: 9
+2025-05-13 13:33:32.680 [TestNG-tests-1-169] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.chunkSize: 4194304
+2025-05-13 13:33:32.680 [TestNG-tests-1-170] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.smallCacheSize: 256
+2025-05-13 13:33:32.680 [TestNG-tests-1-171] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.normalCacheSize: 64
+2025-05-13 13:33:32.680 [TestNG-tests-1-172] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxCachedBufferCapacity: 32768
+2025-05-13 13:33:32.680 [TestNG-tests-1-173] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.cacheTrimInterval: 8192
+2025-05-13 13:33:32.682 [TestNG-tests-1-174] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.cacheTrimIntervalMillis: 0
+2025-05-13 13:33:32.682 [TestNG-tests-1-175] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.useCacheForAllThreads: false
+2025-05-13 13:33:32.682 [TestNG-tests-1-176] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxCachedByteBuffersPerChunk: 1023
+2025-05-13 13:33:32.695 [TestNG-tests-1-89] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.allocator.type: pooled
+2025-05-13 13:33:32.695 [TestNG-tests-1-98] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.threadLocalDirectBufferSize: 0
+2025-05-13 13:33:32.696 [TestNG-tests-1-101] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.maxThreadLocalCharBufferSize: 16384
+2025-05-13 13:33:33.115 [Forwarding newSession on session null to remote-79] DEBUG io.netty.channel.DefaultChannelId.<clinit> - -Dio.netty.processId: 46332 (auto-detected)
+2025-05-13 13:33:33.117 [Forwarding newSession on session null to remote-148] DEBUG io.netty.util.NetUtil.<clinit> - -Djava.net.preferIPv4Stack: false
+2025-05-13 13:33:33.119 [Forwarding newSession on session null to remote-149] DEBUG io.netty.util.NetUtil.<clinit> - -Djava.net.preferIPv6Addresses: false
+2025-05-13 13:33:33.400 [Forwarding newSession on session null to remote-145] DEBUG io.netty.util.NetUtilInitializations.determineLoopback - Loopback interface: lo (Software Loopback Interface 1, 127.0.0.1)
+2025-05-13 13:33:33.401 [Forwarding newSession on session null to remote-206] DEBUG io.netty.util.NetUtil$SoMaxConnAction.run - Failed to get SOMAXCONN from sysctl and file \proc\sys\net\core\somaxconn. Default: 200
+2025-05-13 13:33:33.422 [Forwarding newSession on session null to remote-101] DEBUG io.netty.channel.DefaultChannelId.<clinit> - -Dio.netty.machineId: a0:d3:65:ff:fe:98:84:d8 (auto-detected)
+2025-05-13 13:33:33.480 [AsyncHttpClient-1-2-63] DEBUG io.netty.buffer.AbstractByteBuf.<clinit> - -Dio.netty.buffer.checkAccessible: true
+2025-05-13 13:33:33.481 [AsyncHttpClient-1-2-64] DEBUG io.netty.buffer.AbstractByteBuf.<clinit> - -Dio.netty.buffer.checkBounds: true
+2025-05-13 13:33:33.481 [AsyncHttpClient-1-2-196] DEBUG io.netty.util.ResourceLeakDetectorFactory$DefaultResourceLeakDetectorFactory.newResourceLeakDetector - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@7dda129b
+2025-05-13 13:33:33.506 [AsyncHttpClient-1-2-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0x4674a3f6, L:/127.0.0.1:53388 - R:localhost/127.0.0.1:16279]' for 'POST' to '/session'
+2025-05-13 13:33:33.520 [AsyncHttpClient-1-2-96] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.maxCapacityPerThread: 4096
+2025-05-13 13:33:33.520 [AsyncHttpClient-1-2-97] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.ratio: 8
+2025-05-13 13:33:33.520 [AsyncHttpClient-1-2-98] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.chunkSize: 32
+2025-05-13 13:33:33.520 [AsyncHttpClient-1-2-99] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.blocking: false
+2025-05-13 13:33:33.520 [AsyncHttpClient-1-2-100] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.batchFastThreadLocalOnly: true
+2025-05-13 13:33:34.555 [AsyncHttpClient-1-2-38] DEBUG io.netty.handler.codec.compression.Brotli.<clinit> - brotli4j not in the classpath; Brotli support will be unavailable.
+2025-05-13 13:33:34.557 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session HTTP/1.1
+User-Agent: selenium/4.12.0 (java windows)
+Content-Length: 254
+Content-Type: application/json; charset=utf-8
+host: localhost:16279
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 883
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 13:33:34.565 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:16279 for channel [id: 0x4674a3f6, L:/127.0.0.1:53388 - R:localhost/127.0.0.1:16279]
+2025-05-13 13:33:34.656 [AsyncHttpClient-1-3-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0xaf0c8347, L:/127.0.0.1:53401 - R:localhost/127.0.0.1:53391]' for 'GET' to '/json/version'
+2025-05-13 13:33:34.658 [AsyncHttpClient-1-3-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /json/version HTTP/1.1
+User-Agent: selenium/4.12.0 (java windows)
+host: localhost:53391
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Security-Policy: frame-ancestors 'none'
+Content-Length: 422
+Content-Type: application/json; charset=UTF-8
+
+2025-05-13 13:33:34.658 [AsyncHttpClient-1-3-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:53391 for channel [id: 0xaf0c8347, L:/127.0.0.1:53401 - R:localhost/127.0.0.1:53391]
+2025-05-13 13:33:34.668 [TestNG-tests-1-214] DEBUG io.netty.util.internal.ThreadLocalRandom.newSeed - -Dio.netty.initialSeedUniquifier: 0x3e625f7bb5f6b5f2
+2025-05-13 13:33:34.671 [AsyncHttpClient-1-4-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0x0f93f1c2, L:/127.0.0.1:53402 - R:localhost/127.0.0.1:53391]' for 'GET' to '/devtools/browser/48dbd799-3f61-42ef-b5ef-ef97726fd72a'
+2025-05-13 13:33:34.672 [AsyncHttpClient-1-4-105] DEBUG org.asynchttpclient.netty.handler.WebSocketHandler.handleRead - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /devtools/browser/48dbd799-3f61-42ef-b5ef-ef97726fd72a HTTP/1.1
+upgrade: websocket
+connection: upgrade
+sec-websocket-key: S5dlAJ3kh+TmRQNVp6NHMA==
+sec-websocket-version: 13
+origin: http://localhost:53391
+host: localhost:53391
+accept: */*
+user-agent: AHC/2.1
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 101 WebSocket Protocol Handshake
+Upgrade: WebSocket
+Connection: Upgrade
+Sec-WebSocket-Accept: ECqt/ywtOsEi1Jt6lYMsRWdfaL0=
+
+2025-05-13 13:33:34.712 [TestNG-tests-1-100] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-13 13:33:34.712 [TestNG-tests-1-50] INFO  com.test.BaseTest.setUp - browseNumber:1
+
+2025-05-13 13:33:34.722 [AsyncHttpClient-1-1-348] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.run - Entry count for : http://localhost:53391 : 1
+2025-05-13 13:33:34.722 [AsyncHttpClient-1-1-348] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.run - Entry count for : http://localhost:16279 : 1
+2025-05-13 13:33:34.753 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-13 13:33:34.753 [TestNG-tests-1-55] INFO  com.test.BaseTest.setUp - threadId:25
+
+2025-05-13 13:33:34.753 [TestNG-tests-1-57] INFO  com.test.BaseTest.setUp - threadName:TestNG-tests-1
+
+2025-05-13 13:33:34.767 [TestNG-tests-1-30] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-13 13:33:34.783 [TestNG-tests-1-18] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-13 13:33:34.786 [TestNG-tests-1-44] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-05-13 13:33:34.788 [Forwarding screenshot on session 21b7b3810e17e78e85a8387f3f769027 to remote-593] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.pollPooledChannel - Using pooled Channel '[id: 0x4674a3f6, L:/127.0.0.1:53388 - R:localhost/127.0.0.1:16279]' for 'GET' to 'http://localhost:16279/session/21b7b3810e17e78e85a8387f3f769027/screenshot'
+2025-05-13 13:33:34.789 [Forwarding screenshot on session 21b7b3810e17e78e85a8387f3f769027 to remote-251] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.sendRequestWithOpenChannel - Using open Channel [id: 0x4674a3f6, L:/127.0.0.1:53388 - R:localhost/127.0.0.1:16279] for GET '/session/21b7b3810e17e78e85a8387f3f769027/screenshot'
+2025-05-13 13:33:34.861 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /session/21b7b3810e17e78e85a8387f3f769027/screenshot HTTP/1.1
+Cache-Control: no-cache
+User-Agent: selenium/4.12.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:16279
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 5768
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 13:33:34.862 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:16279 for channel [id: 0x4674a3f6, L:/127.0.0.1:53388 - R:localhost/127.0.0.1:16279]
+2025-05-13 13:33:34.941 [Driver Command Executor-593] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.pollPooledChannel - Using pooled Channel '[id: 0x4674a3f6, L:/127.0.0.1:53388 - R:localhost/127.0.0.1:16279]' for 'DELETE' to 'http://localhost:16279/session/21b7b3810e17e78e85a8387f3f769027'
+2025-05-13 13:33:34.942 [Driver Command Executor-251] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.sendRequestWithOpenChannel - Using open Channel [id: 0x4674a3f6, L:/127.0.0.1:53388 - R:localhost/127.0.0.1:16279] for DELETE '/session/21b7b3810e17e78e85a8387f3f769027'
+2025-05-13 13:33:34.947 [AsyncHttpClient-1-4-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0x0f93f1c2, L:/127.0.0.1:53402 ! R:localhost/127.0.0.1:53391] with attribute DISCARD
+2025-05-13 13:33:35.007 [AsyncHttpClient-1-3-159] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.exceptionCaught - Unexpected I/O exception on channel [id: 0xaf0c8347, L:/127.0.0.1:53401 - R:localhost/127.0.0.1:53391]
+java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at sun.nio.ch.SocketDispatcher.read0(Native Method) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:43) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:223) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.read(IOUtil.java:192) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:378) ~[?:1.8.0_431]
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:254) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:357) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_431]
+2025-05-13 13:33:35.012 [AsyncHttpClient-1-3-315] DEBUG org.asynchttpclient.netty.channel.ChannelManager.closeChannel - Closing Channel [id: 0xaf0c8347, L:/127.0.0.1:53401 - R:localhost/127.0.0.1:53391] 
+2025-05-13 13:33:35.013 [AsyncHttpClient-1-3-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0xaf0c8347, L:/127.0.0.1:53401 ! R:localhost/127.0.0.1:53391] with attribute DISCARD
+2025-05-13 13:33:35.030 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+DELETE /session/21b7b3810e17e78e85a8387f3f769027 HTTP/1.1
+User-Agent: selenium/4.12.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:16279
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 13:33:35.031 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:16279 for channel [id: 0x4674a3f6, L:/127.0.0.1:53388 - R:localhost/127.0.0.1:16279]
+2025-05-13 13:33:35.070 [AsyncHttpClient-1-2-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0x4674a3f6, L:/127.0.0.1:53388 ! R:localhost/127.0.0.1:16279] with attribute DISCARD
+2025-05-13 13:33:35.593 [TestNG-tests-1-204] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-13 13:33:35.596 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-13 13:33:35.611 [TestNG-tests-1-58] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-05-13 13:38:30.172 [TestNG-tests-1-24] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-13 13:38:30.198 [TestNG-tests-1-48] INFO  com.test.BaseTest.setUp - propertiesUrl:src/test/resources/config/config-test.properties
+
+2025-05-13 13:38:30.367 [TestNG-tests-1-63] DEBUG io.netty.util.internal.logging.InternalLoggerFactory.useSlf4JLoggerFactory - Using SLF4J as the default logging framework
+2025-05-13 13:38:30.374 [TestNG-tests-1-129] DEBUG io.netty.util.ResourceLeakDetector.<clinit> - -Dio.netty.leakDetection.level: simple
+2025-05-13 13:38:30.374 [TestNG-tests-1-130] DEBUG io.netty.util.ResourceLeakDetector.<clinit> - -Dio.netty.leakDetection.targetRecords: 4
+2025-05-13 13:38:30.378 [TestNG-tests-1-196] DEBUG io.netty.util.ResourceLeakDetectorFactory$DefaultResourceLeakDetectorFactory.newResourceLeakDetector - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@24bf47b8
+2025-05-13 13:38:30.406 [TestNG-tests-1-497] DEBUG io.netty.util.internal.PlatformDependent0.explicitNoUnsafeCause0 - -Dio.netty.noUnsafe: false
+2025-05-13 13:38:30.406 [TestNG-tests-1-1001] DEBUG io.netty.util.internal.PlatformDependent0.javaVersion0 - Java version: 8
+2025-05-13 13:38:30.408 [TestNG-tests-1-137] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.theUnsafe: available
+2025-05-13 13:38:30.408 [TestNG-tests-1-161] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.copyMemory: available
+2025-05-13 13:38:30.408 [TestNG-tests-1-193] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.storeFence: available
+2025-05-13 13:38:30.409 [TestNG-tests-1-236] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.Buffer.address: available
+2025-05-13 13:38:30.409 [TestNG-tests-1-308] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - direct buffer constructor: available
+2025-05-13 13:38:30.410 [TestNG-tests-1-386] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.Bits.unaligned: available, true
+2025-05-13 13:38:30.410 [TestNG-tests-1-460] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable prior to Java9
+2025-05-13 13:38:30.410 [TestNG-tests-1-483] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.DirectByteBuffer.<init>(long, {int,long}): available
+2025-05-13 13:38:30.410 [TestNG-tests-1-1159] DEBUG io.netty.util.internal.PlatformDependent.unsafeUnavailabilityCause0 - sun.misc.Unsafe: available
+2025-05-13 13:38:30.410 [TestNG-tests-1-1289] DEBUG io.netty.util.internal.PlatformDependent.tmpdir0 - -Dio.netty.tmpdir: C:\Users\LENOVO\AppData\Local\Temp (java.io.tmpdir)
+2025-05-13 13:38:30.410 [TestNG-tests-1-1368] DEBUG io.netty.util.internal.PlatformDependent.bitMode0 - -Dio.netty.bitMode: 64 (sun.arch.data.model)
+2025-05-13 13:38:30.412 [TestNG-tests-1-1119] DEBUG io.netty.util.internal.PlatformDependent.isWindows0 - Platform: Windows
+2025-05-13 13:38:30.412 [TestNG-tests-1-178] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.maxDirectMemory: 5659688960 bytes
+2025-05-13 13:38:30.412 [TestNG-tests-1-185] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.uninitializedArrayAllocationThreshold: -1
+2025-05-13 13:38:30.413 [TestNG-tests-1-92] DEBUG io.netty.util.internal.CleanerJava6.<clinit> - java.nio.ByteBuffer.cleaner(): available
+2025-05-13 13:38:30.413 [TestNG-tests-1-205] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.noPreferDirect: false
+2025-05-13 13:38:30.430 [TestNG-tests-1-1010] DEBUG io.netty.util.internal.PlatformDependent$Mpsc.<clinit> - org.jctools-core.MpscChunkedArrayQueue: available
+2025-05-13 13:38:30.462 [TestNG-tests-1-100] DEBUG io.netty.util.internal.InternalThreadLocalMap.<clinit> - -Dio.netty.threadLocalMap.stringBuilder.initialSize: 1024
+2025-05-13 13:38:30.465 [TestNG-tests-1-101] DEBUG io.netty.util.internal.InternalThreadLocalMap.<clinit> - -Dio.netty.threadLocalMap.stringBuilder.maxSize: 4096
+2025-05-13 13:38:30.916 [TestNG-tests-1-83] DEBUG io.netty.handler.ssl.JdkSslContext.<clinit> - Default protocols (JDK): [TLSv1.3, TLSv1.2] 
+2025-05-13 13:38:30.916 [TestNG-tests-1-84] DEBUG io.netty.handler.ssl.JdkSslContext.<clinit> - Default cipher suites (JDK): [TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA, TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA, TLS_RSA_WITH_AES_128_GCM_SHA256, TLS_RSA_WITH_AES_128_CBC_SHA, TLS_RSA_WITH_AES_256_CBC_SHA, TLS_AES_128_GCM_SHA256, TLS_AES_256_GCM_SHA384]
+2025-05-13 13:38:30.939 [TestNG-tests-1-53] DEBUG io.netty.util.concurrent.GlobalEventExecutor.<clinit> - -Dio.netty.globalEventExecutor.quietPeriodSeconds: 1
+2025-05-13 13:38:30.963 [TestNG-tests-1-44] DEBUG io.netty.channel.MultithreadEventLoopGroup.<clinit> - -Dio.netty.eventLoopThreads: 32
+2025-05-13 13:38:30.974 [TestNG-tests-1-110] DEBUG io.netty.channel.nio.NioEventLoop.<clinit> - -Dio.netty.noKeySetOptimization: false
+2025-05-13 13:38:30.974 [TestNG-tests-1-111] DEBUG io.netty.channel.nio.NioEventLoop.<clinit> - -Dio.netty.selectorAutoRebuildThreshold: 512
+2025-05-13 13:38:31.032 [TestNG-tests-1-157] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.numHeapArenas: 32
+2025-05-13 13:38:31.032 [TestNG-tests-1-158] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.numDirectArenas: 32
+2025-05-13 13:38:31.032 [TestNG-tests-1-160] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.pageSize: 8192
+2025-05-13 13:38:31.032 [TestNG-tests-1-165] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxOrder: 9
+2025-05-13 13:38:31.032 [TestNG-tests-1-169] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.chunkSize: 4194304
+2025-05-13 13:38:31.034 [TestNG-tests-1-170] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.smallCacheSize: 256
+2025-05-13 13:38:31.034 [TestNG-tests-1-171] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.normalCacheSize: 64
+2025-05-13 13:38:31.034 [TestNG-tests-1-172] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxCachedBufferCapacity: 32768
+2025-05-13 13:38:31.034 [TestNG-tests-1-173] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.cacheTrimInterval: 8192
+2025-05-13 13:38:31.034 [TestNG-tests-1-174] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.cacheTrimIntervalMillis: 0
+2025-05-13 13:38:31.034 [TestNG-tests-1-175] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.useCacheForAllThreads: false
+2025-05-13 13:38:31.034 [TestNG-tests-1-176] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxCachedByteBuffersPerChunk: 1023
+2025-05-13 13:38:31.049 [TestNG-tests-1-89] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.allocator.type: pooled
+2025-05-13 13:38:31.049 [TestNG-tests-1-98] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.threadLocalDirectBufferSize: 0
+2025-05-13 13:38:31.049 [TestNG-tests-1-101] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.maxThreadLocalCharBufferSize: 16384
+2025-05-13 13:38:31.385 [Forwarding newSession on session null to remote-79] DEBUG io.netty.channel.DefaultChannelId.<clinit> - -Dio.netty.processId: 41304 (auto-detected)
+2025-05-13 13:38:31.388 [Forwarding newSession on session null to remote-148] DEBUG io.netty.util.NetUtil.<clinit> - -Djava.net.preferIPv4Stack: false
+2025-05-13 13:38:31.389 [Forwarding newSession on session null to remote-149] DEBUG io.netty.util.NetUtil.<clinit> - -Djava.net.preferIPv6Addresses: false
+2025-05-13 13:38:31.666 [Forwarding newSession on session null to remote-145] DEBUG io.netty.util.NetUtilInitializations.determineLoopback - Loopback interface: lo (Software Loopback Interface 1, 127.0.0.1)
+2025-05-13 13:38:31.668 [Forwarding newSession on session null to remote-206] DEBUG io.netty.util.NetUtil$SoMaxConnAction.run - Failed to get SOMAXCONN from sysctl and file \proc\sys\net\core\somaxconn. Default: 200
+2025-05-13 13:38:31.689 [Forwarding newSession on session null to remote-101] DEBUG io.netty.channel.DefaultChannelId.<clinit> - -Dio.netty.machineId: a0:d3:65:ff:fe:98:84:d8 (auto-detected)
+2025-05-13 13:38:31.812 [AsyncHttpClient-1-2-63] DEBUG io.netty.buffer.AbstractByteBuf.<clinit> - -Dio.netty.buffer.checkAccessible: true
+2025-05-13 13:38:31.812 [AsyncHttpClient-1-2-64] DEBUG io.netty.buffer.AbstractByteBuf.<clinit> - -Dio.netty.buffer.checkBounds: true
+2025-05-13 13:38:31.813 [AsyncHttpClient-1-2-196] DEBUG io.netty.util.ResourceLeakDetectorFactory$DefaultResourceLeakDetectorFactory.newResourceLeakDetector - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@1f69edc1
+2025-05-13 13:38:31.838 [AsyncHttpClient-1-2-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0x4b9fc99e, L:/127.0.0.1:53813 - R:localhost/127.0.0.1:3768]' for 'POST' to '/session'
+2025-05-13 13:38:31.850 [AsyncHttpClient-1-2-96] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.maxCapacityPerThread: 4096
+2025-05-13 13:38:31.850 [AsyncHttpClient-1-2-97] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.ratio: 8
+2025-05-13 13:38:31.850 [AsyncHttpClient-1-2-98] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.chunkSize: 32
+2025-05-13 13:38:31.850 [AsyncHttpClient-1-2-99] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.blocking: false
+2025-05-13 13:38:31.850 [AsyncHttpClient-1-2-100] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.batchFastThreadLocalOnly: true
+2025-05-13 13:38:32.772 [AsyncHttpClient-1-2-38] DEBUG io.netty.handler.codec.compression.Brotli.<clinit> - brotli4j not in the classpath; Brotli support will be unavailable.
+2025-05-13 13:38:32.774 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session HTTP/1.1
+User-Agent: selenium/4.13.0 (java windows)
+Content-Length: 254
+Content-Type: application/json; charset=utf-8
+host: localhost:3768
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 882
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 13:38:32.787 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:3768 for channel [id: 0x4b9fc99e, L:/127.0.0.1:53813 - R:localhost/127.0.0.1:3768]
+2025-05-13 13:38:32.890 [AsyncHttpClient-1-3-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0xa20905ee, L:/127.0.0.1:53832 - R:localhost/127.0.0.1:53814]' for 'GET' to '/json/version'
+2025-05-13 13:38:32.892 [AsyncHttpClient-1-3-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /json/version HTTP/1.1
+User-Agent: selenium/4.13.0 (java windows)
+host: localhost:53814
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Security-Policy: frame-ancestors 'none'
+Content-Length: 422
+Content-Type: application/json; charset=UTF-8
+
+2025-05-13 13:38:32.892 [AsyncHttpClient-1-3-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:53814 for channel [id: 0xa20905ee, L:/127.0.0.1:53832 - R:localhost/127.0.0.1:53814]
+2025-05-13 13:38:32.903 [TestNG-tests-1-214] DEBUG io.netty.util.internal.ThreadLocalRandom.newSeed - -Dio.netty.initialSeedUniquifier: 0xfba46a51234424ef
+2025-05-13 13:38:32.906 [AsyncHttpClient-1-4-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0xad902509, L:/127.0.0.1:53833 - R:localhost/127.0.0.1:53814]' for 'GET' to '/devtools/browser/0ce641b7-a412-4836-9a68-5c34f5e3530f'
+2025-05-13 13:38:32.907 [AsyncHttpClient-1-4-105] DEBUG org.asynchttpclient.netty.handler.WebSocketHandler.handleRead - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /devtools/browser/0ce641b7-a412-4836-9a68-5c34f5e3530f HTTP/1.1
+upgrade: websocket
+connection: upgrade
+sec-websocket-key: ONOsDw0GgEFoEPr2WgHbXg==
+sec-websocket-version: 13
+origin: http://localhost:53814
+host: localhost:53814
+accept: */*
+user-agent: AHC/2.1
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 101 WebSocket Protocol Handshake
+Upgrade: WebSocket
+Connection: Upgrade
+Sec-WebSocket-Accept: FMR3iHni3HhVDzxNRVj6t3HCWTo=
+
+2025-05-13 13:38:32.948 [TestNG-tests-1-100] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-13 13:38:32.948 [TestNG-tests-1-50] INFO  com.test.BaseTest.setUp - browseNumber:1
+
+2025-05-13 13:38:32.991 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-13 13:38:32.991 [TestNG-tests-1-55] INFO  com.test.BaseTest.setUp - threadId:25
+
+2025-05-13 13:38:32.991 [TestNG-tests-1-57] INFO  com.test.BaseTest.setUp - threadName:TestNG-tests-1
+
+2025-05-13 13:38:33.020 [TestNG-tests-1-30] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-13 13:38:33.020 [TestNG-tests-1-18] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-13 13:38:33.036 [AsyncHttpClient-1-1-348] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.run - Entry count for : http://localhost:3768 : 1
+2025-05-13 13:38:33.036 [AsyncHttpClient-1-1-348] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.run - Entry count for : http://localhost:53814 : 1
+2025-05-13 13:38:33.074 [TestNG-tests-1-44] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-05-13 13:38:33.078 [Forwarding screenshot on session 07527cbc6277023a00bf4bf42e1deb24 to remote-593] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.pollPooledChannel - Using pooled Channel '[id: 0x4b9fc99e, L:/127.0.0.1:53813 - R:localhost/127.0.0.1:3768]' for 'GET' to 'http://localhost:3768/session/07527cbc6277023a00bf4bf42e1deb24/screenshot'
+2025-05-13 13:38:33.078 [Forwarding screenshot on session 07527cbc6277023a00bf4bf42e1deb24 to remote-251] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.sendRequestWithOpenChannel - Using open Channel [id: 0x4b9fc99e, L:/127.0.0.1:53813 - R:localhost/127.0.0.1:3768] for GET '/session/07527cbc6277023a00bf4bf42e1deb24/screenshot'
+2025-05-13 13:38:33.148 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /session/07527cbc6277023a00bf4bf42e1deb24/screenshot HTTP/1.1
+Cache-Control: no-cache
+User-Agent: selenium/4.13.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:3768
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 5768
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 13:38:33.148 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:3768 for channel [id: 0x4b9fc99e, L:/127.0.0.1:53813 - R:localhost/127.0.0.1:3768]
+2025-05-13 13:38:33.176 [Driver Command Executor-593] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.pollPooledChannel - Using pooled Channel '[id: 0x4b9fc99e, L:/127.0.0.1:53813 - R:localhost/127.0.0.1:3768]' for 'DELETE' to 'http://localhost:3768/session/07527cbc6277023a00bf4bf42e1deb24'
+2025-05-13 13:38:33.176 [Driver Command Executor-251] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.sendRequestWithOpenChannel - Using open Channel [id: 0x4b9fc99e, L:/127.0.0.1:53813 - R:localhost/127.0.0.1:3768] for DELETE '/session/07527cbc6277023a00bf4bf42e1deb24'
+2025-05-13 13:38:33.180 [AsyncHttpClient-1-4-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0xad902509, L:/127.0.0.1:53833 ! R:localhost/127.0.0.1:53814] with attribute DISCARD
+2025-05-13 13:38:33.283 [AsyncHttpClient-1-3-159] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.exceptionCaught - Unexpected I/O exception on channel [id: 0xa20905ee, L:/127.0.0.1:53832 - R:localhost/127.0.0.1:53814]
+java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at sun.nio.ch.SocketDispatcher.read0(Native Method) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:43) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:223) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.read(IOUtil.java:192) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:378) ~[?:1.8.0_431]
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:254) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:357) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_431]
+2025-05-13 13:38:33.286 [AsyncHttpClient-1-3-315] DEBUG org.asynchttpclient.netty.channel.ChannelManager.closeChannel - Closing Channel [id: 0xa20905ee, L:/127.0.0.1:53832 - R:localhost/127.0.0.1:53814] 
+2025-05-13 13:38:33.287 [AsyncHttpClient-1-3-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0xa20905ee, L:/127.0.0.1:53832 ! R:localhost/127.0.0.1:53814] with attribute DISCARD
+2025-05-13 13:38:33.314 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+DELETE /session/07527cbc6277023a00bf4bf42e1deb24 HTTP/1.1
+User-Agent: selenium/4.13.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:3768
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 13:38:33.314 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:3768 for channel [id: 0x4b9fc99e, L:/127.0.0.1:53813 - R:localhost/127.0.0.1:3768]
+2025-05-13 13:38:33.371 [AsyncHttpClient-1-2-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0x4b9fc99e, L:/127.0.0.1:53813 ! R:localhost/127.0.0.1:3768] with attribute DISCARD
+2025-05-13 13:38:33.900 [TestNG-tests-1-204] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-13 13:38:33.901 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-13 13:38:33.928 [TestNG-tests-1-58] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-05-13 13:39:59.788 [TestNG-tests-1-24] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-13 13:39:59.822 [TestNG-tests-1-48] INFO  com.test.BaseTest.setUp - propertiesUrl:src/test/resources/config/config-test.properties
+
+2025-05-13 13:40:00.031 [TestNG-tests-1-63] DEBUG io.netty.util.internal.logging.InternalLoggerFactory.useSlf4JLoggerFactory - Using SLF4J as the default logging framework
+2025-05-13 13:40:00.042 [TestNG-tests-1-129] DEBUG io.netty.util.ResourceLeakDetector.<clinit> - -Dio.netty.leakDetection.level: simple
+2025-05-13 13:40:00.042 [TestNG-tests-1-130] DEBUG io.netty.util.ResourceLeakDetector.<clinit> - -Dio.netty.leakDetection.targetRecords: 4
+2025-05-13 13:40:00.047 [TestNG-tests-1-196] DEBUG io.netty.util.ResourceLeakDetectorFactory$DefaultResourceLeakDetectorFactory.newResourceLeakDetector - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@9ebde6
+2025-05-13 13:40:00.080 [TestNG-tests-1-497] DEBUG io.netty.util.internal.PlatformDependent0.explicitNoUnsafeCause0 - -Dio.netty.noUnsafe: false
+2025-05-13 13:40:00.080 [TestNG-tests-1-1001] DEBUG io.netty.util.internal.PlatformDependent0.javaVersion0 - Java version: 8
+2025-05-13 13:40:00.081 [TestNG-tests-1-137] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.theUnsafe: available
+2025-05-13 13:40:00.081 [TestNG-tests-1-161] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.copyMemory: available
+2025-05-13 13:40:00.082 [TestNG-tests-1-193] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.storeFence: available
+2025-05-13 13:40:00.082 [TestNG-tests-1-236] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.Buffer.address: available
+2025-05-13 13:40:00.083 [TestNG-tests-1-308] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - direct buffer constructor: available
+2025-05-13 13:40:00.083 [TestNG-tests-1-386] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.Bits.unaligned: available, true
+2025-05-13 13:40:00.083 [TestNG-tests-1-460] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable prior to Java9
+2025-05-13 13:40:00.084 [TestNG-tests-1-483] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.DirectByteBuffer.<init>(long, {int,long}): available
+2025-05-13 13:40:00.084 [TestNG-tests-1-1159] DEBUG io.netty.util.internal.PlatformDependent.unsafeUnavailabilityCause0 - sun.misc.Unsafe: available
+2025-05-13 13:40:00.084 [TestNG-tests-1-1289] DEBUG io.netty.util.internal.PlatformDependent.tmpdir0 - -Dio.netty.tmpdir: C:\Users\LENOVO\AppData\Local\Temp (java.io.tmpdir)
+2025-05-13 13:40:00.084 [TestNG-tests-1-1368] DEBUG io.netty.util.internal.PlatformDependent.bitMode0 - -Dio.netty.bitMode: 64 (sun.arch.data.model)
+2025-05-13 13:40:00.084 [TestNG-tests-1-1119] DEBUG io.netty.util.internal.PlatformDependent.isWindows0 - Platform: Windows
+2025-05-13 13:40:00.086 [TestNG-tests-1-178] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.maxDirectMemory: 5659688960 bytes
+2025-05-13 13:40:00.086 [TestNG-tests-1-185] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.uninitializedArrayAllocationThreshold: -1
+2025-05-13 13:40:00.087 [TestNG-tests-1-92] DEBUG io.netty.util.internal.CleanerJava6.<clinit> - java.nio.ByteBuffer.cleaner(): available
+2025-05-13 13:40:00.087 [TestNG-tests-1-205] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.noPreferDirect: false
+2025-05-13 13:40:00.102 [TestNG-tests-1-1010] DEBUG io.netty.util.internal.PlatformDependent$Mpsc.<clinit> - org.jctools-core.MpscChunkedArrayQueue: available
+2025-05-13 13:40:00.131 [TestNG-tests-1-100] DEBUG io.netty.util.internal.InternalThreadLocalMap.<clinit> - -Dio.netty.threadLocalMap.stringBuilder.initialSize: 1024
+2025-05-13 13:40:00.131 [TestNG-tests-1-101] DEBUG io.netty.util.internal.InternalThreadLocalMap.<clinit> - -Dio.netty.threadLocalMap.stringBuilder.maxSize: 4096
+2025-05-13 13:40:00.584 [TestNG-tests-1-83] DEBUG io.netty.handler.ssl.JdkSslContext.<clinit> - Default protocols (JDK): [TLSv1.3, TLSv1.2] 
+2025-05-13 13:40:00.584 [TestNG-tests-1-84] DEBUG io.netty.handler.ssl.JdkSslContext.<clinit> - Default cipher suites (JDK): [TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA, TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA, TLS_RSA_WITH_AES_128_GCM_SHA256, TLS_RSA_WITH_AES_128_CBC_SHA, TLS_RSA_WITH_AES_256_CBC_SHA, TLS_AES_128_GCM_SHA256, TLS_AES_256_GCM_SHA384]
+2025-05-13 13:40:00.602 [TestNG-tests-1-53] DEBUG io.netty.util.concurrent.GlobalEventExecutor.<clinit> - -Dio.netty.globalEventExecutor.quietPeriodSeconds: 1
+2025-05-13 13:40:00.621 [TestNG-tests-1-44] DEBUG io.netty.channel.MultithreadEventLoopGroup.<clinit> - -Dio.netty.eventLoopThreads: 32
+2025-05-13 13:40:00.633 [TestNG-tests-1-110] DEBUG io.netty.channel.nio.NioEventLoop.<clinit> - -Dio.netty.noKeySetOptimization: false
+2025-05-13 13:40:00.634 [TestNG-tests-1-111] DEBUG io.netty.channel.nio.NioEventLoop.<clinit> - -Dio.netty.selectorAutoRebuildThreshold: 512
+2025-05-13 13:40:00.684 [TestNG-tests-1-157] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.numHeapArenas: 32
+2025-05-13 13:40:00.684 [TestNG-tests-1-158] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.numDirectArenas: 32
+2025-05-13 13:40:00.684 [TestNG-tests-1-160] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.pageSize: 8192
+2025-05-13 13:40:00.684 [TestNG-tests-1-165] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxOrder: 9
+2025-05-13 13:40:00.686 [TestNG-tests-1-169] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.chunkSize: 4194304
+2025-05-13 13:40:00.686 [TestNG-tests-1-170] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.smallCacheSize: 256
+2025-05-13 13:40:00.686 [TestNG-tests-1-171] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.normalCacheSize: 64
+2025-05-13 13:40:00.686 [TestNG-tests-1-172] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxCachedBufferCapacity: 32768
+2025-05-13 13:40:00.686 [TestNG-tests-1-173] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.cacheTrimInterval: 8192
+2025-05-13 13:40:00.686 [TestNG-tests-1-174] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.cacheTrimIntervalMillis: 0
+2025-05-13 13:40:00.686 [TestNG-tests-1-175] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.useCacheForAllThreads: false
+2025-05-13 13:40:00.686 [TestNG-tests-1-176] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxCachedByteBuffersPerChunk: 1023
+2025-05-13 13:40:00.699 [TestNG-tests-1-89] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.allocator.type: pooled
+2025-05-13 13:40:00.699 [TestNG-tests-1-98] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.threadLocalDirectBufferSize: 0
+2025-05-13 13:40:00.699 [TestNG-tests-1-101] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.maxThreadLocalCharBufferSize: 16384
+2025-05-13 13:40:01.016 [Forwarding newSession on session null to remote-79] DEBUG io.netty.channel.DefaultChannelId.<clinit> - -Dio.netty.processId: 31692 (auto-detected)
+2025-05-13 13:40:01.019 [Forwarding newSession on session null to remote-148] DEBUG io.netty.util.NetUtil.<clinit> - -Djava.net.preferIPv4Stack: false
+2025-05-13 13:40:01.019 [Forwarding newSession on session null to remote-149] DEBUG io.netty.util.NetUtil.<clinit> - -Djava.net.preferIPv6Addresses: false
+2025-05-13 13:40:01.355 [Forwarding newSession on session null to remote-145] DEBUG io.netty.util.NetUtilInitializations.determineLoopback - Loopback interface: lo (Software Loopback Interface 1, 127.0.0.1)
+2025-05-13 13:40:01.356 [Forwarding newSession on session null to remote-206] DEBUG io.netty.util.NetUtil$SoMaxConnAction.run - Failed to get SOMAXCONN from sysctl and file \proc\sys\net\core\somaxconn. Default: 200
+2025-05-13 13:40:01.378 [Forwarding newSession on session null to remote-101] DEBUG io.netty.channel.DefaultChannelId.<clinit> - -Dio.netty.machineId: a0:d3:65:ff:fe:98:84:d8 (auto-detected)
+2025-05-13 13:40:01.436 [AsyncHttpClient-1-2-63] DEBUG io.netty.buffer.AbstractByteBuf.<clinit> - -Dio.netty.buffer.checkAccessible: true
+2025-05-13 13:40:01.436 [AsyncHttpClient-1-2-64] DEBUG io.netty.buffer.AbstractByteBuf.<clinit> - -Dio.netty.buffer.checkBounds: true
+2025-05-13 13:40:01.436 [AsyncHttpClient-1-2-196] DEBUG io.netty.util.ResourceLeakDetectorFactory$DefaultResourceLeakDetectorFactory.newResourceLeakDetector - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@236e087
+2025-05-13 13:40:01.459 [AsyncHttpClient-1-2-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0x502b2833, L:/127.0.0.1:54044 - R:localhost/127.0.0.1:29669]' for 'POST' to '/session'
+2025-05-13 13:40:01.472 [AsyncHttpClient-1-2-96] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.maxCapacityPerThread: 4096
+2025-05-13 13:40:01.472 [AsyncHttpClient-1-2-97] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.ratio: 8
+2025-05-13 13:40:01.472 [AsyncHttpClient-1-2-98] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.chunkSize: 32
+2025-05-13 13:40:01.472 [AsyncHttpClient-1-2-99] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.blocking: false
+2025-05-13 13:40:01.472 [AsyncHttpClient-1-2-100] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.batchFastThreadLocalOnly: true
+2025-05-13 13:40:02.302 [AsyncHttpClient-1-2-38] DEBUG io.netty.handler.codec.compression.Brotli.<clinit> - brotli4j not in the classpath; Brotli support will be unavailable.
+2025-05-13 13:40:02.304 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session HTTP/1.1
+User-Agent: selenium/4.13.0 (java windows)
+Content-Length: 254
+Content-Type: application/json; charset=utf-8
+host: localhost:29669
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 883
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 13:40:02.311 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:29669 for channel [id: 0x502b2833, L:/127.0.0.1:54044 - R:localhost/127.0.0.1:29669]
+2025-05-13 13:40:02.400 [AsyncHttpClient-1-3-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0x3c805572, L:/127.0.0.1:54063 - R:localhost/127.0.0.1:54045]' for 'GET' to '/json/version'
+2025-05-13 13:40:02.401 [AsyncHttpClient-1-3-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /json/version HTTP/1.1
+User-Agent: selenium/4.13.0 (java windows)
+host: localhost:54045
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Security-Policy: frame-ancestors 'none'
+Content-Length: 422
+Content-Type: application/json; charset=UTF-8
+
+2025-05-13 13:40:02.401 [AsyncHttpClient-1-3-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:54045 for channel [id: 0x3c805572, L:/127.0.0.1:54063 - R:localhost/127.0.0.1:54045]
+2025-05-13 13:40:02.410 [TestNG-tests-1-214] DEBUG io.netty.util.internal.ThreadLocalRandom.newSeed - -Dio.netty.initialSeedUniquifier: 0x87aa7248dd9f6db4
+2025-05-13 13:40:02.414 [AsyncHttpClient-1-4-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0xcf73fbfd, L:/127.0.0.1:54064 - R:localhost/127.0.0.1:54045]' for 'GET' to '/devtools/browser/fdaefe80-5f22-4e8f-bb08-acd351ee3cdf'
+2025-05-13 13:40:02.415 [AsyncHttpClient-1-4-105] DEBUG org.asynchttpclient.netty.handler.WebSocketHandler.handleRead - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /devtools/browser/fdaefe80-5f22-4e8f-bb08-acd351ee3cdf HTTP/1.1
+upgrade: websocket
+connection: upgrade
+sec-websocket-key: TJKgOugH1oYY3Cx5pnUt6A==
+sec-websocket-version: 13
+origin: http://localhost:54045
+host: localhost:54045
+accept: */*
+user-agent: AHC/2.1
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 101 WebSocket Protocol Handshake
+Upgrade: WebSocket
+Connection: Upgrade
+Sec-WebSocket-Accept: UUjXRmw4WjWLQxErgqwE5g1BbnI=
+
+2025-05-13 13:40:02.456 [TestNG-tests-1-100] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-13 13:40:02.456 [TestNG-tests-1-50] INFO  com.test.BaseTest.setUp - browseNumber:1
+
+2025-05-13 13:40:02.501 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-13 13:40:02.501 [TestNG-tests-1-55] INFO  com.test.BaseTest.setUp - threadId:25
+
+2025-05-13 13:40:02.502 [TestNG-tests-1-57] INFO  com.test.BaseTest.setUp - threadName:TestNG-tests-1
+
+2025-05-13 13:40:02.512 [TestNG-tests-1-30] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-13 13:40:02.531 [TestNG-tests-1-18] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-13 13:40:02.532 [TestNG-tests-1-44] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-05-13 13:40:02.535 [Forwarding screenshot on session 7b319af0e2f8e596b916d5e9399f9103 to remote-593] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.pollPooledChannel - Using pooled Channel '[id: 0x502b2833, L:/127.0.0.1:54044 - R:localhost/127.0.0.1:29669]' for 'GET' to 'http://localhost:29669/session/7b319af0e2f8e596b916d5e9399f9103/screenshot'
+2025-05-13 13:40:02.535 [Forwarding screenshot on session 7b319af0e2f8e596b916d5e9399f9103 to remote-251] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.sendRequestWithOpenChannel - Using open Channel [id: 0x502b2833, L:/127.0.0.1:54044 - R:localhost/127.0.0.1:29669] for GET '/session/7b319af0e2f8e596b916d5e9399f9103/screenshot'
+2025-05-13 13:40:02.617 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /session/7b319af0e2f8e596b916d5e9399f9103/screenshot HTTP/1.1
+Cache-Control: no-cache
+User-Agent: selenium/4.13.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:29669
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 5768
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 13:40:02.618 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:29669 for channel [id: 0x502b2833, L:/127.0.0.1:54044 - R:localhost/127.0.0.1:29669]
+2025-05-13 13:40:02.688 [Driver Command Executor-593] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.pollPooledChannel - Using pooled Channel '[id: 0x502b2833, L:/127.0.0.1:54044 - R:localhost/127.0.0.1:29669]' for 'DELETE' to 'http://localhost:29669/session/7b319af0e2f8e596b916d5e9399f9103'
+2025-05-13 13:40:02.688 [Driver Command Executor-251] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.sendRequestWithOpenChannel - Using open Channel [id: 0x502b2833, L:/127.0.0.1:54044 - R:localhost/127.0.0.1:29669] for DELETE '/session/7b319af0e2f8e596b916d5e9399f9103'
+2025-05-13 13:40:02.690 [AsyncHttpClient-1-4-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0xcf73fbfd, L:/127.0.0.1:54064 ! R:localhost/127.0.0.1:54045] with attribute DISCARD
+2025-05-13 13:40:02.714 [AsyncHttpClient-1-1-348] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.run - Entry count for : http://localhost:54045 : 1
+2025-05-13 13:40:02.788 [AsyncHttpClient-1-3-159] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.exceptionCaught - Unexpected I/O exception on channel [id: 0x3c805572, L:/127.0.0.1:54063 - R:localhost/127.0.0.1:54045]
+java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at sun.nio.ch.SocketDispatcher.read0(Native Method) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:43) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:223) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.read(IOUtil.java:192) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:378) ~[?:1.8.0_431]
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:254) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:357) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_431]
+2025-05-13 13:40:02.791 [AsyncHttpClient-1-3-315] DEBUG org.asynchttpclient.netty.channel.ChannelManager.closeChannel - Closing Channel [id: 0x3c805572, L:/127.0.0.1:54063 - R:localhost/127.0.0.1:54045] 
+2025-05-13 13:40:02.792 [AsyncHttpClient-1-3-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0x3c805572, L:/127.0.0.1:54063 ! R:localhost/127.0.0.1:54045] with attribute DISCARD
+2025-05-13 13:40:02.816 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+DELETE /session/7b319af0e2f8e596b916d5e9399f9103 HTTP/1.1
+User-Agent: selenium/4.13.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:29669
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 13:40:02.818 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:29669 for channel [id: 0x502b2833, L:/127.0.0.1:54044 - R:localhost/127.0.0.1:29669]
+2025-05-13 13:40:02.874 [AsyncHttpClient-1-2-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0x502b2833, L:/127.0.0.1:54044 ! R:localhost/127.0.0.1:29669] with attribute DISCARD
+2025-05-13 13:40:03.411 [TestNG-tests-1-204] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-13 13:40:03.413 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-13 13:40:03.429 [TestNG-tests-1-58] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-05-13 13:42:10.678 [TestNG-tests-1-24] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-13 13:42:10.706 [TestNG-tests-1-49] INFO  com.test.BaseTest.setUp - propertiesUrl:src/test/resources/config/config-test.properties
+
+2025-05-13 13:42:10.894 [TestNG-tests-1-63] DEBUG io.netty.util.internal.logging.InternalLoggerFactory.useSlf4JLoggerFactory - Using SLF4J as the default logging framework
+2025-05-13 13:42:10.901 [TestNG-tests-1-129] DEBUG io.netty.util.ResourceLeakDetector.<clinit> - -Dio.netty.leakDetection.level: simple
+2025-05-13 13:42:10.901 [TestNG-tests-1-130] DEBUG io.netty.util.ResourceLeakDetector.<clinit> - -Dio.netty.leakDetection.targetRecords: 4
+2025-05-13 13:42:10.906 [TestNG-tests-1-196] DEBUG io.netty.util.ResourceLeakDetectorFactory$DefaultResourceLeakDetectorFactory.newResourceLeakDetector - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@79be2db6
+2025-05-13 13:42:10.939 [TestNG-tests-1-497] DEBUG io.netty.util.internal.PlatformDependent0.explicitNoUnsafeCause0 - -Dio.netty.noUnsafe: false
+2025-05-13 13:42:10.940 [TestNG-tests-1-1001] DEBUG io.netty.util.internal.PlatformDependent0.javaVersion0 - Java version: 8
+2025-05-13 13:42:10.941 [TestNG-tests-1-137] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.theUnsafe: available
+2025-05-13 13:42:10.941 [TestNG-tests-1-161] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.copyMemory: available
+2025-05-13 13:42:10.941 [TestNG-tests-1-193] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.storeFence: available
+2025-05-13 13:42:10.942 [TestNG-tests-1-236] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.Buffer.address: available
+2025-05-13 13:42:10.942 [TestNG-tests-1-308] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - direct buffer constructor: available
+2025-05-13 13:42:10.943 [TestNG-tests-1-386] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.Bits.unaligned: available, true
+2025-05-13 13:42:10.943 [TestNG-tests-1-460] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable prior to Java9
+2025-05-13 13:42:10.943 [TestNG-tests-1-483] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.DirectByteBuffer.<init>(long, {int,long}): available
+2025-05-13 13:42:10.943 [TestNG-tests-1-1159] DEBUG io.netty.util.internal.PlatformDependent.unsafeUnavailabilityCause0 - sun.misc.Unsafe: available
+2025-05-13 13:42:10.945 [TestNG-tests-1-1289] DEBUG io.netty.util.internal.PlatformDependent.tmpdir0 - -Dio.netty.tmpdir: C:\Users\LENOVO\AppData\Local\Temp (java.io.tmpdir)
+2025-05-13 13:42:10.945 [TestNG-tests-1-1368] DEBUG io.netty.util.internal.PlatformDependent.bitMode0 - -Dio.netty.bitMode: 64 (sun.arch.data.model)
+2025-05-13 13:42:10.945 [TestNG-tests-1-1119] DEBUG io.netty.util.internal.PlatformDependent.isWindows0 - Platform: Windows
+2025-05-13 13:42:10.946 [TestNG-tests-1-178] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.maxDirectMemory: 5659688960 bytes
+2025-05-13 13:42:10.946 [TestNG-tests-1-185] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.uninitializedArrayAllocationThreshold: -1
+2025-05-13 13:42:10.948 [TestNG-tests-1-92] DEBUG io.netty.util.internal.CleanerJava6.<clinit> - java.nio.ByteBuffer.cleaner(): available
+2025-05-13 13:42:10.948 [TestNG-tests-1-205] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.noPreferDirect: false
+2025-05-13 13:42:10.963 [TestNG-tests-1-1010] DEBUG io.netty.util.internal.PlatformDependent$Mpsc.<clinit> - org.jctools-core.MpscChunkedArrayQueue: available
+2025-05-13 13:42:10.999 [TestNG-tests-1-100] DEBUG io.netty.util.internal.InternalThreadLocalMap.<clinit> - -Dio.netty.threadLocalMap.stringBuilder.initialSize: 1024
+2025-05-13 13:42:10.999 [TestNG-tests-1-101] DEBUG io.netty.util.internal.InternalThreadLocalMap.<clinit> - -Dio.netty.threadLocalMap.stringBuilder.maxSize: 4096
+2025-05-13 13:42:11.466 [TestNG-tests-1-83] DEBUG io.netty.handler.ssl.JdkSslContext.<clinit> - Default protocols (JDK): [TLSv1.3, TLSv1.2] 
+2025-05-13 13:42:11.466 [TestNG-tests-1-84] DEBUG io.netty.handler.ssl.JdkSslContext.<clinit> - Default cipher suites (JDK): [TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA, TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA, TLS_RSA_WITH_AES_128_GCM_SHA256, TLS_RSA_WITH_AES_128_CBC_SHA, TLS_RSA_WITH_AES_256_CBC_SHA, TLS_AES_128_GCM_SHA256, TLS_AES_256_GCM_SHA384]
+2025-05-13 13:42:11.496 [TestNG-tests-1-53] DEBUG io.netty.util.concurrent.GlobalEventExecutor.<clinit> - -Dio.netty.globalEventExecutor.quietPeriodSeconds: 1
+2025-05-13 13:42:11.516 [TestNG-tests-1-44] DEBUG io.netty.channel.MultithreadEventLoopGroup.<clinit> - -Dio.netty.eventLoopThreads: 32
+2025-05-13 13:42:11.532 [TestNG-tests-1-110] DEBUG io.netty.channel.nio.NioEventLoop.<clinit> - -Dio.netty.noKeySetOptimization: false
+2025-05-13 13:42:11.532 [TestNG-tests-1-111] DEBUG io.netty.channel.nio.NioEventLoop.<clinit> - -Dio.netty.selectorAutoRebuildThreshold: 512
+2025-05-13 13:42:11.585 [TestNG-tests-1-157] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.numHeapArenas: 32
+2025-05-13 13:42:11.587 [TestNG-tests-1-158] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.numDirectArenas: 32
+2025-05-13 13:42:11.587 [TestNG-tests-1-160] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.pageSize: 8192
+2025-05-13 13:42:11.587 [TestNG-tests-1-165] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxOrder: 9
+2025-05-13 13:42:11.587 [TestNG-tests-1-169] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.chunkSize: 4194304
+2025-05-13 13:42:11.587 [TestNG-tests-1-170] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.smallCacheSize: 256
+2025-05-13 13:42:11.587 [TestNG-tests-1-171] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.normalCacheSize: 64
+2025-05-13 13:42:11.587 [TestNG-tests-1-172] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxCachedBufferCapacity: 32768
+2025-05-13 13:42:11.587 [TestNG-tests-1-173] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.cacheTrimInterval: 8192
+2025-05-13 13:42:11.587 [TestNG-tests-1-174] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.cacheTrimIntervalMillis: 0
+2025-05-13 13:42:11.587 [TestNG-tests-1-175] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.useCacheForAllThreads: false
+2025-05-13 13:42:11.587 [TestNG-tests-1-176] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxCachedByteBuffersPerChunk: 1023
+2025-05-13 13:42:11.599 [TestNG-tests-1-89] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.allocator.type: pooled
+2025-05-13 13:42:11.600 [TestNG-tests-1-98] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.threadLocalDirectBufferSize: 0
+2025-05-13 13:42:11.600 [TestNG-tests-1-101] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.maxThreadLocalCharBufferSize: 16384
+2025-05-13 13:42:11.967 [Forwarding newSession on session null to remote-79] DEBUG io.netty.channel.DefaultChannelId.<clinit> - -Dio.netty.processId: 14272 (auto-detected)
+2025-05-13 13:42:11.970 [Forwarding newSession on session null to remote-148] DEBUG io.netty.util.NetUtil.<clinit> - -Djava.net.preferIPv4Stack: false
+2025-05-13 13:42:11.971 [Forwarding newSession on session null to remote-149] DEBUG io.netty.util.NetUtil.<clinit> - -Djava.net.preferIPv6Addresses: false
+2025-05-13 13:42:12.271 [Forwarding newSession on session null to remote-145] DEBUG io.netty.util.NetUtilInitializations.determineLoopback - Loopback interface: lo (Software Loopback Interface 1, 127.0.0.1)
+2025-05-13 13:42:12.272 [Forwarding newSession on session null to remote-206] DEBUG io.netty.util.NetUtil$SoMaxConnAction.run - Failed to get SOMAXCONN from sysctl and file \proc\sys\net\core\somaxconn. Default: 200
+2025-05-13 13:42:12.297 [Forwarding newSession on session null to remote-101] DEBUG io.netty.channel.DefaultChannelId.<clinit> - -Dio.netty.machineId: a0:d3:65:ff:fe:98:84:d8 (auto-detected)
+2025-05-13 13:42:12.361 [AsyncHttpClient-1-2-63] DEBUG io.netty.buffer.AbstractByteBuf.<clinit> - -Dio.netty.buffer.checkAccessible: true
+2025-05-13 13:42:12.362 [AsyncHttpClient-1-2-64] DEBUG io.netty.buffer.AbstractByteBuf.<clinit> - -Dio.netty.buffer.checkBounds: true
+2025-05-13 13:42:12.362 [AsyncHttpClient-1-2-196] DEBUG io.netty.util.ResourceLeakDetectorFactory$DefaultResourceLeakDetectorFactory.newResourceLeakDetector - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@34b3a4d3
+2025-05-13 13:42:12.387 [AsyncHttpClient-1-2-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0xbd27fdc3, L:/127.0.0.1:54274 - R:localhost/127.0.0.1:38763]' for 'POST' to '/session'
+2025-05-13 13:42:12.404 [AsyncHttpClient-1-2-96] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.maxCapacityPerThread: 4096
+2025-05-13 13:42:12.404 [AsyncHttpClient-1-2-97] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.ratio: 8
+2025-05-13 13:42:12.404 [AsyncHttpClient-1-2-98] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.chunkSize: 32
+2025-05-13 13:42:12.406 [AsyncHttpClient-1-2-99] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.blocking: false
+2025-05-13 13:42:12.406 [AsyncHttpClient-1-2-100] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.batchFastThreadLocalOnly: true
+2025-05-13 13:42:13.271 [AsyncHttpClient-1-2-38] DEBUG io.netty.handler.codec.compression.Brotli.<clinit> - brotli4j not in the classpath; Brotli support will be unavailable.
+2025-05-13 13:42:13.272 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session HTTP/1.1
+User-Agent: selenium/4.13.0 (java windows)
+Content-Length: 254
+Content-Type: application/json; charset=utf-8
+host: localhost:38763
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 882
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 13:42:13.278 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:38763 for channel [id: 0xbd27fdc3, L:/127.0.0.1:54274 - R:localhost/127.0.0.1:38763]
+2025-05-13 13:42:13.371 [AsyncHttpClient-1-3-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0xa4d7d773, L:/127.0.0.1:54288 - R:localhost/127.0.0.1:54277]' for 'GET' to '/json/version'
+2025-05-13 13:42:13.372 [AsyncHttpClient-1-3-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /json/version HTTP/1.1
+User-Agent: selenium/4.13.0 (java windows)
+host: localhost:54277
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Security-Policy: frame-ancestors 'none'
+Content-Length: 422
+Content-Type: application/json; charset=UTF-8
+
+2025-05-13 13:42:13.372 [AsyncHttpClient-1-3-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:54277 for channel [id: 0xa4d7d773, L:/127.0.0.1:54288 - R:localhost/127.0.0.1:54277]
+2025-05-13 13:42:13.381 [TestNG-tests-1-214] DEBUG io.netty.util.internal.ThreadLocalRandom.newSeed - -Dio.netty.initialSeedUniquifier: 0xa58333a53333d2e9
+2025-05-13 13:42:13.385 [AsyncHttpClient-1-4-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0x6189647a, L:/127.0.0.1:54289 - R:localhost/127.0.0.1:54277]' for 'GET' to '/devtools/browser/8290bca2-c525-46d3-8b3e-71c7dd4cb4e0'
+2025-05-13 13:42:13.385 [AsyncHttpClient-1-4-105] DEBUG org.asynchttpclient.netty.handler.WebSocketHandler.handleRead - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /devtools/browser/8290bca2-c525-46d3-8b3e-71c7dd4cb4e0 HTTP/1.1
+upgrade: websocket
+connection: upgrade
+sec-websocket-key: rQaB9khK6A2Unk04anUDlw==
+sec-websocket-version: 13
+origin: http://localhost:54277
+host: localhost:54277
+accept: */*
+user-agent: AHC/2.1
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 101 WebSocket Protocol Handshake
+Upgrade: WebSocket
+Connection: Upgrade
+Sec-WebSocket-Accept: YsdobqiUj+5V8FyhuGbjJgbS8V8=
+
+2025-05-13 13:42:13.430 [TestNG-tests-1-100] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-13 13:42:13.430 [TestNG-tests-1-51] INFO  com.test.BaseTest.setUp - browseNumber:1
+
+2025-05-13 13:42:13.473 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-13 13:42:13.473 [TestNG-tests-1-56] INFO  com.test.BaseTest.setUp - threadId:25
+
+2025-05-13 13:42:13.473 [TestNG-tests-1-58] INFO  com.test.BaseTest.setUp - threadName:TestNG-tests-1
+
+2025-05-13 13:42:13.502 [TestNG-tests-1-30] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-13 13:42:13.502 [TestNG-tests-1-18] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-13 13:42:13.556 [TestNG-tests-1-44] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-05-13 13:42:13.560 [Forwarding screenshot on session 45a775d6b5a9ab76dec113502b5325d2 to remote-593] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.pollPooledChannel - Using pooled Channel '[id: 0xbd27fdc3, L:/127.0.0.1:54274 - R:localhost/127.0.0.1:38763]' for 'GET' to 'http://localhost:38763/session/45a775d6b5a9ab76dec113502b5325d2/screenshot'
+2025-05-13 13:42:13.560 [Forwarding screenshot on session 45a775d6b5a9ab76dec113502b5325d2 to remote-251] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.sendRequestWithOpenChannel - Using open Channel [id: 0xbd27fdc3, L:/127.0.0.1:54274 - R:localhost/127.0.0.1:38763] for GET '/session/45a775d6b5a9ab76dec113502b5325d2/screenshot'
+2025-05-13 13:42:13.624 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /session/45a775d6b5a9ab76dec113502b5325d2/screenshot HTTP/1.1
+Cache-Control: no-cache
+User-Agent: selenium/4.13.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:38763
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 5768
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 13:42:13.624 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:38763 for channel [id: 0xbd27fdc3, L:/127.0.0.1:54274 - R:localhost/127.0.0.1:38763]
+2025-05-13 13:42:13.641 [Driver Command Executor-593] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.pollPooledChannel - Using pooled Channel '[id: 0xbd27fdc3, L:/127.0.0.1:54274 - R:localhost/127.0.0.1:38763]' for 'DELETE' to 'http://localhost:38763/session/45a775d6b5a9ab76dec113502b5325d2'
+2025-05-13 13:42:13.642 [Driver Command Executor-251] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.sendRequestWithOpenChannel - Using open Channel [id: 0xbd27fdc3, L:/127.0.0.1:54274 - R:localhost/127.0.0.1:38763] for DELETE '/session/45a775d6b5a9ab76dec113502b5325d2'
+2025-05-13 13:42:13.643 [AsyncHttpClient-1-4-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0x6189647a, L:/127.0.0.1:54289 ! R:localhost/127.0.0.1:54277] with attribute DISCARD
+2025-05-13 13:42:13.669 [AsyncHttpClient-1-1-348] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.run - Entry count for : http://localhost:54277 : 1
+2025-05-13 13:42:13.711 [AsyncHttpClient-1-3-159] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.exceptionCaught - Unexpected I/O exception on channel [id: 0xa4d7d773, L:/127.0.0.1:54288 - R:localhost/127.0.0.1:54277]
+java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at sun.nio.ch.SocketDispatcher.read0(Native Method) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:43) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:223) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.read(IOUtil.java:192) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:378) ~[?:1.8.0_431]
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:254) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:357) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_431]
+2025-05-13 13:42:13.716 [AsyncHttpClient-1-3-315] DEBUG org.asynchttpclient.netty.channel.ChannelManager.closeChannel - Closing Channel [id: 0xa4d7d773, L:/127.0.0.1:54288 - R:localhost/127.0.0.1:54277] 
+2025-05-13 13:42:13.717 [AsyncHttpClient-1-3-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0xa4d7d773, L:/127.0.0.1:54288 ! R:localhost/127.0.0.1:54277] with attribute DISCARD
+2025-05-13 13:42:13.742 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+DELETE /session/45a775d6b5a9ab76dec113502b5325d2 HTTP/1.1
+User-Agent: selenium/4.13.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:38763
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 13:42:13.744 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:38763 for channel [id: 0xbd27fdc3, L:/127.0.0.1:54274 - R:localhost/127.0.0.1:38763]
+2025-05-13 13:42:13.782 [AsyncHttpClient-1-2-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0xbd27fdc3, L:/127.0.0.1:54274 ! R:localhost/127.0.0.1:38763] with attribute DISCARD
+2025-05-13 13:42:14.320 [TestNG-tests-1-204] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-13 13:42:14.321 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-13 13:42:14.347 [TestNG-tests-1-58] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-05-13 14:17:04.881 [TestNG-tests-1-24] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-13 14:17:04.914 [TestNG-tests-1-49] INFO  com.test.BaseTest.setUp - propertiesUrl:src/test/resources/config/config-test.properties
+
+2025-05-13 14:17:05.125 [TestNG-tests-1-63] DEBUG io.netty.util.internal.logging.InternalLoggerFactory.useSlf4JLoggerFactory - Using SLF4J as the default logging framework
+2025-05-13 14:17:05.134 [TestNG-tests-1-129] DEBUG io.netty.util.ResourceLeakDetector.<clinit> - -Dio.netty.leakDetection.level: simple
+2025-05-13 14:17:05.134 [TestNG-tests-1-130] DEBUG io.netty.util.ResourceLeakDetector.<clinit> - -Dio.netty.leakDetection.targetRecords: 4
+2025-05-13 14:17:05.141 [TestNG-tests-1-196] DEBUG io.netty.util.ResourceLeakDetectorFactory$DefaultResourceLeakDetectorFactory.newResourceLeakDetector - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@79637f1c
+2025-05-13 14:17:05.179 [TestNG-tests-1-497] DEBUG io.netty.util.internal.PlatformDependent0.explicitNoUnsafeCause0 - -Dio.netty.noUnsafe: false
+2025-05-13 14:17:05.179 [TestNG-tests-1-1001] DEBUG io.netty.util.internal.PlatformDependent0.javaVersion0 - Java version: 8
+2025-05-13 14:17:05.179 [TestNG-tests-1-137] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.theUnsafe: available
+2025-05-13 14:17:05.180 [TestNG-tests-1-161] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.copyMemory: available
+2025-05-13 14:17:05.180 [TestNG-tests-1-193] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.storeFence: available
+2025-05-13 14:17:05.181 [TestNG-tests-1-236] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.Buffer.address: available
+2025-05-13 14:17:05.181 [TestNG-tests-1-308] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - direct buffer constructor: available
+2025-05-13 14:17:05.182 [TestNG-tests-1-386] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.Bits.unaligned: available, true
+2025-05-13 14:17:05.182 [TestNG-tests-1-460] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable prior to Java9
+2025-05-13 14:17:05.182 [TestNG-tests-1-483] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.DirectByteBuffer.<init>(long, {int,long}): available
+2025-05-13 14:17:05.182 [TestNG-tests-1-1159] DEBUG io.netty.util.internal.PlatformDependent.unsafeUnavailabilityCause0 - sun.misc.Unsafe: available
+2025-05-13 14:17:05.183 [TestNG-tests-1-1289] DEBUG io.netty.util.internal.PlatformDependent.tmpdir0 - -Dio.netty.tmpdir: C:\Users\LENOVO\AppData\Local\Temp (java.io.tmpdir)
+2025-05-13 14:17:05.183 [TestNG-tests-1-1368] DEBUG io.netty.util.internal.PlatformDependent.bitMode0 - -Dio.netty.bitMode: 64 (sun.arch.data.model)
+2025-05-13 14:17:05.183 [TestNG-tests-1-1119] DEBUG io.netty.util.internal.PlatformDependent.isWindows0 - Platform: Windows
+2025-05-13 14:17:05.184 [TestNG-tests-1-178] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.maxDirectMemory: 5659688960 bytes
+2025-05-13 14:17:05.184 [TestNG-tests-1-185] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.uninitializedArrayAllocationThreshold: -1
+2025-05-13 14:17:05.186 [TestNG-tests-1-92] DEBUG io.netty.util.internal.CleanerJava6.<clinit> - java.nio.ByteBuffer.cleaner(): available
+2025-05-13 14:17:05.186 [TestNG-tests-1-205] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.noPreferDirect: false
+2025-05-13 14:17:05.212 [TestNG-tests-1-1010] DEBUG io.netty.util.internal.PlatformDependent$Mpsc.<clinit> - org.jctools-core.MpscChunkedArrayQueue: available
+2025-05-13 14:17:05.259 [TestNG-tests-1-100] DEBUG io.netty.util.internal.InternalThreadLocalMap.<clinit> - -Dio.netty.threadLocalMap.stringBuilder.initialSize: 1024
+2025-05-13 14:17:05.259 [TestNG-tests-1-101] DEBUG io.netty.util.internal.InternalThreadLocalMap.<clinit> - -Dio.netty.threadLocalMap.stringBuilder.maxSize: 4096
+2025-05-13 14:17:05.784 [TestNG-tests-1-83] DEBUG io.netty.handler.ssl.JdkSslContext.<clinit> - Default protocols (JDK): [TLSv1.3, TLSv1.2] 
+2025-05-13 14:17:05.784 [TestNG-tests-1-84] DEBUG io.netty.handler.ssl.JdkSslContext.<clinit> - Default cipher suites (JDK): [TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA, TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA, TLS_RSA_WITH_AES_128_GCM_SHA256, TLS_RSA_WITH_AES_128_CBC_SHA, TLS_RSA_WITH_AES_256_CBC_SHA, TLS_AES_128_GCM_SHA256, TLS_AES_256_GCM_SHA384]
+2025-05-13 14:17:05.816 [TestNG-tests-1-53] DEBUG io.netty.util.concurrent.GlobalEventExecutor.<clinit> - -Dio.netty.globalEventExecutor.quietPeriodSeconds: 1
+2025-05-13 14:17:05.839 [TestNG-tests-1-44] DEBUG io.netty.channel.MultithreadEventLoopGroup.<clinit> - -Dio.netty.eventLoopThreads: 32
+2025-05-13 14:17:05.850 [TestNG-tests-1-110] DEBUG io.netty.channel.nio.NioEventLoop.<clinit> - -Dio.netty.noKeySetOptimization: false
+2025-05-13 14:17:05.850 [TestNG-tests-1-111] DEBUG io.netty.channel.nio.NioEventLoop.<clinit> - -Dio.netty.selectorAutoRebuildThreshold: 512
+2025-05-13 14:17:05.901 [TestNG-tests-1-157] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.numHeapArenas: 32
+2025-05-13 14:17:05.901 [TestNG-tests-1-158] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.numDirectArenas: 32
+2025-05-13 14:17:05.902 [TestNG-tests-1-160] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.pageSize: 8192
+2025-05-13 14:17:05.902 [TestNG-tests-1-165] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxOrder: 9
+2025-05-13 14:17:05.902 [TestNG-tests-1-169] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.chunkSize: 4194304
+2025-05-13 14:17:05.902 [TestNG-tests-1-170] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.smallCacheSize: 256
+2025-05-13 14:17:05.902 [TestNG-tests-1-171] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.normalCacheSize: 64
+2025-05-13 14:17:05.902 [TestNG-tests-1-172] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxCachedBufferCapacity: 32768
+2025-05-13 14:17:05.902 [TestNG-tests-1-173] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.cacheTrimInterval: 8192
+2025-05-13 14:17:05.902 [TestNG-tests-1-174] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.cacheTrimIntervalMillis: 0
+2025-05-13 14:17:05.902 [TestNG-tests-1-175] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.useCacheForAllThreads: false
+2025-05-13 14:17:05.902 [TestNG-tests-1-176] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxCachedByteBuffersPerChunk: 1023
+2025-05-13 14:17:05.916 [TestNG-tests-1-89] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.allocator.type: pooled
+2025-05-13 14:17:05.917 [TestNG-tests-1-98] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.threadLocalDirectBufferSize: 0
+2025-05-13 14:17:05.917 [TestNG-tests-1-101] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.maxThreadLocalCharBufferSize: 16384
+2025-05-13 14:17:06.246 [Forwarding newSession on session null to remote-79] DEBUG io.netty.channel.DefaultChannelId.<clinit> - -Dio.netty.processId: 46340 (auto-detected)
+2025-05-13 14:17:06.248 [Forwarding newSession on session null to remote-148] DEBUG io.netty.util.NetUtil.<clinit> - -Djava.net.preferIPv4Stack: false
+2025-05-13 14:17:06.248 [Forwarding newSession on session null to remote-149] DEBUG io.netty.util.NetUtil.<clinit> - -Djava.net.preferIPv6Addresses: false
+2025-05-13 14:17:06.589 [Forwarding newSession on session null to remote-145] DEBUG io.netty.util.NetUtilInitializations.determineLoopback - Loopback interface: lo (Software Loopback Interface 1, 127.0.0.1)
+2025-05-13 14:17:06.590 [Forwarding newSession on session null to remote-206] DEBUG io.netty.util.NetUtil$SoMaxConnAction.run - Failed to get SOMAXCONN from sysctl and file \proc\sys\net\core\somaxconn. Default: 200
+2025-05-13 14:17:06.611 [Forwarding newSession on session null to remote-101] DEBUG io.netty.channel.DefaultChannelId.<clinit> - -Dio.netty.machineId: a0:d3:65:ff:fe:98:84:d8 (auto-detected)
+2025-05-13 14:17:06.669 [AsyncHttpClient-1-2-63] DEBUG io.netty.buffer.AbstractByteBuf.<clinit> - -Dio.netty.buffer.checkAccessible: true
+2025-05-13 14:17:06.670 [AsyncHttpClient-1-2-64] DEBUG io.netty.buffer.AbstractByteBuf.<clinit> - -Dio.netty.buffer.checkBounds: true
+2025-05-13 14:17:06.670 [AsyncHttpClient-1-2-196] DEBUG io.netty.util.ResourceLeakDetectorFactory$DefaultResourceLeakDetectorFactory.newResourceLeakDetector - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@37085111
+2025-05-13 14:17:06.693 [AsyncHttpClient-1-2-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0xbe57307f, L:/127.0.0.1:55479 - R:localhost/127.0.0.1:11376]' for 'POST' to '/session'
+2025-05-13 14:17:06.706 [AsyncHttpClient-1-2-96] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.maxCapacityPerThread: 4096
+2025-05-13 14:17:06.706 [AsyncHttpClient-1-2-97] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.ratio: 8
+2025-05-13 14:17:06.707 [AsyncHttpClient-1-2-98] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.chunkSize: 32
+2025-05-13 14:17:06.707 [AsyncHttpClient-1-2-99] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.blocking: false
+2025-05-13 14:17:06.707 [AsyncHttpClient-1-2-100] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.batchFastThreadLocalOnly: true
+2025-05-13 14:17:07.683 [AsyncHttpClient-1-2-38] DEBUG io.netty.handler.codec.compression.Brotli.<clinit> - brotli4j not in the classpath; Brotli support will be unavailable.
+2025-05-13 14:17:07.685 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session HTTP/1.1
+User-Agent: selenium/4.13.0 (java windows)
+Content-Length: 254
+Content-Type: application/json; charset=utf-8
+host: localhost:11376
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 883
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 14:17:07.691 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:11376 for channel [id: 0xbe57307f, L:/127.0.0.1:55479 - R:localhost/127.0.0.1:11376]
+2025-05-13 14:17:07.790 [AsyncHttpClient-1-3-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0x4061b43b, L:/127.0.0.1:55497 - R:localhost/127.0.0.1:55480]' for 'GET' to '/json/version'
+2025-05-13 14:17:07.791 [AsyncHttpClient-1-3-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /json/version HTTP/1.1
+User-Agent: selenium/4.13.0 (java windows)
+host: localhost:55480
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Security-Policy: frame-ancestors 'none'
+Content-Length: 422
+Content-Type: application/json; charset=UTF-8
+
+2025-05-13 14:17:07.791 [AsyncHttpClient-1-3-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:55480 for channel [id: 0x4061b43b, L:/127.0.0.1:55497 - R:localhost/127.0.0.1:55480]
+2025-05-13 14:17:07.799 [TestNG-tests-1-214] DEBUG io.netty.util.internal.ThreadLocalRandom.newSeed - -Dio.netty.initialSeedUniquifier: 0x066dc40d69b825ca
+2025-05-13 14:17:07.803 [AsyncHttpClient-1-4-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0x17653713, L:/127.0.0.1:55498 - R:localhost/127.0.0.1:55480]' for 'GET' to '/devtools/browser/3f616789-7536-4072-a884-da00dde9b5a6'
+2025-05-13 14:17:07.804 [AsyncHttpClient-1-4-105] DEBUG org.asynchttpclient.netty.handler.WebSocketHandler.handleRead - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /devtools/browser/3f616789-7536-4072-a884-da00dde9b5a6 HTTP/1.1
+upgrade: websocket
+connection: upgrade
+sec-websocket-key: VjnCbF+9vMlXyQ3YJvO5yg==
+sec-websocket-version: 13
+origin: http://localhost:55480
+host: localhost:55480
+accept: */*
+user-agent: AHC/2.1
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 101 WebSocket Protocol Handshake
+Upgrade: WebSocket
+Connection: Upgrade
+Sec-WebSocket-Accept: 9PYNmPwnF3yqJXZ57qlfxE3lIwc=
+
+2025-05-13 14:17:07.844 [TestNG-tests-1-100] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-13 14:17:07.844 [TestNG-tests-1-51] INFO  com.test.BaseTest.setUp - browseNumber:1
+
+2025-05-13 14:17:07.886 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-13 14:17:07.886 [TestNG-tests-1-56] INFO  com.test.BaseTest.setUp - threadId:25
+
+2025-05-13 14:17:07.886 [TestNG-tests-1-58] INFO  com.test.BaseTest.setUp - threadName:TestNG-tests-1
+
+2025-05-13 14:17:07.899 [TestNG-tests-1-30] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-13 14:17:07.917 [TestNG-tests-1-18] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-13 14:17:07.920 [TestNG-tests-1-44] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-05-13 14:17:07.922 [AsyncHttpClient-1-1-348] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.run - Entry count for : http://localhost:11376 : 1
+2025-05-13 14:17:07.922 [AsyncHttpClient-1-1-348] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.run - Entry count for : http://localhost:55480 : 1
+2025-05-13 14:17:07.923 [Forwarding screenshot on session 2fde9e9be73be062d93ec1cd652e770d to remote-593] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.pollPooledChannel - Using pooled Channel '[id: 0xbe57307f, L:/127.0.0.1:55479 - R:localhost/127.0.0.1:11376]' for 'GET' to 'http://localhost:11376/session/2fde9e9be73be062d93ec1cd652e770d/screenshot'
+2025-05-13 14:17:07.923 [Forwarding screenshot on session 2fde9e9be73be062d93ec1cd652e770d to remote-251] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.sendRequestWithOpenChannel - Using open Channel [id: 0xbe57307f, L:/127.0.0.1:55479 - R:localhost/127.0.0.1:11376] for GET '/session/2fde9e9be73be062d93ec1cd652e770d/screenshot'
+2025-05-13 14:17:08.024 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /session/2fde9e9be73be062d93ec1cd652e770d/screenshot HTTP/1.1
+Cache-Control: no-cache
+User-Agent: selenium/4.13.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:11376
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 5768
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 14:17:08.024 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:11376 for channel [id: 0xbe57307f, L:/127.0.0.1:55479 - R:localhost/127.0.0.1:11376]
+2025-05-13 14:17:08.109 [Driver Command Executor-593] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.pollPooledChannel - Using pooled Channel '[id: 0xbe57307f, L:/127.0.0.1:55479 - R:localhost/127.0.0.1:11376]' for 'DELETE' to 'http://localhost:11376/session/2fde9e9be73be062d93ec1cd652e770d'
+2025-05-13 14:17:08.109 [Driver Command Executor-251] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.sendRequestWithOpenChannel - Using open Channel [id: 0xbe57307f, L:/127.0.0.1:55479 - R:localhost/127.0.0.1:11376] for DELETE '/session/2fde9e9be73be062d93ec1cd652e770d'
+2025-05-13 14:17:08.161 [AsyncHttpClient-1-4-159] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.exceptionCaught - Unexpected I/O exception on channel [id: 0x17653713, L:/127.0.0.1:55498 - R:localhost/127.0.0.1:55480]
+java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at sun.nio.ch.SocketDispatcher.read0(Native Method) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:43) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:223) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.read(IOUtil.java:192) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:378) ~[?:1.8.0_431]
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:254) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:357) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_431]
+2025-05-13 14:17:08.162 [AsyncHttpClient-1-3-159] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.exceptionCaught - Unexpected I/O exception on channel [id: 0x4061b43b, L:/127.0.0.1:55497 - R:localhost/127.0.0.1:55480]
+java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at sun.nio.ch.SocketDispatcher.read0(Native Method) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:43) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:223) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.read(IOUtil.java:192) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:378) ~[?:1.8.0_431]
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:254) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:357) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_431]
+2025-05-13 14:17:08.166 [AsyncHttpClient-1-3-315] DEBUG org.asynchttpclient.netty.channel.ChannelManager.closeChannel - Closing Channel [id: 0x4061b43b, L:/127.0.0.1:55497 - R:localhost/127.0.0.1:55480] 
+2025-05-13 14:17:08.167 [AsyncHttpClient-1-4-187] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.exceptionCaught - Trying to recover from dead Channel: [id: 0x17653713, L:/127.0.0.1:55498 - R:localhost/127.0.0.1:55480]
+2025-05-13 14:17:08.167 [AsyncHttpClient-1-4-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0x17653713, L:/127.0.0.1:55498 ! R:localhost/127.0.0.1:55480] with attribute NettyResponseFuture{currentRetry=0,
+	isDone=1,
+	isCancelled=0,
+	asyncHandler=org.asynchttpclient.ws.WebSocketUpgradeHandler@295a2dc9,
+	nettyRequest=org.asynchttpclient.netty.request.NettyRequest@7b8b4c18,
+	future=java.util.concurrent.CompletableFuture@5bba0a00[Completed normally],
+	uri=ws://localhost:55480/devtools/browser/3f616789-7536-4072-a884-da00dde9b5a6,
+	keepAlive=true,
+	redirectCount=0,
+	timeoutsHolder=null,
+	inAuth=0,
+	touch=1747120628166}
+2025-05-13 14:17:08.168 [AsyncHttpClient-1-4-315] DEBUG org.asynchttpclient.netty.channel.ChannelManager.closeChannel - Closing Channel [id: 0x17653713, L:/127.0.0.1:55498 ! R:localhost/127.0.0.1:55480] 
+2025-05-13 14:17:08.168 [AsyncHttpClient-1-3-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0x4061b43b, L:/127.0.0.1:55497 ! R:localhost/127.0.0.1:55480] with attribute DISCARD
+2025-05-13 14:17:08.229 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+DELETE /session/2fde9e9be73be062d93ec1cd652e770d HTTP/1.1
+User-Agent: selenium/4.13.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:11376
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 14:17:08.230 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:11376 for channel [id: 0xbe57307f, L:/127.0.0.1:55479 - R:localhost/127.0.0.1:11376]
+2025-05-13 14:17:08.283 [AsyncHttpClient-1-2-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0xbe57307f, L:/127.0.0.1:55479 ! R:localhost/127.0.0.1:11376] with attribute DISCARD
+2025-05-13 14:17:08.807 [TestNG-tests-1-204] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-13 14:17:08.809 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-13 14:17:08.840 [TestNG-tests-1-58] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-05-13 19:05:26.714 [TestNG-tests-1-24] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-13 19:05:26.744 [TestNG-tests-1-49] INFO  com.test.BaseTest.setUp - propertiesUrl:src/test/resources/config/config-test.properties
+
+2025-05-13 19:05:26.993 [TestNG-tests-1-63] DEBUG io.netty.util.internal.logging.InternalLoggerFactory.useSlf4JLoggerFactory - Using SLF4J as the default logging framework
+2025-05-13 19:05:27.003 [TestNG-tests-1-129] DEBUG io.netty.util.ResourceLeakDetector.<clinit> - -Dio.netty.leakDetection.level: simple
+2025-05-13 19:05:27.003 [TestNG-tests-1-130] DEBUG io.netty.util.ResourceLeakDetector.<clinit> - -Dio.netty.leakDetection.targetRecords: 4
+2025-05-13 19:05:27.009 [TestNG-tests-1-196] DEBUG io.netty.util.ResourceLeakDetectorFactory$DefaultResourceLeakDetectorFactory.newResourceLeakDetector - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@596d57f2
+2025-05-13 19:05:27.048 [TestNG-tests-1-497] DEBUG io.netty.util.internal.PlatformDependent0.explicitNoUnsafeCause0 - -Dio.netty.noUnsafe: false
+2025-05-13 19:05:27.049 [TestNG-tests-1-1001] DEBUG io.netty.util.internal.PlatformDependent0.javaVersion0 - Java version: 8
+2025-05-13 19:05:27.050 [TestNG-tests-1-137] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.theUnsafe: available
+2025-05-13 19:05:27.052 [TestNG-tests-1-161] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.copyMemory: available
+2025-05-13 19:05:27.052 [TestNG-tests-1-193] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - sun.misc.Unsafe.storeFence: available
+2025-05-13 19:05:27.053 [TestNG-tests-1-236] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.Buffer.address: available
+2025-05-13 19:05:27.053 [TestNG-tests-1-308] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - direct buffer constructor: available
+2025-05-13 19:05:27.054 [TestNG-tests-1-386] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.Bits.unaligned: available, true
+2025-05-13 19:05:27.054 [TestNG-tests-1-460] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - jdk.internal.misc.Unsafe.allocateUninitializedArray(int): unavailable prior to Java9
+2025-05-13 19:05:27.054 [TestNG-tests-1-483] DEBUG io.netty.util.internal.PlatformDependent0.<clinit> - java.nio.DirectByteBuffer.<init>(long, {int,long}): available
+2025-05-13 19:05:27.054 [TestNG-tests-1-1159] DEBUG io.netty.util.internal.PlatformDependent.unsafeUnavailabilityCause0 - sun.misc.Unsafe: available
+2025-05-13 19:05:27.055 [TestNG-tests-1-1289] DEBUG io.netty.util.internal.PlatformDependent.tmpdir0 - -Dio.netty.tmpdir: C:\Users\LENOVO\AppData\Local\Temp (java.io.tmpdir)
+2025-05-13 19:05:27.056 [TestNG-tests-1-1368] DEBUG io.netty.util.internal.PlatformDependent.bitMode0 - -Dio.netty.bitMode: 64 (sun.arch.data.model)
+2025-05-13 19:05:27.056 [TestNG-tests-1-1119] DEBUG io.netty.util.internal.PlatformDependent.isWindows0 - Platform: Windows
+2025-05-13 19:05:27.057 [TestNG-tests-1-178] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.maxDirectMemory: 5659688960 bytes
+2025-05-13 19:05:27.057 [TestNG-tests-1-185] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.uninitializedArrayAllocationThreshold: -1
+2025-05-13 19:05:27.059 [TestNG-tests-1-92] DEBUG io.netty.util.internal.CleanerJava6.<clinit> - java.nio.ByteBuffer.cleaner(): available
+2025-05-13 19:05:27.059 [TestNG-tests-1-205] DEBUG io.netty.util.internal.PlatformDependent.<clinit> - -Dio.netty.noPreferDirect: false
+2025-05-13 19:05:27.077 [TestNG-tests-1-1010] DEBUG io.netty.util.internal.PlatformDependent$Mpsc.<clinit> - org.jctools-core.MpscChunkedArrayQueue: available
+2025-05-13 19:05:27.117 [TestNG-tests-1-100] DEBUG io.netty.util.internal.InternalThreadLocalMap.<clinit> - -Dio.netty.threadLocalMap.stringBuilder.initialSize: 1024
+2025-05-13 19:05:27.117 [TestNG-tests-1-101] DEBUG io.netty.util.internal.InternalThreadLocalMap.<clinit> - -Dio.netty.threadLocalMap.stringBuilder.maxSize: 4096
+2025-05-13 19:05:27.623 [TestNG-tests-1-83] DEBUG io.netty.handler.ssl.JdkSslContext.<clinit> - Default protocols (JDK): [TLSv1.3, TLSv1.2] 
+2025-05-13 19:05:27.624 [TestNG-tests-1-84] DEBUG io.netty.handler.ssl.JdkSslContext.<clinit> - Default cipher suites (JDK): [TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA, TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA, TLS_RSA_WITH_AES_128_GCM_SHA256, TLS_RSA_WITH_AES_128_CBC_SHA, TLS_RSA_WITH_AES_256_CBC_SHA, TLS_AES_128_GCM_SHA256, TLS_AES_256_GCM_SHA384]
+2025-05-13 19:05:27.657 [TestNG-tests-1-53] DEBUG io.netty.util.concurrent.GlobalEventExecutor.<clinit> - -Dio.netty.globalEventExecutor.quietPeriodSeconds: 1
+2025-05-13 19:05:27.689 [TestNG-tests-1-44] DEBUG io.netty.channel.MultithreadEventLoopGroup.<clinit> - -Dio.netty.eventLoopThreads: 32
+2025-05-13 19:05:27.705 [TestNG-tests-1-110] DEBUG io.netty.channel.nio.NioEventLoop.<clinit> - -Dio.netty.noKeySetOptimization: false
+2025-05-13 19:05:27.705 [TestNG-tests-1-111] DEBUG io.netty.channel.nio.NioEventLoop.<clinit> - -Dio.netty.selectorAutoRebuildThreshold: 512
+2025-05-13 19:05:27.764 [TestNG-tests-1-157] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.numHeapArenas: 32
+2025-05-13 19:05:27.764 [TestNG-tests-1-158] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.numDirectArenas: 32
+2025-05-13 19:05:27.764 [TestNG-tests-1-160] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.pageSize: 8192
+2025-05-13 19:05:27.764 [TestNG-tests-1-165] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxOrder: 9
+2025-05-13 19:05:27.764 [TestNG-tests-1-169] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.chunkSize: 4194304
+2025-05-13 19:05:27.765 [TestNG-tests-1-170] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.smallCacheSize: 256
+2025-05-13 19:05:27.765 [TestNG-tests-1-171] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.normalCacheSize: 64
+2025-05-13 19:05:27.765 [TestNG-tests-1-172] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxCachedBufferCapacity: 32768
+2025-05-13 19:05:27.765 [TestNG-tests-1-173] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.cacheTrimInterval: 8192
+2025-05-13 19:05:27.765 [TestNG-tests-1-174] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.cacheTrimIntervalMillis: 0
+2025-05-13 19:05:27.765 [TestNG-tests-1-175] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.useCacheForAllThreads: false
+2025-05-13 19:05:27.765 [TestNG-tests-1-176] DEBUG io.netty.buffer.PooledByteBufAllocator.<clinit> - -Dio.netty.allocator.maxCachedByteBuffersPerChunk: 1023
+2025-05-13 19:05:27.777 [TestNG-tests-1-89] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.allocator.type: pooled
+2025-05-13 19:05:27.777 [TestNG-tests-1-98] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.threadLocalDirectBufferSize: 0
+2025-05-13 19:05:27.777 [TestNG-tests-1-101] DEBUG io.netty.buffer.ByteBufUtil.<clinit> - -Dio.netty.maxThreadLocalCharBufferSize: 16384
+2025-05-13 19:05:28.151 [Forwarding newSession on session null to remote-79] DEBUG io.netty.channel.DefaultChannelId.<clinit> - -Dio.netty.processId: 10172 (auto-detected)
+2025-05-13 19:05:28.154 [Forwarding newSession on session null to remote-148] DEBUG io.netty.util.NetUtil.<clinit> - -Djava.net.preferIPv4Stack: false
+2025-05-13 19:05:28.154 [Forwarding newSession on session null to remote-149] DEBUG io.netty.util.NetUtil.<clinit> - -Djava.net.preferIPv6Addresses: false
+2025-05-13 19:05:28.438 [Forwarding newSession on session null to remote-145] DEBUG io.netty.util.NetUtilInitializations.determineLoopback - Loopback interface: lo (Software Loopback Interface 1, 127.0.0.1)
+2025-05-13 19:05:28.439 [Forwarding newSession on session null to remote-206] DEBUG io.netty.util.NetUtil$SoMaxConnAction.run - Failed to get SOMAXCONN from sysctl and file \proc\sys\net\core\somaxconn. Default: 200
+2025-05-13 19:05:28.527 [Forwarding newSession on session null to remote-101] DEBUG io.netty.channel.DefaultChannelId.<clinit> - -Dio.netty.machineId: a0:d3:65:ff:fe:98:84:d8 (auto-detected)
+2025-05-13 19:05:28.596 [AsyncHttpClient-1-2-63] DEBUG io.netty.buffer.AbstractByteBuf.<clinit> - -Dio.netty.buffer.checkAccessible: true
+2025-05-13 19:05:28.596 [AsyncHttpClient-1-2-64] DEBUG io.netty.buffer.AbstractByteBuf.<clinit> - -Dio.netty.buffer.checkBounds: true
+2025-05-13 19:05:28.596 [AsyncHttpClient-1-2-196] DEBUG io.netty.util.ResourceLeakDetectorFactory$DefaultResourceLeakDetectorFactory.newResourceLeakDetector - Loaded default ResourceLeakDetector: io.netty.util.ResourceLeakDetector@12d16063
+2025-05-13 19:05:28.622 [AsyncHttpClient-1-2-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0x4ca805bc, L:/127.0.0.1:62681 - R:localhost/127.0.0.1:2478]' for 'POST' to '/session'
+2025-05-13 19:05:28.637 [AsyncHttpClient-1-2-96] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.maxCapacityPerThread: 4096
+2025-05-13 19:05:28.638 [AsyncHttpClient-1-2-97] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.ratio: 8
+2025-05-13 19:05:28.638 [AsyncHttpClient-1-2-98] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.chunkSize: 32
+2025-05-13 19:05:28.638 [AsyncHttpClient-1-2-99] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.blocking: false
+2025-05-13 19:05:28.638 [AsyncHttpClient-1-2-100] DEBUG io.netty.util.Recycler.<clinit> - -Dio.netty.recycler.batchFastThreadLocalOnly: true
+2025-05-13 19:05:29.834 [AsyncHttpClient-1-2-38] DEBUG io.netty.handler.codec.compression.Brotli.<clinit> - brotli4j not in the classpath; Brotli support will be unavailable.
+2025-05-13 19:05:29.839 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultHttpRequest(decodeResult: success, version: HTTP/1.1)
+POST /session HTTP/1.1
+User-Agent: selenium/4.13.0 (java windows)
+Content-Length: 254
+Content-Type: application/json; charset=utf-8
+host: localhost:2478
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 883
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 19:05:29.852 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:2478 for channel [id: 0x4ca805bc, L:/127.0.0.1:62681 - R:localhost/127.0.0.1:2478]
+2025-05-13 19:05:29.973 [AsyncHttpClient-1-3-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0xbf56036e, L:/127.0.0.1:62699 - R:localhost/127.0.0.1:62682]' for 'GET' to '/json/version'
+2025-05-13 19:05:29.974 [AsyncHttpClient-1-3-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /json/version HTTP/1.1
+User-Agent: selenium/4.13.0 (java windows)
+host: localhost:62682
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Security-Policy: frame-ancestors 'none'
+Content-Length: 422
+Content-Type: application/json; charset=UTF-8
+
+2025-05-13 19:05:29.974 [AsyncHttpClient-1-3-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:62682 for channel [id: 0xbf56036e, L:/127.0.0.1:62699 - R:localhost/127.0.0.1:62682]
+2025-05-13 19:05:29.984 [TestNG-tests-1-214] DEBUG io.netty.util.internal.ThreadLocalRandom.newSeed - -Dio.netty.initialSeedUniquifier: 0xb6d500ed8d14a7d9
+2025-05-13 19:05:29.989 [AsyncHttpClient-1-4-73] DEBUG org.asynchttpclient.netty.channel.NettyConnectListener.writeRequest - Using new Channel '[id: 0x09276efb, L:/127.0.0.1:62700 - R:localhost/127.0.0.1:62682]' for 'GET' to '/devtools/browser/e46827cf-8142-4cbf-b51c-ac3db62bcc6b'
+2025-05-13 19:05:29.991 [AsyncHttpClient-1-4-105] DEBUG org.asynchttpclient.netty.handler.WebSocketHandler.handleRead - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /devtools/browser/e46827cf-8142-4cbf-b51c-ac3db62bcc6b HTTP/1.1
+upgrade: websocket
+connection: upgrade
+sec-websocket-key: RWPD+bk4o16kWDUZLkBv3w==
+sec-websocket-version: 13
+origin: http://localhost:62682
+host: localhost:62682
+accept: */*
+user-agent: AHC/2.1
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 101 WebSocket Protocol Handshake
+Upgrade: WebSocket
+Connection: Upgrade
+Sec-WebSocket-Accept: h0A9S6slbn56nLfh6xQr0OLQUrk=
+
+2025-05-13 19:05:30.049 [TestNG-tests-1-100] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-13 19:05:30.049 [TestNG-tests-1-51] INFO  com.test.BaseTest.setUp - browseNumber:1
+
+2025-05-13 19:05:30.103 [TestNG-tests-1-90] INFO  com.vty.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-13 19:05:30.103 [TestNG-tests-1-56] INFO  com.test.BaseTest.setUp - threadId:25
+
+2025-05-13 19:05:30.103 [TestNG-tests-1-58] INFO  com.test.BaseTest.setUp - threadName:TestNG-tests-1
+
+2025-05-13 19:05:30.114 [TestNG-tests-1-30] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-13 19:05:30.138 [TestNG-tests-1-18] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-13 19:05:30.140 [TestNG-tests-1-44] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+java.lang.NullPointerException========
+2025-05-13 19:05:30.144 [Forwarding screenshot on session 0837930229c3c336313c6e367803f87c to remote-593] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.pollPooledChannel - Using pooled Channel '[id: 0x4ca805bc, L:/127.0.0.1:62681 - R:localhost/127.0.0.1:2478]' for 'GET' to 'http://localhost:2478/session/0837930229c3c336313c6e367803f87c/screenshot'
+2025-05-13 19:05:30.144 [Forwarding screenshot on session 0837930229c3c336313c6e367803f87c to remote-251] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.sendRequestWithOpenChannel - Using open Channel [id: 0x4ca805bc, L:/127.0.0.1:62681 - R:localhost/127.0.0.1:2478] for GET '/session/0837930229c3c336313c6e367803f87c/screenshot'
+2025-05-13 19:05:30.203 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+GET /session/0837930229c3c336313c6e367803f87c/screenshot HTTP/1.1
+Cache-Control: no-cache
+User-Agent: selenium/4.13.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:2478
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 5768
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 19:05:30.204 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:2478 for channel [id: 0x4ca805bc, L:/127.0.0.1:62681 - R:localhost/127.0.0.1:2478]
+2025-05-13 19:05:30.281 [Driver Command Executor-593] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.pollPooledChannel - Using pooled Channel '[id: 0x4ca805bc, L:/127.0.0.1:62681 - R:localhost/127.0.0.1:2478]' for 'DELETE' to 'http://localhost:2478/session/0837930229c3c336313c6e367803f87c'
+2025-05-13 19:05:30.282 [Driver Command Executor-251] DEBUG org.asynchttpclient.netty.request.NettyRequestSender.sendRequestWithOpenChannel - Using open Channel [id: 0x4ca805bc, L:/127.0.0.1:62681 - R:localhost/127.0.0.1:2478] for DELETE '/session/0837930229c3c336313c6e367803f87c'
+2025-05-13 19:05:30.284 [AsyncHttpClient-1-4-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0x09276efb, L:/127.0.0.1:62700 ! R:localhost/127.0.0.1:62682] with attribute DISCARD
+2025-05-13 19:05:30.333 [AsyncHttpClient-1-3-159] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.exceptionCaught - Unexpected I/O exception on channel [id: 0xbf56036e, L:/127.0.0.1:62699 - R:localhost/127.0.0.1:62682]
+java.io.IOException: 远程主机强迫关闭了一个现有的连接。
+	at sun.nio.ch.SocketDispatcher.read0(Native Method) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:43) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:223) ~[?:1.8.0_431]
+	at sun.nio.ch.IOUtil.read(IOUtil.java:192) ~[?:1.8.0_431]
+	at sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:378) ~[?:1.8.0_431]
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:254) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132) ~[netty-buffer-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:357) ~[netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562) [netty-transport-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) [netty-common-4.1.96.Final.jar:4.1.96.Final]
+	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_431]
+2025-05-13 19:05:30.339 [AsyncHttpClient-1-3-315] DEBUG org.asynchttpclient.netty.channel.ChannelManager.closeChannel - Closing Channel [id: 0xbf56036e, L:/127.0.0.1:62699 - R:localhost/127.0.0.1:62682] 
+2025-05-13 19:05:30.340 [AsyncHttpClient-1-3-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0xbf56036e, L:/127.0.0.1:62699 ! R:localhost/127.0.0.1:62682] with attribute DISCARD
+2025-05-13 19:05:30.347 [AsyncHttpClient-1-2-70] DEBUG org.asynchttpclient.netty.handler.HttpHandler.handleHttpResponse - 
+
+Request DefaultFullHttpRequest(decodeResult: success, version: HTTP/1.1, content: EmptyByteBufBE)
+DELETE /session/0837930229c3c336313c6e367803f87c HTTP/1.1
+User-Agent: selenium/4.13.0 (java windows)
+Content-Type: application/json; charset=utf-8
+host: localhost:2478
+accept: */*
+
+Response DefaultHttpResponse(decodeResult: success, version: HTTP/1.1)
+HTTP/1.1 200 OK
+Content-Length: 14
+Content-Type: application/json; charset=utf-8
+cache-control: no-cache
+
+2025-05-13 19:05:30.348 [AsyncHttpClient-1-2-270] DEBUG org.asynchttpclient.netty.channel.ChannelManager.tryToOfferChannelToPool - Adding key: http://localhost:2478 for channel [id: 0x4ca805bc, L:/127.0.0.1:62681 - R:localhost/127.0.0.1:2478]
+2025-05-13 19:05:30.462 [AsyncHttpClient-1-2-126] DEBUG org.asynchttpclient.netty.handler.AsyncHttpClientHandler.channelInactive - Channel Closed: [id: 0x4ca805bc, L:/127.0.0.1:62681 ! R:localhost/127.0.0.1:2478] with attribute DISCARD
+2025-05-13 19:05:30.908 [AsyncHttpClient-1-1-348] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.run - Entry count for : http://localhost:62682 : 1
+2025-05-13 19:05:30.909 [AsyncHttpClient-1-1-348] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.run - Entry count for : http://localhost:2478 : 1
+2025-05-13 19:05:30.911 [AsyncHttpClient-1-1-302] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.expiredChannels - Adding Candidate expired Channel [id: 0xbf56036e, L:/127.0.0.1:62699 ! R:localhost/127.0.0.1:62682] isIdleTimeoutExpired=false isRemotelyClosed=true isTtlExpired=false
+2025-05-13 19:05:30.911 [AsyncHttpClient-1-1-321] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.closeChannels - Closing Idle Channel [id: 0xbf56036e, L:/127.0.0.1:62699 ! R:localhost/127.0.0.1:62682]
+2025-05-13 19:05:30.911 [AsyncHttpClient-1-1-302] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.expiredChannels - Adding Candidate expired Channel [id: 0x4ca805bc, L:/127.0.0.1:62681 ! R:localhost/127.0.0.1:2478] isIdleTimeoutExpired=false isRemotelyClosed=true isTtlExpired=false
+2025-05-13 19:05:30.911 [AsyncHttpClient-1-1-321] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.closeChannels - Closing Idle Channel [id: 0x4ca805bc, L:/127.0.0.1:62681 ! R:localhost/127.0.0.1:2478]
+2025-05-13 19:05:30.911 [AsyncHttpClient-1-1-374] DEBUG org.asynchttpclient.netty.channel.DefaultChannelPool$IdleChannelDetector.run - Closed 2 connections out of 2 in 2 ms
+2025-05-13 19:05:30.986 [TestNG-tests-1-204] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-13 19:05:30.987 [TestNG-tests-1-118] INFO  com.vty.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-13 19:05:31.003 [TestNG-tests-1-58] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
