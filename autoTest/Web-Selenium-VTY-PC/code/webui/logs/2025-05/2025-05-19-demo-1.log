@@ -1,0 +1,43 @@
+2025-05-19 13:59:21.299 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-19 13:59:23.857 [TestNG-tests-1-75] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-19 13:59:24.069 [TestNG-tests-1-90] INFO  com.vtyTest.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-19 13:59:24.626 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-19 13:59:24.626 [TestNG-tests-1-20] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-19 13:59:29.333 [TestNG-tests-1-45] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-05-19 13:59:32.220 [TestNG-tests-1-28] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-05-19 13:59:32.796 [TestNG-tests-1-40] INFO  com.test.commonObject.LoginObject.login - 开始进入滑块验证码操作窗口
+2025-05-19 13:59:48.254 [TestNG-tests-1-42] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-05-19 13:59:48.254 [TestNG-tests-1-101] INFO  com.test.pageObject.vtyPCLoginPageObject.SliderCaptcha - 登录操作已完成准备进行登录正确性验证
+2025-05-19 13:59:48.254 [TestNG-tests-1-48] INFO  com.test.commonObject.LoginObject.loginedADClosed - 登錄成功後ad廣告再次開始操作PC 广告窗口关闭start
+2025-05-19 13:59:53.392 [TestNG-tests-1-52] INFO  com.test.commonObject.LoginObject.loginedADClosed - 登錄成功後再次操作PC 广告窗口关闭成功
+2025-05-19 13:59:53.441 [TestNG-tests-1-62] INFO  com.test.commonObject.LoginObject.validLogin - 当前登录用户名正确为：
+2025-05-19 13:59:53.442 [TestNG-tests-1-63] INFO  com.test.commonObject.LoginObject.validLogin - 用户autotest1597登录成功
+2025-05-19 13:59:54.263 [TestNG-tests-1-75] INFO  com.test.commonObject.LoginObject.userLogOut - pc用户登录场景测试完成，用户autotest1597退出成功
+2025-05-19 13:59:54.391 [TestNG-tests-1-35] INFO  com.test.testListener.TestLogListener.onTestSuccess - ========com.test.testCases.vtyPCLoginTest.userLogin测试通过========
+2025-05-19 13:59:55.378 [TestNG-tests-1-155] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-19 13:59:55.448 [TestNG-tests-1-118] INFO  com.vtyTest.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-19 13:59:55.525 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-05-19 14:58:36.937 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-19 14:58:39.310 [TestNG-tests-1-75] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-19 14:58:39.494 [TestNG-tests-1-90] INFO  com.vtyTest.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-19 14:58:39.756 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-19 14:58:39.758 [TestNG-tests-1-20] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-19 14:58:44.558 [TestNG-tests-1-45] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-05-19 14:58:49.689 [TestNG-tests-1-28] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-05-19 14:58:50.278 [TestNG-tests-1-40] INFO  com.test.commonObject.LoginObject.login - 开始进入滑块验证码操作窗口
+2025-05-19 14:59:05.681 [TestNG-tests-1-42] INFO  com.test.commonObject.LoginObject.login - PC 登录操作成功完成
+2025-05-19 14:59:05.681 [TestNG-tests-1-101] INFO  com.test.pageObject.vtyPCLoginPageObject.SliderCaptcha - 登录操作已完成准备进行登录正确性验证
+2025-05-19 14:59:05.681 [TestNG-tests-1-48] INFO  com.test.commonObject.LoginObject.loginedADClosed - 登錄成功後ad廣告再次開始操作PC 广告窗口关闭start
+2025-05-19 14:59:10.856 [TestNG-tests-1-52] INFO  com.test.commonObject.LoginObject.loginedADClosed - 登錄成功後再次操作PC 广告窗口关闭成功
+2025-05-19 14:59:10.908 [TestNG-tests-1-62] INFO  com.test.commonObject.LoginObject.validLogin - 当前登录用户名正确为：
+2025-05-19 14:59:10.908 [TestNG-tests-1-63] INFO  com.test.commonObject.LoginObject.validLogin - 用户autotest1597登录成功
+2025-05-19 14:59:11.142 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+redis.clients.jedis.exceptions.JedisMovedDataException: MOVED 165 10.20.0.58:6379========
+2025-05-19 14:59:11.676 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyBetPCTest.userLogined测试开始========
+2025-05-19 14:59:11.677 [TestNG-tests-1-21] INFO  com.test.commonObject.LoginedObject.openLoginedPage - PC 首页打开访问成功
+2025-05-19 14:59:12.321 [TestNG-tests-1-45] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-05-19 14:59:22.887 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyBetPCTest.userLogined测试失败,失败原因如下：
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: //button[contains(.,'登录')] (tried for 8 second(s) with 500 milliseconds interval)========
+2025-05-19 14:59:24.300 [TestNG-tests-1-155] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-19 14:59:24.373 [TestNG-tests-1-118] INFO  com.vtyTest.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-19 14:59:24.427 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================

@@ -1,40 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results skipped="0" failed="2" ignored="2" total="4" passed="0">
+<testng-results skipped="0" failed="1" ignored="4" total="7" passed="2">
   <reporter-output>
   </reporter-output>
-  <suite name="All Test Suite" duration-ms="47445" started-at="2025-05-19T07:58:36Z" finished-at="2025-05-19T07:59:24Z">
+  <suite name="All Test Suite" duration-ms="65056" started-at="2025-05-20T09:56:39Z" finished-at="2025-05-20T09:57:45Z">
     <groups>
-      <group name="vtyBet">
-        <method signature="vtyBetPCTest.userLogined()[pri:0, instance:com.test.testCases.vtyBetPCTest@b9d018b]" name="userLogined" class="com.test.testCases.vtyBetPCTest"/>
-      </group> <!-- vtyBet -->
+      <group name="vtyPCLogined">
+        <method signature="vtyPCLoginedTest.userLogined()[pri:0, instance:com.test.testCases.vtyPCLoginedTest@1de4285e]" name="userLogined" class="com.test.testCases.vtyPCLoginedTest"/>
+      </group> <!-- vtyPCLogined -->
+      <group name="vtyPCBet">
+        <method signature="vtyBetPCTest.vtyBetSingle()[pri:0, instance:com.test.testCases.vtyBetPCTest@1378eea2]" name="vtyBetSingle" class="com.test.testCases.vtyBetPCTest"/>
+      </group> <!-- vtyPCBet -->
       <group name="vtyPCLogin">
-        <method signature="vtyPCLoginTest.userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@7bdf61ad]" name="userLogin" class="com.test.testCases.vtyPCLoginTest"/>
+        <method signature="vtyPCLoginTest.userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@7499eac7]" name="userLogin" class="com.test.testCases.vtyPCLoginTest"/>
       </group> <!-- vtyPCLogin -->
     </groups>
-    <test name="vtyTest" duration-ms="47445" started-at="2025-05-19T07:58:36Z" finished-at="2025-05-19T07:59:24Z">
+    <test name="vtyTest" duration-ms="65056" started-at="2025-05-20T09:56:39Z" finished-at="2025-05-20T09:57:45Z">
       <class name="com.test.testCases.vtyBetPCTest">
-        <test-method status="PASS" signature="beforeClassInit()[pri:0, instance:com.test.testCases.vtyBetPCTest@b9d018b]" name="beforeClassInit" is-config="true" duration-ms="38" started-at="2025-05-19T07:59:11Z" finished-at="2025-05-19T07:59:11Z">
+        <test-method status="PASS" signature="beforeClassInit()[pri:0, instance:com.test.testCases.vtyBetPCTest@1378eea2]" name="beforeClassInit" is-config="true" duration-ms="37" started-at="2025-05-20T09:57:33Z" finished-at="2025-05-20T09:57:33Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeClassInit -->
-        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyBetPCTest@b9d018b]" name="setValue" is-config="true" duration-ms="0" started-at="2025-05-19T07:59:11Z" finished-at="2025-05-19T07:59:11Z">
+        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyBetPCTest@1378eea2]" name="setValue" is-config="true" duration-ms="1" started-at="2025-05-20T09:57:33Z" finished-at="2025-05-20T09:57:33Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setValue -->
-        <test-method status="FAIL" signature="userLogined()[pri:0, instance:com.test.testCases.vtyBetPCTest@b9d018b]" name="userLogined" duration-ms="11201" started-at="2025-05-19T07:59:11Z" description="vty PC投注 单关注单" finished-at="2025-05-19T07:59:22Z">
+        <test-method status="FAIL" signature="vtyBetSingle()[pri:0, instance:com.test.testCases.vtyBetPCTest@1378eea2]" name="vtyBetSingle" duration-ms="10096" depends-on-groups="vtyPCLogined" started-at="2025-05-20T09:57:33Z" description="vty PC投注 单关注单" finished-at="2025-05-20T09:57:43Z">
           <exception class="org.openqa.selenium.TimeoutException">
             <message>
-              <![CDATA[Expected condition failed: waiting for presence of element located by: By.xpath: //button[contains(.,'登录')] (tried for 8 second(s) with 500 milliseconds interval)]]>
+              <![CDATA[Expected condition failed: waiting for presence of element located by: By.className: odds-item (tried for 8 second(s) with 500 milliseconds interval)]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: //button[contains(.,'登录')] (tried for 8 second(s) with 500 milliseconds interval)
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.className: odds-item (tried for 8 second(s) with 500 milliseconds interval)
 at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
 at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
 at com.test.commonObject.ElementObject.locatedElement(ElementObject.java:88)
 at com.test.commonObject.ElementObject.click(ElementObject.java:70)
-at com.test.commonObject.LoginedObject.openLoginedIput(LoginedObject.java:28)
-at com.test.pageObject.vtyPCLoginedPageObject.openLoginedIput(vtyPCLoginedPageObject.java:88)
-at com.test.testCases.vtyBetPCTest.userLogined(vtyBetPCTest.java:28)
+at com.test.commonObject.betPCObject.betJumpPageOne(betPCObject.java:17)
+at com.test.pageObject.vtyBetPCPageObject.betJumpNewTabPageStepOne(vtyBetPCPageObject.java:116)
+at com.test.testCases.vtyBetPCTest.vtyBetSingle(vtyBetPCTest.java:27)
 at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
 at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -55,15 +58,15 @@ at java.util.concurrent.FutureTask.run(FutureTask.java:266)
 at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
 at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
 at java.lang.Thread.run(Thread.java:750)
-Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//button[contains(.,'登录')]"}
-  (Session info: chrome=136.0.7103.93)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":".odds\-item"}
+  (Session info: chrome=136.0.7103.114)
 For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
 Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'VTY-KINGSVEY', ip: '172.24.0.64', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.183', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.93, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62290}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: fbad8b80d5c42fa0173700f67122d0a3
-*** Element info: {Using=xpath, value=//button[contains(.,'登录')]}
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64595}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9093bc2f5c31ffb3bb69b4dc9b409b0a
+*** Element info: {Using=class name, value=odds-item}
 at sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
 at sun.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
 at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
@@ -75,8 +78,8 @@ at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.ja
 at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
 at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
 at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
-at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:428)
-at org.openqa.selenium.By$ByXPath.findElement(By.java:353)
+at org.openqa.selenium.remote.RemoteWebDriver.findElementByClassName(RemoteWebDriver.java:412)
+at org.openqa.selenium.By$ByClassName.findElement(By.java:389)
 at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
 at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:182)
 at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:179)
@@ -87,10 +90,10 @@ at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
           </exception> <!-- org.openqa.selenium.TimeoutException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- userLogined -->
+        </test-method> <!-- vtyBetSingle -->
       </class> <!-- com.test.testCases.vtyBetPCTest -->
       <class name="com.test.testCases.vtyPCLoginTest">
-        <test-method status="PASS" signature="setUp(java.lang.String, int)[pri:0, instance:com.test.testCases.vtyPCLoginTest@7bdf61ad]" name="setUp" is-config="true" duration-ms="2550" started-at="2025-05-19T07:58:36Z" finished-at="2025-05-19T07:58:39Z">
+        <test-method status="PASS" signature="setUp(java.lang.String, int)[pri:0, instance:com.test.testCases.vtyPCLoginTest@7499eac7]" name="setUp" is-config="true" duration-ms="2229" started-at="2025-05-20T09:56:39Z" finished-at="2025-05-20T09:56:42Z">
           <params>
             <param index="0">
               <value>
@@ -106,60 +109,37 @@ at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method status="PASS" signature="beforeClassInit()[pri:0, instance:com.test.testCases.vtyPCLoginTest@7bdf61ad]" name="beforeClassInit" is-config="true" duration-ms="222" started-at="2025-05-19T07:58:39Z" finished-at="2025-05-19T07:58:39Z">
+        <test-method status="PASS" signature="beforeClassInit()[pri:0, instance:com.test.testCases.vtyPCLoginTest@7499eac7]" name="beforeClassInit" is-config="true" duration-ms="79" started-at="2025-05-20T09:56:42Z" finished-at="2025-05-20T09:56:42Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeClassInit -->
-        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyPCLoginTest@7bdf61ad]" name="setValue" is-config="true" duration-ms="3" started-at="2025-05-19T07:58:39Z" finished-at="2025-05-19T07:58:39Z">
+        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyPCLoginTest@7499eac7]" name="setValue" is-config="true" duration-ms="4" started-at="2025-05-20T09:56:42Z" finished-at="2025-05-20T09:56:42Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setValue -->
-        <test-method status="FAIL" signature="userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@7bdf61ad]" name="userLogin" duration-ms="31242" started-at="2025-05-19T07:58:39Z" description="vty PC登录测试场景" finished-at="2025-05-19T07:59:10Z">
-          <exception class="redis.clients.jedis.exceptions.JedisMovedDataException">
-            <message>
-              <![CDATA[MOVED 165 10.20.0.58:6379]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[redis.clients.jedis.exceptions.JedisMovedDataException: MOVED 165 10.20.0.58:6379
-at redis.clients.jedis.Protocol.processError(Protocol.java:119)
-at redis.clients.jedis.Protocol.process(Protocol.java:165)
-at redis.clients.jedis.Protocol.read(Protocol.java:219)
-at redis.clients.jedis.Connection.readProtocolWithCheckingBroken(Connection.java:309)
-at redis.clients.jedis.Connection.getStatusCodeReply(Connection.java:236)
-at redis.clients.jedis.Jedis.set(Jedis.java:149)
-at com.vtyTest.base.JedisBase.setKey(JedisBase.java:109)
-at com.test.testCases.vtyPCLoginTest.userLogin(vtyPCLoginTest.java:43)
-at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
-at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.lang.reflect.Method.invoke(Method.java:498)
-at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
-at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
-at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
-at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
-at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
-at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
-at org.testng.TestRunner.privateRun(TestRunner.java:648)
-at org.testng.TestRunner.run(TestRunner.java:505)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
-at org.testng.SuiteRunner.access$000(SuiteRunner.java:40)
-at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:489)
-at org.testng.internal.thread.ThreadUtil$1.call(ThreadUtil.java:52)
-at java.util.concurrent.FutureTask.run(FutureTask.java:266)
-at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
-at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
-at java.lang.Thread.run(Thread.java:750)
-]]>
-            </full-stacktrace>
-          </exception> <!-- redis.clients.jedis.exceptions.JedisMovedDataException -->
+        <test-method status="PASS" signature="userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@7499eac7]" name="userLogin" duration-ms="29576" started-at="2025-05-20T09:56:42Z" description="vty PC登录测试场景" finished-at="2025-05-20T09:57:11Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- userLogin -->
-        <test-method status="PASS" signature="stop()[pri:0, instance:com.test.testCases.vtyPCLoginTest@7bdf61ad]" name="stop" is-config="true" duration-ms="1049" started-at="2025-05-19T07:59:23Z" finished-at="2025-05-19T07:59:24Z">
+        <test-method status="PASS" signature="stop()[pri:0, instance:com.test.testCases.vtyPCLoginTest@7499eac7]" name="stop" is-config="true" duration-ms="871" started-at="2025-05-20T09:57:44Z" finished-at="2025-05-20T09:57:45Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- stop -->
       </class> <!-- com.test.testCases.vtyPCLoginTest -->
+      <class name="com.test.testCases.vtyPCLoginedTest">
+        <test-method status="PASS" signature="beforeClassInit()[pri:0, instance:com.test.testCases.vtyPCLoginedTest@1de4285e]" name="beforeClassInit" is-config="true" duration-ms="584" started-at="2025-05-20T09:57:12Z" finished-at="2025-05-20T09:57:12Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClassInit -->
+        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyPCLoginedTest@1de4285e]" name="setValue" is-config="true" duration-ms="1" started-at="2025-05-20T09:57:12Z" finished-at="2025-05-20T09:57:12Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setValue -->
+        <test-method status="PASS" signature="userLogined()[pri:0, instance:com.test.testCases.vtyPCLoginedTest@1de4285e]" name="userLogined" duration-ms="20995" started-at="2025-05-20T09:57:12Z" description="vty PC登录session保持" finished-at="2025-05-20T09:57:33Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userLogined -->
+      </class> <!-- com.test.testCases.vtyPCLoginedTest -->
     </test> <!-- vtyTest -->
   </suite> <!-- All Test Suite -->
 </testng-results>

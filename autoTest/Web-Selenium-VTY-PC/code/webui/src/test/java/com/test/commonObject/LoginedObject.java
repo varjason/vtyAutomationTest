@@ -30,12 +30,13 @@ public class LoginedObject extends ElementObject {
     }
 
     // 登录
-    public void logined(String username, String password, By usernameLocator, By passwordLocator,  By rememberTickLocator,By btnLocator) throws Exception {
-        sendKeysToInputbox( usernameLocator, username );
-        sendKeysToInputbox( passwordLocator, password );
-        click(rememberTickLocator);
-        click(btnLocator);
-
+//    public void logined(String username, String password, By usernameLocator, By passwordLocator,  By rememberTickLocator,By btnLocator) throws Exception {
+//        sendKeysToInputbox( usernameLocator, username );
+//        sendKeysToInputbox( passwordLocator, password );
+//        click(rememberTickLocator);
+//        click(btnLocator);
+    public void logined(By btnLocator) throws Exception {
+            click(btnLocator);
 //        滑块验证码模拟操作
         log.info( "开始进入滑块验证码操作窗口" );
         SliderCaptcha.SliderPass();

@@ -14,7 +14,7 @@ import org.testng.annotations.Test;
  * @DATE : 2025/4/25 19:56
  **/
 @Slf4j
-public class BaiduTest extends ElementObject {
+public class  BaiduTest extends ElementObject {
     @Test(groups = "baiduTest", description = "访问百度")
     public void  openBaidu() throws Exception {
         super.openPage( "https://www.baidu.com", "百度", "百度一下，你就知道" );

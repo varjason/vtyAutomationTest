@@ -1,0 +1,1 @@
+{"uuid":"8c589aff-0754-4209-b1c7-f722e5d3502f","name":"com.test.testCases.vtyPCLoginTest","children":["f3d26713-19f5-47cb-9dcf-b6ba2d3c2442"],"befores":[{"name":"setValue","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1747113768658,"stop":1747113768658}],"afters":[],"start":1747113768632,"stop":1747113768742}

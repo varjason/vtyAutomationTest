@@ -2,12 +2,14 @@ com\test\commonObject\betPCObject.class
 com\test\commonObject\SliderCaptcha.class
 com\test\commonObject\LoginedObject.class
 com\test\commonObject\SliderCaptcha$Scalar.class
+com\test\pageObject\vtyBetPCPageObject.class
 com\test\testCases\BaiduTest.class
 com\test\pageLocator\vtyPCLoginLocator.class
 com\test\testListener\TestReportListener$1.class
 com\test\testListener\TestReportListener.class
 com\test\BaseTest.class
 com\test\testCases\vtyBetPCTest.class
+com\test\pageLocator\vtyPCBetLocator.class
 com\test\testCases\vtyPCLoginTest.class
 com\test\commonObject\ElementObject.class
 com\test\commonObject\LoginObject.class
@@ -15,4 +17,5 @@ com\test\pageObject\vtyPCLoginedPageObject.class
 com\test\commonObject\TimeObject.class
 com\test\pageObject\vtyPCLoginPageObject.class
 com\test\testListener\TestLogListener.class
+com\test\testCases\vtyPCLoginedTest.class
 com\test\testListener\TestReportListener$ReportInfo.class

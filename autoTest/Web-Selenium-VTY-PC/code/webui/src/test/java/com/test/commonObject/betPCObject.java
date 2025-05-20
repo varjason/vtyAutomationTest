@@ -12,17 +12,14 @@ import org.openqa.selenium.By;
 
 @Slf4j
 public class betPCObject extends ElementObject {
-    // 选择第1个直播tab 点击投注
-    // 登录
-    public void logined(String username, String password, By usernameLocator, By passwordLocator,  By rememberTickLocator,By btnLocator) throws Exception {
-        sendKeysToInputbox( usernameLocator, username );
-        sendKeysToInputbox( passwordLocator, password );
-        click(rememberTickLocator);
-        click(btnLocator);
-
-//        滑块验证码模拟操作
-        log.info( "开始进入滑块验证码操作窗口" );
-        SliderCaptcha.SliderPass();
-        log.info( "PC 登录操作成功完成" );
+    // 选择第1个默认直播tab 第1个赛事赔率点击投注
+    public void betJumpPageOne(By indexOddLocator) throws Exception {
+        click(indexOddLocator);
+        log.info( "PC 首页赔率点击操作成功完成" );
+    }
+    // 弹窗跳转确认点击立即投注
+    public void betJumpPageTwo(By alertConfirmJumpLocator) throws Exception {
+        click(alertConfirmJumpLocator);
+        log.info( "立即投注弹窗页确认操作成功完成" );
     }
 }

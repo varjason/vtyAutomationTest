@@ -1,24 +1,27 @@
-package com.test.pageObject;//package com.test.pageObject;
-//
-//import com.vty.constant.BaseConstant;
-//import com.vty.utils.PropertyReader;
-//import com.test.commonObject.ElementObject;
-//import com.test.pageLocator.vtyQueryLocator;
-//import lombok.extern.slf4j.Slf4j;
-//import org.openqa.selenium.JavascriptExecutor;
-//import org.openqa.selenium.WebElement;
-//import org.testng.Assert;
-//
-//import java.io.IOException;
-//import java.util.HashMap;
-//import java.util.List;
-//
-///**
-// * @Author ： kingsvey
-// * @Email: kingsvey@kunpeng.family
-// * @DATE : 2025/5//16 17:36
-// **/
-//
+package com.test.pageObject;
+
+import com.test.commonObject.betPCObject;
+import com.test.pageLocator.vtyPCBetLocator;
+import com.test.pageLocator.vtyPCLoginLocator;
+import com.vtyTest.constant.BaseConstant;
+import com.vtyTest.utils.PropertyReader;
+import com.test.commonObject.ElementObject;
+import lombok.extern.slf4j.Slf4j;
+import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.WebElement;
+import org.testng.Assert;
+
+import java.io.IOException;
+import java.util.HashMap;
+import java.util.List;
+
+/**
+ * @Author ： kingsvey
+ * @Email: kingsvey@kunpeng.family
+ * @DATE : 2025/5//16 17:36
+ **/
+
 //@Slf4j
 //public class vtyQueryPageObject extends ElementObject {
 //    protected String employeeInfoUrl;
@@ -95,3 +98,34 @@ package com.test.pageObject;//package com.test.pageObject;
 //        }
 //    }
 //}
+
+@Slf4j
+public class vtyBetPCPageObject extends betPCObject {
+    protected By indexOddLocator;
+    protected By alertConfirmJumpLocator;
+//    protected String inputUsername;
+//    protected String employeeInfoUrlKey = "vty.employeeQueryUrl";
+    // 变量赋值
+    public void setValue() throws IOException {
+        this.indexOddLocator = vtyPCBetLocator.INDEX_ODD_LOCATOR;
+        this.alertConfirmJumpLocator = vtyPCBetLocator.BET_JUMP_CONFIRM_LOCATOR;
+    }
+//
+    // 注单跳转打开新标签vty赛事投注页面---首页点击赔率
+    public void betJumpNewTabPageStepOne() throws Exception{
+        super.betJumpPageOne( indexOddLocator);
+    }
+
+    // 注单跳转打开新标签vty赛事投注页面---跳转确认弹窗点击跳转
+    public void betJumpNewTabPageStepTwo() throws Exception{
+        super.betJumpPageTwo( alertConfirmJumpLocator);
+    }
+//
+//    // 输入员工姓名进行查找
+//    public void queryByName() throws Exception{
+//        driver.switchTo().frame( "container" );
+//        sendKeysToInputbox( vtyQueryLocator.QUERY_NAME_LOCATOR, inputUsername );
+//        click( vtyQueryLocator.QUERY_BTN_LOCATOR, BaseConstant.TWO_THOUSANG );
+//    }
+//    }
+}

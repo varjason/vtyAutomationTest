@@ -25,23 +25,23 @@ public class vtyPCLoginedPageObject extends LoginedObject {
 
     protected By vtyPCLoginPageInput;
 
-    protected String username;
-    protected String password;
+    protected String usernameTest;
+    protected String passwordTest;
 
     protected String vtySliceBg;
     protected String vtySBg;
     protected String vtySBt;
     protected String vtyStext;
 
-    protected String customerName;
+    protected String customerNameTest;
     protected By vtyPCLogout;
     protected String vtyPCRememberTick;
     protected String vtyUrlKey = "vty.vtyUrl";
     protected String vtyPagenameKey = "vty.pageName";
     protected String vtyTitleKey = "vty.title";
-    protected String usernameKey = "vty.username";
-    protected String passwordKey = "vty.password";
-    protected String customerNameKey = "vty.customerName";
+    protected String usernameTestKey = "vty.usernametest";
+    protected String passwordTestKey = "vty.passwordtest";
+    protected String customerNameTestKey = "vty.customerNametest";
 
     private String loginButtonLocator;
     private String adClosedLocator;
@@ -71,9 +71,9 @@ public class vtyPCLoginedPageObject extends LoginedObject {
         this.vtyNameOver = vtyPCLoginLocator.NAMEMOUSE_LOCATOR;
         this.vtyPCLogout = vtyPCLoginLocator.LOGOUT_QUIT_LOCATOR;
 
-        this.username = PropertyReader.getValue( usernameKey );
-        this.password = PropertyReader.getValue( passwordKey );
-        this.customerName = PropertyReader.getValue( customerNameKey );
+        this.usernameTest = PropertyReader.getValue( usernameTestKey );
+        this.passwordTest = PropertyReader.getValue( passwordTestKey );
+        this.customerNameTest = PropertyReader.getValue( customerNameTestKey );
 
         this.customerNameLocator = vtyPCLoginLocator.CUSTORMER_NAME_LOCATOR;
     }
@@ -90,7 +90,8 @@ public class vtyPCLoginedPageObject extends LoginedObject {
 
     // 登录
     public void logined() throws Exception {
-        super.logined( username, password, vtyPCLoginLocator.USERNAME_LOCATOR, vtyPCLoginLocator.PASSWORD_LOCATOR, vtyPCLoginLocator.REMEMBER_TICK_LOCATOR,vtyPCLoginLocator.SUBMIT_BTN_LOCATOR );
+//        super.logined( usernameTest, passwordTest, vtyPCLoginLocator.USERNAME_LOCATOR, vtyPCLoginLocator.PASSWORD_LOCATOR, vtyPCLoginLocator.REMEMBER_TICK_LOCATOR,vtyPCLoginLocator.SUBMIT_BTN_LOCATOR );
+        super.logined(vtyPCLoginLocator.SUBMIT_BTN_LOCATOR );
     }
 
     //滑块图片验证码模拟验证通过
@@ -105,6 +106,6 @@ public class vtyPCLoginedPageObject extends LoginedObject {
 
     // 验证登录
     public void validLogined(){
-        super.validLogined( customerNameLocator, customerName );
+        super.validLogined( customerNameLocator, customerNameTest );
     }
 }
