@@ -103,17 +103,24 @@ import java.util.List;
 public class vtyBetPCPageObject extends betPCObject {
     protected By indexOddLocator;
     protected By alertConfirmJumpLocator;
+
+    protected By liveTabfootballLocator;
+    protected By liveChatBetLocator;
 //    protected String inputUsername;
 //    protected String employeeInfoUrlKey = "vty.employeeQueryUrl";
     // 变量赋值
     public void setValue() throws IOException {
+        this.liveTabfootballLocator = vtyPCBetLocator.LIVE_FOOTBALL_LOCATOR;
+        this.liveChatBetLocator = vtyPCBetLocator.LIVECHAT_BET_LOCATOR;
+
         this.indexOddLocator = vtyPCBetLocator.INDEX_ODD_LOCATOR;
         this.alertConfirmJumpLocator = vtyPCBetLocator.BET_JUMP_CONFIRM_LOCATOR;
+
     }
 //
     // 注单跳转打开新标签vty赛事投注页面---首页点击赔率
     public void betJumpNewTabPageStepOne() throws Exception{
-        super.betJumpPageOne( indexOddLocator);
+        super.betJumpPageOne( liveTabfootballLocator,liveChatBetLocator,indexOddLocator);
     }
 
     // 注单跳转打开新标签vty赛事投注页面---跳转确认弹窗点击跳转

@@ -13,7 +13,9 @@ import org.openqa.selenium.By;
 @Slf4j
 public class betPCObject extends ElementObject {
     // 选择第1个默认直播tab 第1个赛事赔率点击投注
-    public void betJumpPageOne(By indexOddLocator) throws Exception {
+    public void betJumpPageOne(By liveTabfootballLocator,By liveChatBetLocator,By indexOddLocator) throws Exception {
+        click(liveTabfootballLocator);
+        click(liveChatBetLocator);
         click(indexOddLocator);
         log.info( "PC 首页赔率点击操作成功完成" );
     }
