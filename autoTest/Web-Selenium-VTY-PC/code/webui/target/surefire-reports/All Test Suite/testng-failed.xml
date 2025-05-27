@@ -10,15 +10,15 @@
     <parameter name="browseNumber" value="1"/>
     <parameter name="testName" value="vtyTest"/>
     <classes>
-      <class name="com.test.testCases.vtyBetPCTest">
+      <class name="com.test.testCases.vtyPCLoginTest">
         <methods>
+          <include name="userLogin"/>
           <include name="beforeClassInit"/>
-          <include name="vtyBetSingle"/>
           <include name="setValue"/>
           <include name="setUp"/>
           <include name="stop"/>
         </methods>
-      </class> <!-- com.test.testCases.vtyBetPCTest -->
+      </class> <!-- com.test.testCases.vtyPCLoginTest -->
       <class name="com.test.testCases.vtyPCLoginedTest">
         <methods>
           <include name="beforeClassInit"/>
@@ -28,6 +28,24 @@
           <include name="stop"/>
         </methods>
       </class> <!-- com.test.testCases.vtyPCLoginedTest -->
+      <class name="com.test.testCases.vtyBetPCTest">
+        <methods>
+          <include name="beforeClassInit"/>
+          <include name="vtyBetSingle"/>
+          <include name="setValue"/>
+          <include name="setUp"/>
+          <include name="stop"/>
+        </methods>
+      </class> <!-- com.test.testCases.vtyBetPCTest -->
+      <class name="com.test.testCases.vtyPCRegisterTest">
+        <methods>
+          <include name="userRegister"/>
+          <include name="beforeClassInit"/>
+          <include name="setValue"/>
+          <include name="setUp"/>
+          <include name="stop"/>
+        </methods>
+      </class> <!-- com.test.testCases.vtyPCRegisterTest -->
     </classes>
   </test> <!-- vtyTest(failed) -->
 </suite> <!-- Failed suite [All Test Suite] -->

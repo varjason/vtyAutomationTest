@@ -24,7 +24,13 @@ public class vtyBetPCTest extends vtyBetPCPageObject {
     @Test(groups = {"vtyPCBet"}, alwaysRun = true,  description = "vty PC投注 单关注单")
     public void vtyBetSingle() throws Exception{
 //        PC投注 -单关注单-V体育
+        // 选择第1个默认直播tab 第1个赛事赔率点击投注
         super.betJumpNewTabPageStepOne();
+        // 弹窗跳转确认点击立即投注
         super.betJumpNewTabPageStepTwo();
+        //跳转新FB投注标签页操作
+        super.betJumpNewTabPageStepThree();
+        // 验证单关投注结果
+        super.validBet();
     }
 }

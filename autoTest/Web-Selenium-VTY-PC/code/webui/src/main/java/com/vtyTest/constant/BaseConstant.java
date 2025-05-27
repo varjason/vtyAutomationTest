@@ -9,6 +9,9 @@ package com.vtyTest.constant;
 public class BaseConstant {
     // 字符编码
     public static final String CHARSET_NAME = "UTF-8";
+    //投注结果
+    public static final String BET_SUCCESS = "投注成功";
+    public static final String BET_FAILED = "投注失败";
     // webdriver相关变量
     public static final String CHROME_DRIVER_NAME = "webdriver.chrome.driver";
     public static final String FIREFOX_DRIVER_NAME = "webdriver.gecko.driver";
@@ -37,4 +40,7 @@ public class BaseConstant {
     public static final int TEN = 10;
     public static final int TWENTY = 20;
     public static final int THIRTY = 30;
+    //金额变量
+    public static final String TENYUAN = "10";
+    public static final String FIVEYUAN = "5";
 }

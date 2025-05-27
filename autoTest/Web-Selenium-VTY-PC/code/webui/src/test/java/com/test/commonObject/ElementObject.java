@@ -65,6 +65,15 @@ public class ElementObject extends BaseTest {
         return inputElement;
     }
 
+    // 输入框内输入金额内容后等待
+//    public WebElement sendKeysToInputbox(By locator, Long content, long waitTime) throws InterruptedException {
+//        WebElement inputElement = locatedElement( locator );
+//        inputElement.clear();
+//        inputElement.sendKeys(content);
+//        Thread.sleep( waitTime );
+//        return inputElement;
+//    }
+
     // 点击
     public void click(By locator){
         locatedElement( locator ).click();
