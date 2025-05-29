@@ -1,0 +1,183 @@
+2025-05-28 14:48:04.826 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-28 14:48:07.467 [TestNG-tests-1-75] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-28 14:48:07.680 [TestNG-tests-1-90] INFO  com.vtyTest.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-28 14:48:07.960 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCRegisterTest.userRegister测试开始========
+2025-05-28 14:48:07.982 [TestNG-tests-1-20] INFO  com.test.commonObject.RegisterObject.openRegisterPage - PC 首页打开访问成功
+2025-05-28 14:48:13.031 [TestNG-tests-1-45] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-05-28 14:48:15.593 [TestNG-tests-1-28] INFO  com.test.commonObject.RegisterObject.openRegisterIput - PC 广告窗口关闭成功
+2025-05-28 14:48:20.776 [TestNG-tests-1-32] INFO  com.test.commonObject.RegisterObject.openRegisterIput - PC 注册按钮点击弹出注册输入窗口
+2025-05-28 14:48:21.241 [TestNG-tests-1-46] INFO  com.test.commonObject.RegisterObject.Register - 开始进入滑块验证码操作窗口
+2025-05-28 14:48:42.458 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCRegisterTest.userRegister测试失败,失败原因如下：
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]"}
+  (Session info: chrome=136.0.7103.114)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.164', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60871}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 474892bb92e9404502b6c4536f31f146
+*** Element info: {Using=xpath, value=/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]}========
+2025-05-28 14:48:42.996 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-28 14:48:43.000 [TestNG-tests-1-20] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-28 14:48:43.638 [TestNG-tests-1-45] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-05-28 14:48:44.523 [TestNG-tests-1-28] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-05-28 14:48:45.070 [TestNG-tests-1-40] INFO  com.test.commonObject.LoginObject.login - 开始进入滑块验证码操作窗口
+2025-05-28 14:49:05.131 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]"}
+  (Session info: chrome=136.0.7103.114)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.164', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60871}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 474892bb92e9404502b6c4536f31f146
+*** Element info: {Using=xpath, value=/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]}========
+2025-05-28 14:49:05.566 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginedTest.userLogined测试开始========
+2025-05-28 14:49:05.569 [TestNG-tests-1-21] INFO  com.test.commonObject.LoginedObject.openLoginedPage - PC 首页打开访问成功
+2025-05-28 14:49:06.067 [TestNG-tests-1-45] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-05-28 14:49:06.949 [TestNG-tests-1-29] INFO  com.test.commonObject.LoginedObject.openLoginedIput - PC 广告窗口关闭成功
+2025-05-28 14:49:07.222 [TestNG-tests-1-41] INFO  com.test.commonObject.LoginedObject.logined - 开始进入滑块验证码操作窗口
+2025-05-28 14:49:27.339 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginedTest.userLogined测试失败,失败原因如下：
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]"}
+  (Session info: chrome=136.0.7103.114)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.164', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60871}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 474892bb92e9404502b6c4536f31f146
+*** Element info: {Using=xpath, value=/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]}========
+2025-05-28 14:49:27.745 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyBetPCTest.vtyBetSingle测试开始========
+2025-05-28 14:49:28.868 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyBetPCTest.vtyBetSingle测试失败,失败原因如下：
+org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <div data-v-1b8ac0d1="" class="match-tab">...</div> is not clickable at point (610, 442). Other element would receive the click: <div data-v-96eb13fc="" class="left-images"></div>
+  (Session info: chrome=136.0.7103.114)
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.164', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60871}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 474892bb92e9404502b6c4536f31f146========
+2025-05-28 14:49:30.306 [TestNG-tests-1-155] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-28 14:49:30.383 [TestNG-tests-1-118] INFO  com.vtyTest.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-28 14:49:30.629 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-05-28 14:51:04.790 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-28 14:51:07.158 [TestNG-tests-1-75] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-28 14:51:07.365 [TestNG-tests-1-90] INFO  com.vtyTest.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-28 14:51:07.649 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCRegisterTest.userRegister测试开始========
+2025-05-28 14:51:07.649 [TestNG-tests-1-20] INFO  com.test.commonObject.RegisterObject.openRegisterPage - PC 首页打开访问成功
+2025-05-28 14:51:12.532 [TestNG-tests-1-45] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-05-28 14:51:14.838 [TestNG-tests-1-28] INFO  com.test.commonObject.RegisterObject.openRegisterIput - PC 广告窗口关闭成功
+2025-05-28 14:51:20.037 [TestNG-tests-1-32] INFO  com.test.commonObject.RegisterObject.openRegisterIput - PC 注册按钮点击弹出注册输入窗口
+2025-05-28 14:51:20.524 [TestNG-tests-1-46] INFO  com.test.commonObject.RegisterObject.Register - 开始进入滑块验证码操作窗口
+2025-05-28 14:51:41.675 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCRegisterTest.userRegister测试失败,失败原因如下：
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]"}
+  (Session info: chrome=136.0.7103.114)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.164', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61568}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5ebc865c01b5146f6b37c534f7b15d07
+*** Element info: {Using=xpath, value=/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]}========
+2025-05-28 14:51:42.075 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-28 14:51:42.076 [TestNG-tests-1-20] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-28 14:51:42.755 [TestNG-tests-1-45] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-05-28 14:51:43.607 [TestNG-tests-1-28] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-05-28 14:51:44.182 [TestNG-tests-1-40] INFO  com.test.commonObject.LoginObject.login - 开始进入滑块验证码操作窗口
+2025-05-28 14:52:04.308 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]"}
+  (Session info: chrome=136.0.7103.114)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.164', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61568}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5ebc865c01b5146f6b37c534f7b15d07
+*** Element info: {Using=xpath, value=/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]}========
+2025-05-28 14:52:04.744 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginedTest.userLogined测试开始========
+2025-05-28 14:52:04.746 [TestNG-tests-1-21] INFO  com.test.commonObject.LoginedObject.openLoginedPage - PC 首页打开访问成功
+2025-05-28 14:52:05.342 [TestNG-tests-1-45] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-05-28 14:52:06.211 [TestNG-tests-1-29] INFO  com.test.commonObject.LoginedObject.openLoginedIput - PC 广告窗口关闭成功
+2025-05-28 14:52:06.426 [TestNG-tests-1-41] INFO  com.test.commonObject.LoginedObject.logined - 开始进入滑块验证码操作窗口
+2025-05-28 14:52:26.537 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginedTest.userLogined测试失败,失败原因如下：
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]"}
+  (Session info: chrome=136.0.7103.114)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.164', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61568}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5ebc865c01b5146f6b37c534f7b15d07
+*** Element info: {Using=xpath, value=/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]}========
+2025-05-28 14:52:26.917 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyBetPCTest.vtyBetSingle测试开始========
+2025-05-28 14:52:28.003 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyBetPCTest.vtyBetSingle测试失败,失败原因如下：
+org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <div data-v-1b8ac0d1="" class="match-tab">...</div> is not clickable at point (610, 442). Other element would receive the click: <div data-v-96eb13fc="" class="left-images"></div>
+  (Session info: chrome=136.0.7103.114)
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.164', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61568}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5ebc865c01b5146f6b37c534f7b15d07========
+2025-05-28 14:52:29.366 [TestNG-tests-1-155] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-28 14:52:29.463 [TestNG-tests-1-118] INFO  com.vtyTest.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-28 14:52:30.515 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================
+2025-05-28 14:53:39.009 [TestNG-tests-1-23] INFO  com.test.testListener.TestLogListener.onStart - ====================vtyTest测试开始====================
+2025-05-28 14:53:41.382 [TestNG-tests-1-75] INFO  com.vtyTest.base.DriverBase.randomOpenBrowse - 成功启动谷歌浏览器
+2025-05-28 14:53:41.639 [TestNG-tests-1-90] INFO  com.vtyTest.base.JedisBase.setJedisThread - 成功连接到redis服务器
+2025-05-28 14:53:41.900 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCRegisterTest.userRegister测试开始========
+2025-05-28 14:53:41.900 [TestNG-tests-1-20] INFO  com.test.commonObject.RegisterObject.openRegisterPage - PC 首页打开访问成功
+2025-05-28 14:53:46.825 [TestNG-tests-1-45] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-05-28 14:53:51.524 [TestNG-tests-1-28] INFO  com.test.commonObject.RegisterObject.openRegisterIput - PC 广告窗口关闭成功
+2025-05-28 14:53:56.752 [TestNG-tests-1-32] INFO  com.test.commonObject.RegisterObject.openRegisterIput - PC 注册按钮点击弹出注册输入窗口
+2025-05-28 14:53:57.177 [TestNG-tests-1-46] INFO  com.test.commonObject.RegisterObject.Register - 开始进入滑块验证码操作窗口
+2025-05-28 14:54:18.276 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCRegisterTest.userRegister测试失败,失败原因如下：
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]"}
+  (Session info: chrome=136.0.7103.114)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.164', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62193}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 12aec1738c8c19fa8b7a6843f387301c
+*** Element info: {Using=xpath, value=/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]}========
+2025-05-28 14:54:18.690 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginTest.userLogin测试开始========
+2025-05-28 14:54:18.692 [TestNG-tests-1-20] INFO  com.test.commonObject.LoginObject.openLoginPage - PC 首页打开访问成功
+2025-05-28 14:54:19.285 [TestNG-tests-1-45] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-05-28 14:54:20.140 [TestNG-tests-1-28] INFO  com.test.commonObject.LoginObject.openLoginIput - PC 广告窗口关闭成功
+2025-05-28 14:54:20.824 [TestNG-tests-1-40] INFO  com.test.commonObject.LoginObject.login - 开始进入滑块验证码操作窗口
+2025-05-28 14:54:40.975 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginTest.userLogin测试失败,失败原因如下：
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]"}
+  (Session info: chrome=136.0.7103.114)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.164', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62193}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 12aec1738c8c19fa8b7a6843f387301c
+*** Element info: {Using=xpath, value=/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]}========
+2025-05-28 14:54:41.446 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyPCLoginedTest.userLogined测试开始========
+2025-05-28 14:54:41.446 [TestNG-tests-1-21] INFO  com.test.commonObject.LoginedObject.openLoginedPage - PC 首页打开访问成功
+2025-05-28 14:54:42.636 [TestNG-tests-1-45] INFO  com.test.commonObject.ElementObject.openPageLog - 访问VSport页面成功！
+2025-05-28 14:54:45.157 [TestNG-tests-1-29] INFO  com.test.commonObject.LoginedObject.openLoginedIput - PC 广告窗口关闭成功
+2025-05-28 14:54:45.828 [TestNG-tests-1-41] INFO  com.test.commonObject.LoginedObject.logined - 开始进入滑块验证码操作窗口
+2025-05-28 14:55:05.909 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyPCLoginedTest.userLogined测试失败,失败原因如下：
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]"}
+  (Session info: chrome=136.0.7103.114)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.164', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62193}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 12aec1738c8c19fa8b7a6843f387301c
+*** Element info: {Using=xpath, value=/html/body/div[4]/div[1]/div[1]/div[2]/div/div/div[1]/div[1]/div[1]}========
+2025-05-28 14:55:06.317 [TestNG-tests-1-29] INFO  com.test.testListener.TestLogListener.onTestStart - ========com.test.testCases.vtyBetPCTest.vtyBetSingle测试开始========
+2025-05-28 14:55:07.405 [TestNG-tests-1-43] ERROR com.test.testListener.TestLogListener.onTestFailure - ========com.test.testCases.vtyBetPCTest.vtyBetSingle测试失败,失败原因如下：
+org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <div data-v-1b8ac0d1="" class="match-tab">...</div> is not clickable at point (610, 442). Other element would receive the click: <div data-v-96eb13fc="" class="left-images"></div>
+  (Session info: chrome=136.0.7103.114)
+Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
+System info: host: 'VTY-KINGSVEY', ip: '172.24.0.164', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62193}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 12aec1738c8c19fa8b7a6843f387301c========
+2025-05-28 14:55:08.807 [TestNG-tests-1-155] INFO  com.vtyTest.base.DriverBase.stopDriver - 成功关闭谷歌浏览器
+2025-05-28 14:55:08.953 [TestNG-tests-1-118] INFO  com.vtyTest.base.JedisBase.returnJedis - 成功归还jedis对象
+2025-05-28 14:55:09.693 [TestNG-tests-1-57] INFO  com.test.testListener.TestLogListener.onFinish - ====================vtyTest测试结束====================

@@ -27,6 +27,7 @@ import static com.vtyTest.constant.BaseConstant.BET_SUCCESS;
 @Slf4j
 public class vtyBetPCPageObject extends betPCObject {
     protected By indexOddLocator;
+    protected By swipeLiveLocator;
     protected By alertConfirmJumpLocator;
 
     protected By liveTabfootballLocator;
@@ -35,6 +36,7 @@ public class vtyBetPCPageObject extends betPCObject {
     protected By betFB_amountIput_Locator;
     protected By betFB_Submmit_Locator;
     protected By betFB_Result_Locator;
+
     // 变量赋值
     public void setValue() throws IOException {
         this.liveTabfootballLocator = vtyPCBetLocator.LIVE_FOOTBALL_LOCATOR;
@@ -46,6 +48,7 @@ public class vtyBetPCPageObject extends betPCObject {
         this.betFB_amountIput_Locator = vtyPCBetLocator.BET_AMOUNT_INPUT_LOCATOR;
         this.betFB_Submmit_Locator = vtyPCBetLocator.BET_CONFIRM_LOCATOR;
         this.betFB_Result_Locator = vtyPCBetLocator.BET_RESULT_LOCATOR;
+        this.swipeLiveLocator = vtyPCBetLocator.SWIPE_LIVE_LOCATOR;
     }
 //
     // 注单跳转打开新标签vty赛事投注页面---首页点击赔率
@@ -55,7 +58,7 @@ public class vtyBetPCPageObject extends betPCObject {
 
     // 注单跳转打开新标签vty赛事投注页面---跳转确认弹窗点击跳转
     public void betJumpNewTabPageStepTwo() throws Exception{
-        super.betJumpPageTwo( alertConfirmJumpLocator);
+        super.betJumpPageTwo( swipeLiveLocator,alertConfirmJumpLocator);
     }
     //新FB标签页面真实投注-单关操作
     public void betJumpNewTabPageStepThree() throws Exception{

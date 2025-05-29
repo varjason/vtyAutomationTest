@@ -12,6 +12,8 @@ public class vtyPCBetLocator {
     public static final By LIVE_FOOTBALL_LOCATOR = By.xpath("/html/body/div[1]/div[1]/section/section/div/main/div/div[2]/div/div[1]/div[2]");
     public static final By LIVECHAT_BET_LOCATOR = By.xpath("/html/body/div[1]/div[1]/section/section/div/main/div/div[4]/div[1]/div[2]/div[1]/div[2]");
 
+    public static final By SWIPE_LIVE_LOCATOR = By.xpath("/html/body/div[5]/div[1]/div[1]/div[1]/div[1]/div[1]");
+
     public static final By INDEX_ODD_LOCATOR = By.className( "odds-item" );
     public static final By BET_JUMP_CONFIRM_LOCATOR= By.className( "立即投注" );
 

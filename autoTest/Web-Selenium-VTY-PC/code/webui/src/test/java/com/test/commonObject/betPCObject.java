@@ -2,6 +2,7 @@ package com.test.commonObject;
 
 import lombok.extern.slf4j.Slf4j;
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.util.Set;
@@ -25,8 +26,11 @@ public class betPCObject extends ElementObject {
         log.info( "PC 首页赔率点击操作成功完成" );
     }
     // 弹窗跳转确认点击立即投注
-    public void betJumpPageTwo(By alertConfirmJumpLocator) throws Exception {
-        swipeToElement(alertConfirmJumpLocator);
+    public void betJumpPageTwo(By swipeLiveLocator,By alertConfirmJumpLocator) throws Exception {
+        //向下滚动指定像素：
+        JavascriptExecutor js = (JavascriptExecutor) driver;
+        js.executeScript("window.scrollBy(0, 500);"); // 向下滚动 500 像素
+        swipeToElement(swipeLiveLocator);
 
         // 获取当前窗口句柄
         String originalHandle = driver.getWindowHandle();
