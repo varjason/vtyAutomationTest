@@ -5,13 +5,17 @@ com\test\commonObject\registerSliderCaptcha$Scalar.class
 com\test\commonObject\LoginedObject.class
 com\test\commonObject\SliderCaptcha$Scalar.class
 com\test\pageObject\vtyBetPCPageObject.class
+com\test\testCases\vtyTopupPCTest.class
 com\test\testCases\BaiduTest.class
 com\test\pageLocator\vtyPCLoginLocator.class
 com\test\testListener\TestReportListener$1.class
 com\test\testListener\TestReportListener.class
 com\test\BaseTest.class
 com\test\testCases\vtyBetPCTest.class
+com\test\commonObject\topupPCObject.class
 com\test\pageLocator\vtyPCRegisterLocator.class
+com\test\pageLocator\vtyPCTopupLocator.class
+com\test\commonObject\topupPCObject$ClipboardUtil.class
 com\test\pageLocator\vtyPCBetLocator.class
 com\test\testCases\vtyPCLoginTest.class
 com\test\commonObject\ElementObject.class
@@ -25,3 +29,4 @@ com\test\testListener\TestLogListener.class
 com\test\commonObject\registerSliderCaptcha.class
 com\test\testCases\vtyPCLoginedTest.class
 com\test\testListener\TestReportListener$ReportInfo.class
+com\test\pageObject\vtyTopupPCPageObject.class

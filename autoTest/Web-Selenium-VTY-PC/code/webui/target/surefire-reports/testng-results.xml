@@ -1,44 +1,95 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results skipped="0" failed="1" ignored="6" total="10" passed="3">
+<testng-results skipped="0" failed="1" ignored="8" total="13" passed="4">
   <reporter-output>
   </reporter-output>
-  <suite name="All Test Suite" duration-ms="93745" started-at="2025-05-29T03:28:14Z" finished-at="2025-05-29T03:29:48Z">
+  <suite name="All Test Suite" duration-ms="110092" started-at="2025-05-31T08:44:18Z" finished-at="2025-05-31T08:46:08Z">
     <groups>
       <group name="vtyPCLogined">
-        <method signature="vtyPCLoginedTest.userLogined()[pri:0, instance:com.test.testCases.vtyPCLoginedTest@467b0f6e]" name="userLogined" class="com.test.testCases.vtyPCLoginedTest"/>
+        <method signature="vtyPCLoginedTest.userLogined()[pri:0, instance:com.test.testCases.vtyPCLoginedTest@511f5b1d]" name="userLogined" class="com.test.testCases.vtyPCLoginedTest"/>
       </group> <!-- vtyPCLogined -->
       <group name="vtyPCRegisterTest">
-        <method signature="vtyPCRegisterTest.userRegister()[pri:0, instance:com.test.testCases.vtyPCRegisterTest@1f43cab7]" name="userRegister" class="com.test.testCases.vtyPCRegisterTest"/>
+        <method signature="vtyPCRegisterTest.userRegister()[pri:0, instance:com.test.testCases.vtyPCRegisterTest@474179fa]" name="userRegister" class="com.test.testCases.vtyPCRegisterTest"/>
       </group> <!-- vtyPCRegisterTest -->
+      <group name="vtyTopupPCTest">
+        <method signature="vtyTopupPCTest.vtyTopupCancelCheck()[pri:0, instance:com.test.testCases.vtyTopupPCTest@31f295b6]" name="vtyTopupCancelCheck" class="com.test.testCases.vtyTopupPCTest"/>
+      </group> <!-- vtyTopupPCTest -->
       <group name="vtyPCBet">
-        <method signature="vtyBetPCTest.vtyBetSingle()[pri:0, instance:com.test.testCases.vtyBetPCTest@474179fa]" name="vtyBetSingle" class="com.test.testCases.vtyBetPCTest"/>
+        <method signature="vtyBetPCTest.vtyBetSingle()[pri:0, instance:com.test.testCases.vtyBetPCTest@7a687d8d]" name="vtyBetSingle" class="com.test.testCases.vtyBetPCTest"/>
       </group> <!-- vtyPCBet -->
       <group name="vtyPCLogin">
-        <method signature="vtyPCLoginTest.userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@2abc8034]" name="userLogin" class="com.test.testCases.vtyPCLoginTest"/>
+        <method signature="vtyPCLoginTest.userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@17043b04]" name="userLogin" class="com.test.testCases.vtyPCLoginTest"/>
       </group> <!-- vtyPCLogin -->
     </groups>
-    <test name="vtyTest" duration-ms="93745" started-at="2025-05-29T03:28:14Z" finished-at="2025-05-29T03:29:48Z">
-      <class name="com.test.testCases.vtyBetPCTest">
-        <test-method status="PASS" signature="beforeClassInit()[pri:0, instance:com.test.testCases.vtyBetPCTest@474179fa]" name="beforeClassInit" is-config="true" duration-ms="56" started-at="2025-05-29T03:29:36Z" finished-at="2025-05-29T03:29:36Z">
+    <test name="vtyTest" duration-ms="110092" started-at="2025-05-31T08:44:18Z" finished-at="2025-05-31T08:46:08Z">
+      <class name="com.test.testCases.vtyTopupPCTest">
+        <test-method status="PASS" signature="beforeClassInit()[pri:0, instance:com.test.testCases.vtyTopupPCTest@31f295b6]" name="beforeClassInit" is-config="true" duration-ms="48" started-at="2025-05-31T08:45:52Z" finished-at="2025-05-31T08:45:52Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeClassInit -->
-        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyBetPCTest@474179fa]" name="setValue" is-config="true" duration-ms="2" started-at="2025-05-29T03:29:36Z" finished-at="2025-05-29T03:29:36Z">
+        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyTopupPCTest@31f295b6]" name="setValue" is-config="true" duration-ms="1" started-at="2025-05-31T08:45:52Z" finished-at="2025-05-31T08:45:52Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setValue -->
-        <test-method status="FAIL" signature="vtyBetSingle()[pri:0, instance:com.test.testCases.vtyBetPCTest@474179fa]" name="vtyBetSingle" duration-ms="10205" depends-on-groups="vtyPCLogined" started-at="2025-05-29T03:29:36Z" description="vty PC投注 单关注单" finished-at="2025-05-29T03:29:46Z">
+        <test-method status="PASS" signature="vtyTopupCancelCheck()[pri:0, instance:com.test.testCases.vtyTopupPCTest@31f295b6]" name="vtyTopupCancelCheck" duration-ms="4060" started-at="2025-05-31T08:45:52Z" description="vty PC充值发起后 撤销该充值查看充值记录测试场景" finished-at="2025-05-31T08:45:56Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- vtyTopupCancelCheck -->
+      </class> <!-- com.test.testCases.vtyTopupPCTest -->
+      <class name="com.test.testCases.vtyPCRegisterTest">
+        <test-method status="PASS" signature="setUp(java.lang.String, int)[pri:0, instance:com.test.testCases.vtyPCRegisterTest@474179fa]" name="setUp" is-config="true" duration-ms="2760" started-at="2025-05-31T08:44:18Z" finished-at="2025-05-31T08:44:20Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[src/test/resources/config/config-test.properties]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method status="PASS" signature="beforeClassInit()[pri:0, instance:com.test.testCases.vtyPCRegisterTest@474179fa]" name="beforeClassInit" is-config="true" duration-ms="80" started-at="2025-05-31T08:44:20Z" finished-at="2025-05-31T08:44:20Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClassInit -->
+        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyPCRegisterTest@474179fa]" name="setValue" is-config="true" duration-ms="6" started-at="2025-05-31T08:44:20Z" finished-at="2025-05-31T08:44:20Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setValue -->
+        <test-method status="PASS" signature="userRegister()[pri:0, instance:com.test.testCases.vtyPCRegisterTest@474179fa]" name="userRegister" duration-ms="37781" started-at="2025-05-31T08:44:20Z" description="vty PC注册用户测试场景" finished-at="2025-05-31T08:44:58Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userRegister -->
+        <test-method status="PASS" signature="stop()[pri:0, instance:com.test.testCases.vtyPCRegisterTest@474179fa]" name="stop" is-config="true" duration-ms="1058" started-at="2025-05-31T08:46:07Z" finished-at="2025-05-31T08:46:08Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stop -->
+      </class> <!-- com.test.testCases.vtyPCRegisterTest -->
+      <class name="com.test.testCases.vtyBetPCTest">
+        <test-method status="PASS" signature="beforeClassInit()[pri:0, instance:com.test.testCases.vtyBetPCTest@7a687d8d]" name="beforeClassInit" is-config="true" duration-ms="43" started-at="2025-05-31T08:45:56Z" finished-at="2025-05-31T08:45:56Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClassInit -->
+        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyBetPCTest@7a687d8d]" name="setValue" is-config="true" duration-ms="1" started-at="2025-05-31T08:45:56Z" finished-at="2025-05-31T08:45:56Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setValue -->
+        <test-method status="FAIL" signature="vtyBetSingle()[pri:0, instance:com.test.testCases.vtyBetPCTest@7a687d8d]" name="vtyBetSingle" duration-ms="10028" depends-on-groups="vtyPCLogined" started-at="2025-05-31T08:45:56Z" description="vty PC投注 单关注单" finished-at="2025-05-31T08:46:06Z">
           <exception class="org.openqa.selenium.TimeoutException">
             <message>
-              <![CDATA[Expected condition failed: waiting for presence of element located by: By.className: odds-item (tried for 8 second(s) with 500 milliseconds interval)]]>
+              <![CDATA[Expected condition failed: waiting for presence of element located by: By.xpath: /html/body/div[1]/div[1]/section/section/div/main/div/div[2]/div/div[1]/div[2] (tried for 8 second(s) with 500 milliseconds interval)]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.className: odds-item (tried for 8 second(s) with 500 milliseconds interval)
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: /html/body/div[1]/div[1]/section/section/div/main/div/div[2]/div/div[1]/div[2] (tried for 8 second(s) with 500 milliseconds interval)
 at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
 at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
 at com.test.commonObject.ElementObject.locatedElement(ElementObject.java:97)
 at com.test.commonObject.ElementObject.click(ElementObject.java:79)
-at com.test.commonObject.betPCObject.betJumpPageOne(betPCObject.java:25)
+at com.test.commonObject.betPCObject.betJumpPageOne(betPCObject.java:23)
 at com.test.pageObject.vtyBetPCPageObject.betJumpNewTabPageStepOne(vtyBetPCPageObject.java:56)
 at com.test.testCases.vtyBetPCTest.vtyBetSingle(vtyBetPCTest.java:28)
 at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
@@ -61,15 +112,15 @@ at java.util.concurrent.FutureTask.run(FutureTask.java:266)
 at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
 at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
 at java.lang.Thread.run(Thread.java:750)
-Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":".odds\-item"}
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"/html/body/div[1]/div[1]/section/section/div/main/div/div[2]/div/div[1]/div[2]"}
   (Session info: chrome=136.0.7103.114)
 For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
 Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'VTY-KINGSVEY', ip: '172.24.0.164', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
+System info: host: 'VTY-KINGSVEY', ip: '192.168.40.135', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '1.8.0_431'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53444}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 23e5c1e0ceacf5685bce307df4115b80
-*** Element info: {Using=class name, value=odds-item}
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49223}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a0796d484b6a6803e85e2e79a101e5a5
+*** Element info: {Using=xpath, value=/html/body/div[1]/div[1]/section/section/div/main/div/div[2]/div/div[1]/div[2]}
 at sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
 at sun.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
 at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
@@ -81,8 +132,8 @@ at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.ja
 at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
 at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
 at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
-at org.openqa.selenium.remote.RemoteWebDriver.findElementByClassName(RemoteWebDriver.java:412)
-at org.openqa.selenium.By$ByClassName.findElement(By.java:389)
+at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:428)
+at org.openqa.selenium.By$ByXPath.findElement(By.java:353)
 at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
 at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:182)
 at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:179)
@@ -95,67 +146,33 @@ at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
           </reporter-output>
         </test-method> <!-- vtyBetSingle -->
       </class> <!-- com.test.testCases.vtyBetPCTest -->
-      <class name="com.test.testCases.vtyPCRegisterTest">
-        <test-method status="PASS" signature="setUp(java.lang.String, int)[pri:0, instance:com.test.testCases.vtyPCRegisterTest@1f43cab7]" name="setUp" is-config="true" duration-ms="2800" started-at="2025-05-29T03:28:14Z" finished-at="2025-05-29T03:28:17Z">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[src/test/resources/config/config-test.properties]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[1]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method status="PASS" signature="beforeClassInit()[pri:0, instance:com.test.testCases.vtyPCRegisterTest@1f43cab7]" name="beforeClassInit" is-config="true" duration-ms="356" started-at="2025-05-29T03:28:17Z" finished-at="2025-05-29T03:28:17Z">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- beforeClassInit -->
-        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyPCRegisterTest@1f43cab7]" name="setValue" is-config="true" duration-ms="6" started-at="2025-05-29T03:28:17Z" finished-at="2025-05-29T03:28:17Z">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setValue -->
-        <test-method status="PASS" signature="userRegister()[pri:0, instance:com.test.testCases.vtyPCRegisterTest@1f43cab7]" name="userRegister" duration-ms="34155" started-at="2025-05-29T03:28:17Z" description="vty PC注册用户测试场景" finished-at="2025-05-29T03:28:51Z">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- userRegister -->
-        <test-method status="PASS" signature="stop()[pri:0, instance:com.test.testCases.vtyPCRegisterTest@1f43cab7]" name="stop" is-config="true" duration-ms="1173" started-at="2025-05-29T03:29:47Z" finished-at="2025-05-29T03:29:48Z">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- stop -->
-      </class> <!-- com.test.testCases.vtyPCRegisterTest -->
       <class name="com.test.testCases.vtyPCLoginTest">
-        <test-method status="PASS" signature="beforeClassInit()[pri:0, instance:com.test.testCases.vtyPCLoginTest@2abc8034]" name="beforeClassInit" is-config="true" duration-ms="615" started-at="2025-05-29T03:28:51Z" finished-at="2025-05-29T03:28:52Z">
+        <test-method status="PASS" signature="beforeClassInit()[pri:0, instance:com.test.testCases.vtyPCLoginTest@17043b04]" name="beforeClassInit" is-config="true" duration-ms="1631" started-at="2025-05-31T08:44:58Z" finished-at="2025-05-31T08:45:00Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeClassInit -->
-        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyPCLoginTest@2abc8034]" name="setValue" is-config="true" duration-ms="1" started-at="2025-05-29T03:28:52Z" finished-at="2025-05-29T03:28:52Z">
+        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyPCLoginTest@17043b04]" name="setValue" is-config="true" duration-ms="1" started-at="2025-05-31T08:45:00Z" finished-at="2025-05-31T08:45:00Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setValue -->
-        <test-method status="PASS" signature="userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@2abc8034]" name="userLogin" duration-ms="22756" started-at="2025-05-29T03:28:52Z" description="vty PC登录测试场景" finished-at="2025-05-29T03:29:15Z">
+        <test-method status="PASS" signature="userLogin()[pri:0, instance:com.test.testCases.vtyPCLoginTest@17043b04]" name="userLogin" duration-ms="26391" started-at="2025-05-31T08:45:00Z" description="vty PC登录测试场景" finished-at="2025-05-31T08:45:26Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- userLogin -->
       </class> <!-- com.test.testCases.vtyPCLoginTest -->
       <class name="com.test.testCases.vtyPCLoginedTest">
-        <test-method status="PASS" signature="beforeClassInit()[pri:0, instance:com.test.testCases.vtyPCLoginedTest@467b0f6e]" name="beforeClassInit" is-config="true" duration-ms="35" started-at="2025-05-29T03:29:15Z" finished-at="2025-05-29T03:29:15Z">
+        <test-method status="PASS" signature="beforeClassInit()[pri:0, instance:com.test.testCases.vtyPCLoginedTest@511f5b1d]" name="beforeClassInit" is-config="true" duration-ms="39" started-at="2025-05-31T08:45:26Z" finished-at="2025-05-31T08:45:26Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeClassInit -->
-        <test-method status="PASS" signature="userLogined()[pri:0, instance:com.test.testCases.vtyPCLoginedTest@467b0f6e]" name="userLogined" duration-ms="21087" started-at="2025-05-29T03:29:15Z" description="vty PC登录session保持" finished-at="2025-05-29T03:29:36Z">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- userLogined -->
-        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyPCLoginedTest@467b0f6e]" name="setValue" is-config="true" duration-ms="0" started-at="2025-05-29T03:29:15Z" finished-at="2025-05-29T03:29:15Z">
+        <test-method status="PASS" signature="setValue()[pri:0, instance:com.test.testCases.vtyPCLoginedTest@511f5b1d]" name="setValue" is-config="true" duration-ms="1" started-at="2025-05-31T08:45:26Z" finished-at="2025-05-31T08:45:26Z">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setValue -->
+        <test-method status="PASS" signature="userLogined()[pri:0, instance:com.test.testCases.vtyPCLoginedTest@511f5b1d]" name="userLogined" duration-ms="25665" started-at="2025-05-31T08:45:26Z" description="vty PC登录session保持" finished-at="2025-05-31T08:45:52Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userLogined -->
       </class> <!-- com.test.testCases.vtyPCLoginedTest -->
     </test> <!-- vtyTest -->
   </suite> <!-- All Test Suite -->

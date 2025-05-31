@@ -57,15 +57,16 @@ public class LoginedObject extends ElementObject {
     }
 
     // 验证登录
-    public void validLogined(By customerNameLocator, String customerName) {
-        String pageUsername = locatedElement( customerNameLocator ).getText();
+    public void validLogined(By customerNameLocator, String customerName) throws InterruptedException {
+        Thread.sleep(5000L);
+        String pageUsername = getText( customerNameLocator );
         if (pageUsername.equals( customerName )) {
             log.info( "当前登录用户名正确为：", pageUsername  );
-            log.info( String.format( "用户%s登录成功", customerName ) );
+            log.info("用户{}登录成功", customerName);
 
         } else {
             log.info( "当前登录用户名错误为：", pageUsername );
-            log.info( String.format( "用户%s登录失败", customerName ) );
+            log.info("用户{}登录失败", customerName);
         }
     }
 }

@@ -1,6 +1,8 @@
 <html>
 <head>
-    <meta charset="utf-8">
+<!--    <meta charset="utf-8">-->
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <!--    <meta charset="GBK">-->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>鑷姩鍖栨祴璇曟姤鍛�</title>
     <link href="https://cdn.bootcss.com/bootstrap/3.3.5/css/bootstrap.min.css" rel="stylesheet">
@@ -7128,18 +7130,18 @@
 </script>
 <script type="text/javascript">
     var resultData = {
-  "testPass": 3,
+  "testPass": 4,
   "testSkip": 0,
-  "totalTime": "88322ms",
-  "testAll": 4,
-  "beginTime": "2025-05-27 18:06:46:996",
+  "totalTime": "103925ms",
+  "testAll": 5,
+  "beginTime": "2025-05-31 15:44:20:891",
   "testResult": [
     {
       "name": "vtyTest",
       "className": "com.test.testCases.vtyPCRegisterTest",
       "methodName": "userRegister",
       "description": "vty PC注册用户测试场景",
-      "spendTime": "34160ms",
+      "spendTime": "37781ms",
       "status": "成功",
       "log": []
     },
@@ -7148,7 +7150,7 @@
       "className": "com.test.testCases.vtyPCLoginTest",
       "methodName": "userLogin",
       "description": "vty PC登录测试场景",
-      "spendTime": "22386ms",
+      "spendTime": "26391ms",
       "status": "成功",
       "log": []
     },
@@ -7157,7 +7159,16 @@
       "className": "com.test.testCases.vtyPCLoginedTest",
       "methodName": "userLogined",
       "description": "vty PC登录session保持",
-      "spendTime": "21399ms",
+      "spendTime": "25665ms",
+      "status": "成功",
+      "log": []
+    },
+    {
+      "name": "vtyTest",
+      "className": "com.test.testCases.vtyTopupPCTest",
+      "methodName": "vtyTopupCancelCheck",
+      "description": "vty PC充值发起后 撤销该充值查看充值记录测试场景",
+      "spendTime": "4060ms",
       "status": "成功",
       "log": []
     },
@@ -7166,17 +7177,17 @@
       "className": "com.test.testCases.vtyBetPCTest",
       "methodName": "vtyBetSingle",
       "description": "vty PC投注 单关注单",
-      "spendTime": "10377ms",
+      "spendTime": "10028ms",
       "status": "失败",
       "log": [
-        "org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.className: 立即投注 (tried for 8 second(s) with 500 milliseconds interval)",
+        "org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: /html/body/div[1]/div[1]/section/section/div/main/div/div[2]/div/div[1]/div[2] (tried for 8 second(s) with 500 milliseconds interval)",
         "    org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)",
         "    org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)",
         "    com.test.commonObject.ElementObject.locatedElement(ElementObject.java:97)",
-        "    com.test.commonObject.ElementObject.swipeToElement(ElementObject.java:133)",
-        "    com.test.commonObject.betPCObject.betJumpPageTwo(betPCObject.java:29)",
-        "    com.test.pageObject.vtyBetPCPageObject.betJumpNewTabPageStepTwo(vtyBetPCPageObject.java:58)",
-        "    com.test.testCases.vtyBetPCTest.vtyBetSingle(vtyBetPCTest.java:30)",
+        "    com.test.commonObject.ElementObject.click(ElementObject.java:79)",
+        "    com.test.commonObject.betPCObject.betJumpPageOne(betPCObject.java:23)",
+        "    com.test.pageObject.vtyBetPCPageObject.betJumpNewTabPageStepOne(vtyBetPCPageObject.java:56)",
+        "    com.test.testCases.vtyBetPCTest.vtyBetSingle(vtyBetPCTest.java:28)",
         "    sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)",
         "    sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)",
         "    sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)",

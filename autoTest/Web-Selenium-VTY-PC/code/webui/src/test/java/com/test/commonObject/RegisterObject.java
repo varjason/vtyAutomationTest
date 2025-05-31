@@ -64,7 +64,7 @@ public class RegisterObject extends ElementObject {
 
     // 验证登录
     public void validRegister(By customerNameLocator, String customerName) {
-        String pageUsername = locatedElement( customerNameLocator ).getText();
+        String pageUsername = getText( customerNameLocator );
         if (pageUsername.equals( customerName )) {
             log.info( "当前注册登录用户名正确为：", pageUsername  );
             log.info("用户{}注册登录成功", customerName);
@@ -76,7 +76,8 @@ public class RegisterObject extends ElementObject {
     }
 
     // 登录成功测试完成后退出
-    public void userLogOut(By vtyNameOver, By vtyPCLogout, String customerName) {
+    public void userLogOut(By vtyNameOver, By vtyPCLogout, String customerName) throws InterruptedException {
+        Thread.sleep(5000L);
         mouseOver(vtyNameOver);
         click(vtyPCLogout);
         log.info("pc用户注册场景测试完成，用户{}退出成功", customerName);

@@ -51,7 +51,7 @@ public class vtyPCLoginPageObject extends LoginObject {
     private String sBgLocator;
     private String sBTLocator;
     private String sTextLocator;
-    private By vtyNameOver;
+    protected By vtyNameOver;
     protected By customerNameLocator;
 
     // 变量赋值
@@ -112,7 +112,7 @@ public class vtyPCLoginPageObject extends LoginObject {
     }
 
     // 用户退出
-    public void userLogOut(){
+    public void userLogOut() throws InterruptedException {
         super.userLogOut( vtyNameOver,vtyPCLogout, username  );
     }
 }

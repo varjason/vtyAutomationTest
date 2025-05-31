@@ -9,16 +9,16 @@
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
 <tr><th colspan="7">All Test Suite</th></tr>
-<tr><td><a href="#t0">vtyTest</a></td><td class="num">3</td><td class="num">0</td><td class="num attn">1</td><td class="num">93,745</td><td></td><td></td></tr>
+<tr><td><a href="#t0">vtyTest</a></td><td class="num">4</td><td class="num">0</td><td class="num attn">1</td><td class="num">110,092</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">All Test Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">vtyTest &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">com.test.testCases.vtyBetPCTest</td><td><a href="#m0">vtyBetSingle</a></td><td rowspan="1">1748489376547</td><td rowspan="1">10205</td></tr><tr><th colspan="4">vtyTest &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.test.testCases.vtyPCLoginTest</td><td><a href="#m1">userLogin</a></td><td rowspan="1">1748489332602</td><td rowspan="1">22756</td></tr><tr class="passedodd"><td rowspan="1">com.test.testCases.vtyPCLoginedTest</td><td><a href="#m2">userLogined</a></td><td rowspan="1">1748489355398</td><td rowspan="1">21087</td></tr><tr class="passedeven"><td rowspan="1">com.test.testCases.vtyPCRegisterTest</td><td><a href="#m3">userRegister</a></td><td rowspan="1">1748489297707</td><td rowspan="1">34155</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">All Test Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">vtyTest &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">com.test.testCases.vtyBetPCTest</td><td><a href="#m0">vtyBetSingle</a></td><td rowspan="1">1748681156748</td><td rowspan="1">10028</td></tr><tr><th colspan="4">vtyTest &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.test.testCases.vtyPCLoginTest</td><td><a href="#m1">userLogin</a></td><td rowspan="1">1748681100482</td><td rowspan="1">26391</td></tr><tr class="passedodd"><td rowspan="1">com.test.testCases.vtyPCLoginedTest</td><td><a href="#m2">userLogined</a></td><td rowspan="1">1748681126919</td><td rowspan="1">25665</td></tr><tr class="passedeven"><td rowspan="1">com.test.testCases.vtyPCRegisterTest</td><td><a href="#m3">userRegister</a></td><td rowspan="1">1748681060891</td><td rowspan="1">37781</td></tr><tr class="passedodd"><td rowspan="1">com.test.testCases.vtyTopupPCTest</td><td><a href="#m4">vtyTopupCancelCheck</a></td><td rowspan="1">1748681152636</td><td rowspan="1">4060</td></tr></tbody>
 </table>
-<h2>vtyTest</h2><h3 id="m0">com.test.testCases.vtyBetPCTest#vtyBetSingle</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.className: odds-item (tried for 8 second(s) with 500 milliseconds interval)
+<h2>vtyTest</h2><h3 id="m0">com.test.testCases.vtyBetPCTest#vtyBetSingle</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: /html/body/div[1]/div[1]/section/section/div/main/div/div[2]/div/div[1]/div[2] (tried for 8 second(s) with 500 milliseconds interval)
 	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
 	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
 	at com.test.commonObject.ElementObject.locatedElement(ElementObject.java:97)
 	at com.test.commonObject.ElementObject.click(ElementObject.java:79)
-	at com.test.commonObject.betPCObject.betJumpPageOne(betPCObject.java:25)
+	at com.test.commonObject.betPCObject.betJumpPageOne(betPCObject.java:23)
 	at com.test.pageObject.vtyBetPCPageObject.betJumpNewTabPageStepOne(vtyBetPCPageObject.java:56)
 	at com.test.testCases.vtyBetPCTest.vtyBetSingle(vtyBetPCTest.java:28)
 	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
@@ -41,15 +41,15 @@
 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
 	at java.lang.Thread.run(Thread.java:750)
-Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.odds\-item&quot;}
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;/html/body/div[1]/div[1]/section/section/div/main/div/div[2]/div/div[1]/div[2]&quot;}
   (Session info: chrome=136.0.7103.114)
 For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
 Build info: version: &apos;3.141.59&apos;, revision: &apos;e82be7d358&apos;, time: &apos;2018-11-14T08:17:03&apos;
-System info: host: &apos;VTY-KINGSVEY&apos;, ip: &apos;172.24.0.164&apos;, os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;1.8.0_431&apos;
+System info: host: &apos;VTY-KINGSVEY&apos;, ip: &apos;192.168.40.135&apos;, os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;1.8.0_431&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53444}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 23e5c1e0ceacf5685bce307df4115b80
-*** Element info: {Using=class name, value=odds-item}
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49223}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a0796d484b6a6803e85e2e79a101e5a5
+*** Element info: {Using=xpath, value=/html/body/div[1]/div[1]/section/section/div/main/div/div[2]/div/div[1]/div[2]}
 	at sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
 	at sun.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
 	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
@@ -61,8 +61,8 @@ Session ID: 23e5c1e0ceacf5685bce307df4115b80
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElementByClassName(RemoteWebDriver.java:412)
-	at org.openqa.selenium.By$ByClassName.findElement(By.java:389)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:428)
+	at org.openqa.selenium.By$ByXPath.findElement(By.java:353)
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
 	at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:182)
 	at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:179)
@@ -72,5 +72,6 @@ Session ID: 23e5c1e0ceacf5685bce307df4115b80
 <h3 id="m1">com.test.testCases.vtyPCLoginTest#userLogin</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 <h3 id="m2">com.test.testCases.vtyPCLoginedTest#userLogined</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 <h3 id="m3">com.test.testCases.vtyPCRegisterTest#userRegister</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.test.testCases.vtyTopupPCTest#vtyTopupCancelCheck</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>

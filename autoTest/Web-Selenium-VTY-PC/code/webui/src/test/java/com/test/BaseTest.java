@@ -44,8 +44,8 @@ public class BaseTest{
             // 需要用到redis时调用
             jedisBase.getJedisPool();
             jedisBase.setJedisThread();
-//            System.out.print( "threadId:" + Thread.currentThread().getId() + "\n");
-//            System.out.print( "threadName:" + Thread.currentThread().getName() + "\n");
+            System.out.print( "threadId:" + Thread.currentThread().getId() + "\n");
+            System.out.print( "threadName:" + Thread.currentThread().getName() + "\n");
         }catch (Exception e){
             e.printStackTrace();
         }

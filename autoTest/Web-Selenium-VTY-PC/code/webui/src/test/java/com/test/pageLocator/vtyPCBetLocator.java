@@ -15,7 +15,7 @@ public class vtyPCBetLocator {
     public static final By SWIPE_LIVE_LOCATOR = By.xpath("/html/body/div[5]/div[1]/div[1]/div[1]/div[1]/div[1]");
 
     public static final By INDEX_ODD_LOCATOR = By.className( "odds-item" );
-    public static final By BET_JUMP_CONFIRM_LOCATOR= By.className( "立即投注" );
+    public static final By BET_JUMP_CONFIRM_LOCATOR= By.xpath( "//span[contains(.,'立即投注')]" );
 
     public static final By FBODD_BET_LOCATOR = By.xpath("/html/body/div[1]/div/div/div[2]/div[2]/div[2]/div[1]/div/div/div/div[1]/div[3]/div[1]/div[1]/div[2]/div/div/div[2]/div[1]/div/div[3]/div/div[1]/div/div/div/div[1]/div/div/div/p[1]");
     public static final By BET_AMOUNT_INPUT_LOCATOR = By.cssSelector(".input-value");

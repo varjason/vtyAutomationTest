@@ -64,7 +64,7 @@ public class betPCObject extends ElementObject {
     }
     // 验证单关投注结果
     public void validBet(By betFB_Result_Locator, String BET_SUCCESS) {
-        String pageResult = getValue(betFB_Result_Locator);
+        String pageResult = getText(betFB_Result_Locator);
 
         if (pageResult.equals( BET_SUCCESS )) {
             log.info( "当前单关投注结果正确为：", pageResult  );

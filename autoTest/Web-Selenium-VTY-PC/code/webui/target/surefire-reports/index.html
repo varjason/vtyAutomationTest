@@ -59,7 +59,7 @@
                 </li>
                 <li>
                   <a href="#" class="navigator-link " panel-name="group-All_Test_Suite">
-                    <span>4 groups</span>
+                    <span>5 groups</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -91,7 +91,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">4 methods, 1 failed,   3 passed</span>
+                    <span class="method-stats">5 methods, 1 failed,   4 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title failed">Failed methods</span>
@@ -129,6 +129,11 @@
                         <a href="#" class="method navigator-link" panel-name="suite-All_Test_Suite" title="com.test.testCases.vtyPCRegisterTest" hash-for-method="userRegister">userRegister</a> <!-- method navigator-link -->
                       </span>
                       <br/>
+                      <span>
+                        <img width="3%" src="passed.png"/>
+                        <a href="#" class="method navigator-link" panel-name="suite-All_Test_Suite" title="com.test.testCases.vtyTopupPCTest" hash-for-method="vtyTopupCancelCheck">vtyTopupCancelCheck</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
                     </div> <!-- method-list-content passed suite-All_Test_Suite -->
                   </li>
                 </ul>
@@ -152,12 +157,12 @@
                   <a name="vtyBetSingle">
                   </a> <!-- vtyBetSingle -->
                   <span class="method-name">vtyBetSingle</span>
-                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.className: odds-item (tried for 8 second(s) with 500 milliseconds interval)
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.xpath: /html/body/div[1]/div[1]/section/section/div/main/div/div[2]/div/div[1]/div[2] (tried for 8 second(s) with 500 milliseconds interval)
 	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
 	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
 	at com.test.commonObject.ElementObject.locatedElement(ElementObject.java:97)
 	at com.test.commonObject.ElementObject.click(ElementObject.java:79)
-	at com.test.commonObject.betPCObject.betJumpPageOne(betPCObject.java:25)
+	at com.test.commonObject.betPCObject.betJumpPageOne(betPCObject.java:23)
 	at com.test.pageObject.vtyBetPCPageObject.betJumpNewTabPageStepOne(vtyBetPCPageObject.java:56)
 	at com.test.testCases.vtyBetPCTest.vtyBetSingle(vtyBetPCTest.java:28)
 	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
@@ -180,15 +185,15 @@
 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
 	at java.lang.Thread.run(Thread.java:750)
-Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;.odds\-item&quot;}
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;/html/body/div[1]/div[1]/section/section/div/main/div/div[2]/div/div[1]/div[2]&quot;}
   (Session info: chrome=136.0.7103.114)
 For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
 Build info: version: &apos;3.141.59&apos;, revision: &apos;e82be7d358&apos;, time: &apos;2018-11-14T08:17:03&apos;
-System info: host: &apos;VTY-KINGSVEY&apos;, ip: &apos;172.24.0.164&apos;, os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;1.8.0_431&apos;
+System info: host: &apos;VTY-KINGSVEY&apos;, ip: &apos;192.168.40.135&apos;, os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;1.8.0_431&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53444}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 23e5c1e0ceacf5685bce307df4115b80
-*** Element info: {Using=class name, value=odds-item}
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 136.0.7103.114, chrome: {chromedriverVersion: 135.0.7049.114 (63fd8a7d9d0..., userDataDir: C:\Users\LENOVO\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49223}, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a0796d484b6a6803e85e2e79a101e5a5
+*** Element info: {Using=xpath, value=/html/body/div[1]/div[1]/section/section/div/main/div/div[2]/div/div[1]/div[2]}
 	at sun.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
 	at sun.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:62)
 	at sun.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
@@ -200,8 +205,8 @@ Session ID: 23e5c1e0ceacf5685bce307df4115b80
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElementByClassName(RemoteWebDriver.java:412)
-	at org.openqa.selenium.By$ByClassName.findElement(By.java:389)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:428)
+	at org.openqa.selenium.By$ByXPath.findElement(By.java:353)
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
 	at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:182)
 	at org.openqa.selenium.support.ui.ExpectedConditions$6.apply(ExpectedConditions.java:179)
@@ -215,6 +220,40 @@ Session ID: 23e5c1e0ceacf5685bce307df4115b80
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-All_Test_Suite-class-failed -->
+          <div class="suite-All_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.test.testCases.vtyPCRegisterTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="userRegister">
+                  </a> <!-- userRegister -->
+                  <span class="method-name">userRegister</span>
+                  <em>
+(vty PC注册用户测试场景)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-All_Test_Suite-class-passed -->
+          <div class="suite-All_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.test.testCases.vtyTopupPCTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="vtyTopupCancelCheck">
+                  </a> <!-- vtyTopupCancelCheck -->
+                  <span class="method-name">vtyTopupCancelCheck</span>
+                  <em>
+(vty PC充值发起后 撤销该充值查看充值记录测试场景)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-All_Test_Suite-class-passed -->
           <div class="suite-All_Test_Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -249,23 +288,6 @@ Session ID: 23e5c1e0ceacf5685bce307df4115b80
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-All_Test_Suite-class-passed -->
-          <div class="suite-All_Test_Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">com.test.testCases.vtyPCRegisterTest</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="userRegister">
-                  </a> <!-- userRegister -->
-                  <span class="method-name">userRegister</span>
-                  <em>
-(vty PC注册用户测试场景)                  </em>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-All_Test_Suite-class-passed -->
         </div> <!-- panel All_Test_Suite -->
         <div panel-name="test-xml-All_Test_Suite" class="panel">
           <div class="main-panel-header rounded-window-top">
@@ -286,6 +308,7 @@ Session ID: 23e5c1e0ceacf5685bce307df4115b80
     &lt;parameter name=&quot;testName&quot; value=&quot;vtyTest&quot;/&gt;
     &lt;groups&gt;
       &lt;dependencies&gt;
+        &lt;group depends-on=&quot;vtyPCLogined&quot; name=&quot;vtyPCTopup&quot;/&gt;
         &lt;group depends-on=&quot;vtyPCLogined&quot; name=&quot;vtyPCBet&quot;/&gt;
       &lt;/dependencies&gt;
     &lt;/groups&gt;
@@ -293,6 +316,7 @@ Session ID: 23e5c1e0ceacf5685bce307df4115b80
       &lt;class name=&quot;com.test.testCases.vtyPCRegisterTest&quot;/&gt;
       &lt;class name=&quot;com.test.testCases.vtyPCLoginTest&quot;/&gt;
       &lt;class name=&quot;com.test.testCases.vtyPCLoginedTest&quot;/&gt;
+      &lt;class name=&quot;com.test.testCases.vtyTopupPCTest&quot;/&gt;
       &lt;class name=&quot;com.test.testCases.vtyBetPCTest&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- vtyTest --&gt;
@@ -307,7 +331,7 @@ Session ID: 23e5c1e0ceacf5685bce307df4115b80
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">vtyTest (4 classes)</span>
+                <span class="test-name">vtyTest (5 classes)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -349,6 +373,14 @@ Session ID: 23e5c1e0ceacf5685bce307df4115b80
                 <br/>
               </div> <!-- method-in-group -->
             </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">vtyTopupPCTest</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">vtyTopupCancelCheck</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
         <div panel-name="times-All_Test_Suite" class="panel">
@@ -365,23 +397,27 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(4);
+data.addRows(5);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'userRegister')
 data.setCell(0, 2, 'com.test.testCases.vtyPCRegisterTest')
-data.setCell(0, 3, 34155);
+data.setCell(0, 3, 37781);
 data.setCell(1, 0, 1)
 data.setCell(1, 1, 'userLogin')
 data.setCell(1, 2, 'com.test.testCases.vtyPCLoginTest')
-data.setCell(1, 3, 22756);
+data.setCell(1, 3, 26391);
 data.setCell(2, 0, 2)
 data.setCell(2, 1, 'userLogined')
 data.setCell(2, 2, 'com.test.testCases.vtyPCLoginedTest')
-data.setCell(2, 3, 21087);
+data.setCell(2, 3, 25665);
 data.setCell(3, 0, 3)
 data.setCell(3, 1, 'vtyBetSingle')
 data.setCell(3, 2, 'com.test.testCases.vtyBetPCTest')
-data.setCell(3, 3, 10205);
+data.setCell(3, 3, 10028);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'vtyTopupCancelCheck')
+data.setCell(4, 2, 'com.test.testCases.vtyTopupPCTest')
+data.setCell(4, 3, 4060);
 window.suiteTableData['All_Test_Suite']= { tableData: data, tableDiv: 'times-div-All_Test_Suite'}
 return data;
 }
@@ -401,11 +437,11 @@ return data;
         </div> <!-- panel -->
         <div panel-name="ignored-methods-All_Test_Suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">6 ignored methods</span>
+            <span class="header-content">8 ignored methods</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="ignored-class-div">
-              <span class="ignored-class-name">com.test.testCases.vtyPCLoginedTest</span>
+              <span class="ignored-class-name">com.test.testCases.vtyBetPCTest</span>
               <div class="ignored-methods-div">
                 <span class="ignored-method-name">setUp</span>
                 <br/>
@@ -414,7 +450,16 @@ return data;
               </div> <!-- ignored-methods-div -->
             </div> <!-- ignored-class-div -->
             <div class="ignored-class-div">
-              <span class="ignored-class-name">com.test.testCases.vtyBetPCTest</span>
+              <span class="ignored-class-name">com.test.testCases.vtyTopupPCTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">setUp</span>
+                <br/>
+                <span class="ignored-method-name">stop</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.test.testCases.vtyPCLoginedTest</span>
               <div class="ignored-methods-div">
                 <span class="ignored-method-name">setUp</span>
                 <br/>
@@ -446,69 +491,84 @@ return data;
               </div> <!-- configuration-test before -->
               <div class="configuration-class before">
                 <span class="method-name">beforeClassInit</span>
-                <span class="method-start">2813 ms</span>
+                <span class="method-start">2776 ms</span>
               </div> <!-- configuration-class before -->
               <div class="configuration-class before">
                 <span class="method-name">setValue</span>
-                <span class="method-start">3169 ms</span>
+                <span class="method-start">2856 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">userRegister</span>
-                <span class="method-start">3181 ms</span>
+                <span class="method-start">2867 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.test.testCases.vtyPCLoginTest</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">beforeClassInit</span>
-                <span class="method-start">37460 ms</span>
+                <span class="method-start">40826 ms</span>
               </div> <!-- configuration-class before -->
               <div class="configuration-class before">
                 <span class="method-name">setValue</span>
-                <span class="method-start">38075 ms</span>
+                <span class="method-start">42457 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">userLogin</span>
-                <span class="method-start">38076 ms</span>
+                <span class="method-start">42458 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.test.testCases.vtyPCLoginedTest</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">beforeClassInit</span>
-                <span class="method-start">60837 ms</span>
+                <span class="method-start">68855 ms</span>
               </div> <!-- configuration-class before -->
               <div class="configuration-class before">
                 <span class="method-name">setValue</span>
-                <span class="method-start">60872 ms</span>
+                <span class="method-start">68894 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">userLogined</span>
-                <span class="method-start">60872 ms</span>
+                <span class="method-start">68895 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.test.testCases.vtyTopupPCTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">beforeClassInit</span>
+                <span class="method-start">94563 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-class before">
+                <span class="method-name">setValue</span>
+                <span class="method-start">94611 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">vtyTopupCancelCheck</span>
+                <span class="method-start">94612 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.test.testCases.vtyBetPCTest</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">beforeClassInit</span>
-                <span class="method-start">81963 ms</span>
+                <span class="method-start">98680 ms</span>
               </div> <!-- configuration-class before -->
               <div class="configuration-class before">
                 <span class="method-name">setValue</span>
-                <span class="method-start">82019 ms</span>
+                <span class="method-start">98723 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <img src="failed.png">
                 </img>
                 <span class="method-name">vtyBetSingle</span>
-                <span class="method-start">82021 ms</span>
+                <span class="method-start">98724 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.test.testCases.vtyPCRegisterTest</div> <!-- chronological-class-name -->
               <div class="configuration-test after">
                 <span class="method-name">stop</span>
-                <span class="method-start">92555 ms</span>
+                <span class="method-start">109021 ms</span>
               </div> <!-- configuration-test after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

@@ -10,12 +10,14 @@
         <groups>
             <dependencies>
                 <group name="vtyPCBet" depends-on="vtyPCLogined"/>
+                <group name="vtyPCTopup" depends-on="vtyPCLogined"/>
             </dependencies>
         </groups>
         <classes>
             <class name="com.test.testCases.vtyPCRegisterTest"/>
             <class name="com.test.testCases.vtyPCLoginTest"/>
             <class name="com.test.testCases.vtyPCLoginedTest"/>
+            <class name="com.test.testCases.vtyTopupPCTest"/>
             <class name="com.test.testCases.vtyBetPCTest"/>
         </classes>
     </test>

@@ -105,7 +105,7 @@ public class vtyPCLoginedPageObject extends LoginedObject {
     }
 
     // 验证登录
-    public void validLogined(){
+    public void validLogined() throws InterruptedException {
         super.validLogined( customerNameLocator, customerNameTest );
     }
 }

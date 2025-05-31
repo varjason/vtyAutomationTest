@@ -43,4 +43,5 @@ public class BaseConstant {
     //金额变量
     public static final String TENYUAN = "10";
     public static final String FIVEYUAN = "5";
+    public static final String THIRTYFOURYUAN = "34";
 }

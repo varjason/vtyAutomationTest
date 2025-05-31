@@ -35,9 +35,9 @@ public class vtyPCRegisterPageObject extends RegisterObject {
     protected By vtyRegisterPasswordText;
     protected By vtyRegisterSubmmitButton;
 
-    private By vtyNameOver;
+    protected By vtyNameOver;
     protected By customerNameLocator;
-    private By vtyPCLogout;
+    protected By vtyPCLogout;
 
     // 变量赋值
     public void setValue() throws IOException {
@@ -96,7 +96,7 @@ public class vtyPCRegisterPageObject extends RegisterObject {
     }
 
     // 用户退出
-    public void userLogOut(){
+    public void userLogOut() throws InterruptedException {
         super.userLogOut( vtyNameOver,vtyPCLogout, RegisterUsername  );
     }
 }
