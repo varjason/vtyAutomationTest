@@ -25,6 +25,7 @@ done
 
 echo "🔁 合并 JUnit XML"
 jrm ./apifox-reports/combined.xml "./apifox-reports/report-*.xml"
+junit2html ./apifox-reports/combined.xml --out "./apifox-reports/combined.html"
 
 echo "📦 生成 Allure 报告"
 allure generate ./apifox-reports/allure-results -o ./apifox-reports/allure-report --clean
