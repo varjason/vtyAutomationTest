@@ -18,7 +18,7 @@ for i in "${!scenario_ids[@]}"; do
   echo "🔄 运行场景 $scen，环境 $env ..."
   apifox run \
     --access-token "$APIFOX_TOKEN" \
-    -t "$scen" -e "$env" -n 1 -r html,junit,cli \
+    -t "$scen" -e "$env" -n 1 -r html,json,junit,cli,allure   \
     --out-dir "./apifox-reports" \
     --out-file "report-${scen}" || echo "⚠️ 场景 $scen 执行失败，继续下一个"
 done
