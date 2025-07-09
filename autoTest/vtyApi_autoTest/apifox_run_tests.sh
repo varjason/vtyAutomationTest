@@ -16,7 +16,7 @@ for i in "${!scenario_ids[@]}"; do
   scen=${scenario_ids[i]}
   env=${env_ids[i]}
   echo "🔄 运行场景 $scen，环境 $env ..."
-  sudo apifox run \
+  apifox run \
     --access-token "$APIFOX_TOKEN" \
     -t "$scen" -e "$env" -n 1 -r html,junit,cli \
     --out-dir "./apifox-reports" \
