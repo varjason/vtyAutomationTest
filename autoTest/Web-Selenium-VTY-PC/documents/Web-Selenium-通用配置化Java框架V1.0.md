@@ -57,7 +57,7 @@
  + **整体代码**  
    + [Web-Selenium1.0框架代码](http://note.youdao.com/noteshare?id=5576cc0728131acdb76ab37d2a965e4b)
 <div style="width:300px;heidht:300px;float:right;color:#ADADAD;margin-left:65%;">
-    <p>作者：卢玲</p>
+    <p>作者：kingsvey</p>
     <p>邮箱：kingsvey@kunpeng.family</p>
     <p>日期：2025/04//25</p>
 </div>

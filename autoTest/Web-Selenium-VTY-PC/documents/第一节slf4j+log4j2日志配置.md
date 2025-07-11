@@ -173,7 +173,7 @@
     + [log4j2.xml配置文件解析](https://www.cnblogs.com/wdai-zm-zyq/p/8204155.html)
     + [log4j转换模式](https://blog.csdn.net/why_still_confused/article/details/79116565)
 <div style="width:300px;heidht:300px;float:right;color:#ADADAD;margin-left:65%;">
-    <p>作者：卢玲</p>
+    <p>作者：kingsvey</p>
     <p>邮箱：kingsvey@kunpeng.family</p>
     <p>日期：2025/04//25</p>
 </div>
