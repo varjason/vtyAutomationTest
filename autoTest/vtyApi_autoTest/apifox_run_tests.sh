@@ -17,7 +17,6 @@ for i in "${!scenario_ids[@]}"; do
   env=${env_ids[i]}
   echo "🔄 运行场景 $scen，环境 $env ..."
   apifox run \
-    # --project-id=5863677 
     --access-token "$APIFOX_TOKEN" \
     -t "$scen" -e "$env" -n 1 -r html,json,junit,cli,allure   \
     --upload-report \
