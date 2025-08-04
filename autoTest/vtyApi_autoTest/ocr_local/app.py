@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # app.py
 import os, base64, re
 from flask import Flask, request, jsonify
