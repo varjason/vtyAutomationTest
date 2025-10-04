@@ -1,11 +1,13 @@
 FROM node:18-slim
 
 ENV TZ=Asia/Shanghai
+# 防止交互式提示
+ENV DEBIAN_FRONTEND=noninteractive
 
 # 安装系统依赖
 RUN apt-get update && apt-get install -y \
     curl \
-    rzsz \
+    lrzsz  \
     unzip \
     git \
     python3 \
