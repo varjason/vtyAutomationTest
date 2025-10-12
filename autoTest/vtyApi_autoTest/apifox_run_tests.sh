@@ -9,8 +9,8 @@ APIFOX_TOKEN="APS-AuVz1A79TDGxcWnjSGAS9uYNhgBPUoXu"
 [ ! -d "./apifox-reports" ] && mkdir "./apifox-reports" && echo "✅ 创建 apifox-reports"
 [ ! -d "./apifox-reports/allure-results" ] && mkdir "./apifox-reports/allure-results" && echo "✅ 创建 allure-results"
 
-scenario_ids=(6727054 6727091 6727149 6727347 6727170)
-env_ids=(34275941 34276151 34276184 34276671 29490118)
+scenario_ids=(6727054 6727091 6727149 6727347 6727170 7342013)
+env_ids=(34275941 34276151 34276184 34276671 29490118 38655183)
 
 for i in "${!scenario_ids[@]}"; do
   scen=${scenario_ids[i]}
@@ -19,7 +19,7 @@ for i in "${!scenario_ids[@]}"; do
   apifox run \
     --access-token "$APIFOX_TOKEN" \
     -t "$scen" -e "$env" -n 1 -r html,json,junit,cli,allure   \
-    --upload-report  detail \
+    --upload-report detail \
     --out-dir "./apifox-reports" \
     --out-file "report-${scen}" || echo "⚠️ 场景 $scen 执行失败，继续下一个"
 done
